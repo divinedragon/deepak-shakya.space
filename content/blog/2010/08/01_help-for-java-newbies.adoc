@@ -1,0 +1,49 @@
+---
+type: "page"
+date: "2010-08-13"
+slug: "help-for-java-newbies"
+title: "Help for Java newbies"
+description: "A look at Jadeite, a human-based approach to searching Java API classes, and why Java documentation needs better examples for newbies."
+tags: [ "java", "tips-and-tricks", "documentation" ]
+series: []
+images:
+  - "/blog/2010/08/images/01_jadeite.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:knight-samar: https://github.com/knightsamar
+:java: https://www.java.com/en/
+:hamra-downloader: https://github.com/knightsamar/hamraDownloader
+:javadoc: https://docs.oracle.com/javase/6/docs/
+:getting-real: https://basecamp.com/gettingreal/02.2-whats-your-problem#scratching-your-own-itch
+:cmu: https://www.cmu.edu/
+:jadeite: http://edelstein.pebbles.cs.cmu.edu/jadeite/
+:hero-image: ../images/01_jadeite.jpeg
+
+
+
+
+
+image::{hero-image}[Jadeite - Java API search tool]
+
+I still remember the night when me and the {knight-samar}[knight] were working on our {java}[Java] project - {hamra-downloader}[hamraDownloader]. What night that was - One system, two heads, {javadoc}[JavaDoc] and I guess 3-4 java ebooks, project aim, and most of them all, time constraint of submitting it on the next day. It was all setup for the perfect night out. And it really went crazier when we were roaming with a glass of tea up and down in the whole building. Truly miss those times.
+
+Anyways, that day one thing we realized that for newbies of our level, you will surely get all the {java}[Java] classes you need for your purpose. But those will be the abstract ones. That is, you don't know how to create the instance for them. And that is where I felt that {javadoc}[JavaDoc] provided no help. Its a very huge documentation, but very less examples. And if you don't have an Internet, your night is going to be the one like ours - memorable.
+
+Anyways, so just as {getting-real}[Getting Real] points out,
+
+[quote]
+____
+scratching your own itch is an important thing.
+____
+
+It is a pain area for new people like us and the people at the {cmu}[Carnegie Mellon University] felt the same way.
+
+Presenting {jadeite}[Jadeite] - Jadeite provides a human based approach to search for the classes in the {java}[Java] API.
+
+So, now you can make your {java}[Java] project in less time and probably you will have to find another way to make your night memorable 😉
+
+Happy Coding 😉

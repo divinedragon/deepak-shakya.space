@@ -1,0 +1,59 @@
+---
+type: "page"
+date: "2011-05-18"
+slug: "aggregating-multiple-row-values-into-one-column-in-oracle"
+title: "Aggregating Multiple Row values into One column in Oracle"
+description: "How to use Oracle 9i's xmlagg() function to aggregate multiple row values, such as employee names, into a single column."
+tags: [ "tips-and-tricks", "sql", "oracle" ]
+series: []
+images:
+  - "/blog/2011/05/images/01_aggregating-multiple-row-values-into-one-column-in-oracle.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:oracle-9i: https://docs.oracle.com/cd/A91202_01/901_doc/server.901/a90120/ch1_over.htm
+:xmlagg: https://oracle-base.com/articles/misc/sqlxml-sqlx-generating-xml-content-using-sql#xmlagg
+:dba-oracle: http://www.dba-oracle.com/t_converting_rows_columns.htm
+:hero-image: ../images/01_aggregating-multiple-row-values-into-one-column-in-oracle.jpeg
+
+
+
+
+
+image::{hero-image}[Aggregating Multiple Row values into One column in Oracle]
+
+This is pretty interesting and useful.
+
+Sometimes, we might need to aggregate multiple row values into one single column. {oracle-9i}[Oracle 9i] provides {xmlagg}[`xmlagg()`] function to achieve this.
+
+Here is the employee table example which aggregates the multiple employee names into one column based on the department no.
+
+[source,sql]
+----
+SELECT
+   deptno,
+   rtrim(xmlagg(xmlelement(e, ename ',')).extract ('//text()'), ',') enames
+FROM
+   emp
+GROUP BY
+   deptno
+;
+----
+
+And the output
+
+[source,text]
+----
+    DEPTNO ENAMES
+---------- ----------------------------------------
+        10 CLARK,MILLER,KING
+        20 SMITH,FORD,ADAMS,SCOTT,JONES
+        30 ALLEN,JAMES,TURNER,BLAKE,MARTIN,WARD
+----
+
+Magic isn't it.
+
+For more details, refer to the following URL: {dba-oracle}[http://www.dba-oracle.com/t_converting_rows_columns.htm]

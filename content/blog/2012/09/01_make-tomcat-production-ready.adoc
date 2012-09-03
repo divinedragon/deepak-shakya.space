@@ -1,0 +1,152 @@
+---
+type: "page"
+date: "2012-09-03"
+slug: "make-tomcat-production-ready"
+title: "Make Tomcat Production Ready"
+description: "Practical Tomcat configuration tips for production, covering heap size, garbage collection, worker threads, logging, valves, load balancing, and response compression."
+tags: [ "tips-and-tricks", "java", "tomcat" ]
+series: []
+images:
+  - "/blog/2012/09/images/01_make-tomcat-production-ready.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:tomcat: https://tomcat.apache.org/
+:heap-sizing: https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/sizing.html
+:heap-size-so: https://stackoverflow.com/questions/6897476/tomcat-7-how-to-set-initial-heap-size-correctly
+:oom-error: https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/memleaks002.html
+:cms-gc: https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/cms.html
+:gc-tuning: https://www.oracle.com/technetwork/java/gc-tuning-5-138395.html
+:connector-attributes: https://tomcat.apache.org/tomcat-5.5-doc/config/http.html
+:gc-young-generation: https://www.oracle.com/technetwork/java/gc-tuning-5-138395.html#0.0.0.0.%20Young%20Generation%20Guarantee%7Coutline
+:vm-options: https://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html
+:valves: https://tomcat.apache.org/tomcat-5.5-doc/config/valve.html
+:remote-addr-valve: https://tomcat.apache.org/tomcat-5.5-doc/config/valve.html#Remote_Address_Filter
+:valve-list: https://tomcat.apache.org/tomcat-5.5-doc/config/valve.html
+:load-balancing: https://tomcat.apache.org/connectors-doc/common_howto/loadbalancers.html
+:ant: https://ant.apache.org/
+:maven: https://maven.apache.org/
+:hero-image: ../images/01_make-tomcat-production-ready.jpeg
+
+
+
+
+
+image::{hero-image}[Make Tomcat Production Ready]
+
+I recently attended a training for {tomcat}[Tomcat] Performance, and it was something really wonderful. The instructor gave insights to a lot of things that a developer should keep into mind while coding.
+
+At the very end of the session, he gave us things that one should look out to make {tomcat}[Tomcat] ready for Production usage.
+
+== Increase the Heap Size
+
+You can decide on this parameter based on how heavy your application is. You can configure these values in `setenv.sh` in the `bin/` directory of your tomcat installation. Also, make sure these values are same so that the JVM does not have to spend time processing for shrinking and growing of the {heap-sizing}[Heap Size]. Check more details {heap-size-so}[here].
+
+[source,bash]
+----
+export CATALINA_OPTS="-Xms512M -Xmx1024M"
+----
+
+== Use multiple Concurrent-Mark-Sweep-GC
+
+If your application is very heavy and you occasionally face {oom-error}[OutOfMemory error], try setting the {cms-gc}[`-XX:+UseConcMarkSweepGC`] option. This enables to run multiple (default 2) {cms-gc}[Concurrent Mark Sweep Garbage Collector] so that your {heap-sizing}[Tenured Space] gets cleaned up more often.
+
+[quote]
+____
+A word of caution before using this option: Use this only as a temporary fix. If you application is running out of memory very soon, you need to do a memory analysis of your application to find the memory leaks. Read the Official Document for {gc-tuning}[GC Tuning here].
+____
+
+== Dump Garbage Collector (GC) Details
+
+Another configuration which needs to be set in `setenv.sh`. Taking the heap dump and gc dump in a file when out of memory occurs, will give you the snapshot of the JVM memory at the time of error. You can analyze more on the snapshot to locate the actual root cause. Enable this feature using below:
+
+[source,bash]
+----
+-XX:+HeapDumpOnOutOfMemoryError -XX:+PrintGCDetails -XX:+PrintGCTimeStamps -verbose:gc -Xloggc:/tmp/gc.log
+----
+
+== Increasing the Number of Worker Threads
+
+By default, {tomcat}[Tomcat] comes bundled with default configuration of *200 worker threads*. These worker threads correspond to number of request which Tomcat can serve at a point of time. If your application is going to serve a lot more requests than 200, you need to change it.
+
+This is the attribute `maxThreads` for your `Connector` tag in `server.xml` inside `conf/` directory. Refer to the full documentation of `Connector` attribute {connector-attributes}[list here].
+
+== Keep the Memory Limits to be Same
+
+As mentioned in 1st point, best practice is to keep the minimum sizes and maximum sizes of the memory specifications to be same. This allows to remove the burden of JVM to monitor shrinking and growing of Heap. Fixed size will allocate the Heap Size initially and JVM is out of picture.
+
+== Memory Parameters for YoungGen Space, Survivor Space and PermGen Space
+
+Read the full specification for the below parameters {gc-young-generation}[here] and {vm-options}[here].
+
+[source,bash]
+----
+-XX:NewRatio=3 -XX:NewSize=32m -XX:MaxNewSize=32m -XX:SurvivorRatio=6 -XX:MaxPermSize=64m
+----
+
+== Disable Console Logging
+
+By default, the {tomcat}[Tomcat] logs are output to console as well as log files inside `log/` directory. On Production environments, you would ideally require only file logging and there is no need for console logging. You need to disable the `Console Appender` in `log4j.properties` in the `conf/` directory.
+
+Also, there are logs generated for `manager` and `host-manager` apps. Do not forget to remove the appender configurations for these as well because they too are not going to have any information related to your app.
+
+Finally, the file appender used for tomcat logging is `DailyRollingFileAppender`. Instead of this, use `RollingFileAppender` with `maxBackIndex` and `maxFileSize` properties. This will allow only limited set of logs to be generated with which you can log enough details for any error that might occur.
+
+Here is a sample configuration for `RollingFileAppender`.
+
+[source,properties]
+----
+log4j.appender.R=org.apache.log4j.RollingFileAppender
+log4j.appender.R.File=example.log
+log4j.appender.R.MaxFileSize=100KB
+log4j.appender.R.MaxBackupIndex=7
+log4j.appender.R.layout=org.apache.log4j.PatternLayout
+log4j.appender.R.layout.ConversionPattern=%p %t %c - %m%n
+----
+
+== Remove unnecessary Apps
+
+{tomcat}[Tomcat] comes bundled with a lot of example applications. These are available in the `webapps/` directory. On Production environments, these are not required and hence you can remove the same.
+
+== Use Valves
+
+A less known feature of {tomcat}[Tomcat], yet so powerful. These {valves}[valves] are similar to plugins in your tomcat which allows you to do pretty interesting things. A `Valve` element represents a component that will be inserted into the request processing pipeline.
+
+Say for example, a hacker tries to pull down your site by flooding request to your tomcat server. With the host which is making so much of requests, you can ban those requests in tomcat using {remote-addr-valve}[`org.apache.catalina.valves.RemoteAddrValve`]. Check out {valve-list}[the list is of Valves] that gets shipped with Tomcat.
+
+And that's not all. If you think you can build one of your own, go ahead and give something back to the community.
+
+== Use Load Balancing
+
+Sometimes your request load is so large that you tomcat keeps crashing all the time. You might think of having multiple tomcats with a load balancer. Check out {load-balancing}[load balancing documentation here].
+
+== Changes in web.xml
+
+Apart from the `web.xml` for each application, Tomcat itself has a `web.xml` for configuration of JSP and Servlet processing. There are some configuration which you need to set for Production environment.
+
+The entire documentation for the same is here.
+
+* `fork` - This specifies whether the compilation of the JSP will be done in a new JVM or not. Make sure this is set to true. You would not want the compilation of the JSP to be done in the same JVM as the running tomcat.
+* `development` - Specifies whether the Tomcat is running in Development mode or not. Make sure this value is set to false
+* `checkInterval` - This is the interval after which the JSPs are checked for any modification and new compilation unit needs to be generated. Usually for Production environments, the deployments are not ad-hoc and manually done. They are scheduled and done with deployment tools like {ant}[Ant] or {maven}[Maven]. Thus, you don't need to be checking the JSPs for any modification. Free the tomcat from this task so that it focuses more on request handling.
+
+== Enable Compression for Response
+
+Last but not the least, enable compression for the response output that you send out to the browser. This will enable faster transmission for responses to the clients thereby increasing usability of your application. Here is how you do it in `server.xml`
+
+[source,xml]
+----
+<Connector
+    acceptcount="100"
+    compressablemimetype="text/html,text/xml"
+    compression="on"
+    compressionminsize="2048"
+    nocompressionuseragents="gozilla, traviata"
+    port="8080"
+    redirectport="8443" />
+----
+
+Hope this helps you setting up your Tomcat next time. And also, if you have set it up already, check out what you missed. 🙂

@@ -1,0 +1,66 @@
+---
+type: "page"
+date: "2012-12-22"
+slug: "svn-setup-on-linux-box"
+title: "SVN Setup on Linux Box"
+description: "Step-by-step setup for an SVN repository on Linux with Apache authentication and repository permissions."
+tags: [ "linux", "subversion", "repository" ]
+series: []
+images:
+  - "/blog/2012/12/images/01_svn-setup-on-linux-box.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:hero-image: ../images/01_svn-setup-on-linux-box.jpeg
+
+
+
+
+
+image::{hero-image}[SVN setup on Linux box]
+
+== Create the Repository
+
+[source,bash]
+----
+-> sudo svnadmin create /var/svn/repositories/test
+----
+
+== Allow the Apache to read and write to the repository
+
+[source,bash]
+----
+-> sudo chown -R www-data:www-data /var/svn/repositories/test
+----
+
+== Create the permissions file with the first user.
+
+[source,bash]
+----
+-> sudo htpasswd -c /etc/subversion/passwd dragon
+----
+
+Subsequent users can be added by same command WITHOUT the `-c` option.
+
+== Edit the apache2.conf file
+
+[source,bash]
+----
+-> sudo gedit /etc/apache2/apache2.conf
+
+-> cat /etc/apache2/apache2.conf
+<Location /svn>
+     DAV svn
+     SVNParentPath /var/svn/repositories/
+     SVNListParentPath On
+     AuthType Basic
+     AuthName "Test"
+     AuthUserFile /etc/subversion/passwd
+     <LimitExcept GET PROPFIND OPTIONS REPORT>
+        Require valid-user
+     </LimitExcept>
+</Location>
+----

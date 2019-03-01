@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2019-03-01"
+slug: "parsing-json-really-quickly-lessons-learned"
+title: "Parsing JSON Really Quickly: Lessons Learned"
+description: "Lessons learned from the simdjson talk on parsing JSON really quickly, covering branch avoidance and wide registers."
+tags: [ "programming", "developer", "json" ]
+series: []
+images:
+  - "/reads/2019/03/images/01_parsing-json-really-quickly-lessons-learned.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.youtube.com/watch?v=wlvKAT7SZIQ
+:hero-image: ../images/01_parsing-json-really-quickly-lessons-learned.jpg
+:simdjson: https://simdjson.org/
+:wikipedia-wiki-single-instruction-multiple-data: https://en.wikipedia.org/wiki/Single_instruction,_multiple_data
+:oracle-en-java: https://docs.oracle.com/en/java
+:oracle-en-java-javase-16-docs-api-jdk-incubator-vector-jdk-incubator: https://docs.oracle.com/en/java/javase/16/docs/api/jdk.incubator.vector/jdk/incubator/vector/package-summary.html
+
+
+
+
+
+== Source - {source}[youtube.com]
+
+image::{hero-image}[Parsing JSON Really Quickly: Lessons Learned]
+
+{{< yt video="wlvKAT7SZIQ" >}}
+
+== Notes
+
+* Amazing talk by the author of {simdjson}[simdjson], the (probably) fastest JSON parser.
+* TL;DR:
+** Avoid branches (means you need to up your game for Bitwise operators)
+** Use wide registers (512bits) on modern CPUs
+* {wikipedia-wiki-single-instruction-multiple-data}[Single Instruction Multiple Data (SIMD)] based instructions in {oracle-en-java}[Java] are available by {oracle-en-java-javase-16-docs-api-jdk-incubator-vector-jdk-incubator}[Vector API] (still in incubator stage)

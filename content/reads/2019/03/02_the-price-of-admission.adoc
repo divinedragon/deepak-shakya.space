@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2019-03-02"
+slug: "the-price-of-admission"
+title: "The Price of Admission"
+description: "A relationship can always work, if the people involved are willing to make it work."
+tags: [ "life", "opinion", "relationship", "philosophy" ]
+series: []
+images:
+  - "/reads/2019/03/images/02_the-price-of-admission.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.youtube.com/watch?v=r1tCAXVsClw
+:hero-image: ../images/02_the-price-of-admission.jpg
+
+
+
+
+
+== Source - {source}[youtube.com]
+
+image::{hero-image}[The Price of Admission]
+
+{{< yt video="r1tCAXVsClw" >}}
+
+== Notes
+
+* I wonder if today's generation can ever really understand how powerful this is
+* A relationship only works if you behave mature. And being mature means, you understand what irritates you about the person you love, and know what buttons to trigger to irritate the person you love the most, and yet you chose to ignore that because this person loves you will all their heart.
+* A relationship can always work, if the people involved are willing to make it work. It cannot be any simpler than that.

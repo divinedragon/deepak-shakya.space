@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2021-07-01"
+slug: "why-dont-tech-companies-pay-their-engineers-to-stay"
+title: "Why Don't Tech Companies Pay Their Engineers to Stay?"
+description: "Why Don't Tech Companies Pay Their Engineers to Stay?"
+tags: [ "medium" ]
+series: []
+images:
+  - "/reads/2021/07/images/01_why-dont-tech-companies-pay-their-engineers-to-stay.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://marker.medium.com/why-dont-tech-companies-pay-their-engineers-to-stay-b9c7e4b751e9
+:hero-image: ../images/01_why-dont-tech-companies-pay-their-engineers-to-stay.jpg
+
+
+
+
+
+== Source - {source}[marker.medium.com]
+
+image::{hero-image}[Why Don't Tech Companies Pay Their Engineers to Stay?]
+
+== Notes
+
+* {source}[Why Don't Tech Companies Pay Their Engineers to Stay?]

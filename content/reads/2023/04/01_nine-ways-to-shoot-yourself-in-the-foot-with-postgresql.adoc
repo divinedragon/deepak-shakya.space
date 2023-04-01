@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2023-04-01"
+slug: "nine-ways-to-shoot-yourself-in-the-foot-with-postgresql"
+title: "Nine ways to shoot yourself in the foot with PostgreSQL"
+description: "Nine ways to shoot yourself in the foot with PostgreSQL"
+tags: [ "postgresql" ]
+series: []
+images:
+  - "/reads/2023/04/images/01_nine-ways-to-shoot-yourself-in-the-foot-with-postgresql.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://philbooth.me/blog/nine-ways-to-shoot-yourself-in-the-foot-with-postgresql
+:hero-image: ../images/01_nine-ways-to-shoot-yourself-in-the-foot-with-postgresql.jpg
+
+
+
+
+
+== Source - {source}[philbooth.me]
+
+image::{hero-image}[Nine ways to shoot yourself in the foot with PostgreSQL]
+
+== Notes
+
+* {source}[Nine ways to shoot yourself in the foot with PostgreSQL]
+** Wow this is nice

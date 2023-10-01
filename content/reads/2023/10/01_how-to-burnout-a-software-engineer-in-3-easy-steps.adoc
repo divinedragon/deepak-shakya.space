@@ -1,0 +1,74 @@
+---
+type: "page"
+date: "2023-10-01"
+slug: "how-to-burnout-a-software-engineer-in-3-easy-steps"
+title: "How to burnout a software engineer, in 3 easy steps"
+description: "How to burnout a software engineer, in 3 easy steps"
+tags: [ "software-engineering" ]
+series: []
+images:
+  - "/reads/2023/10/images/01_how-to-burnout-a-software-engineer-in-3-easy-steps.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://read.engineerscodex.com/p/how-to-burnout-a-software-engineer
+:hero-image: ../images/01_how-to-burnout-a-software-engineer-in-3-easy-steps.jpg
+:mastodon-world-divinedragon-113218071056891993: https://mastodon.world/@divinedragon/113218071056891993
+:justinjackson-ca-surfing: https://justinjackson.ca/surfing
+:justinjackson-ca-actions: https://justinjackson.ca/actions
+
+
+
+
+
+== Source - {source}[read.engineerscodex.com]
+
+image::{hero-image}[How to burnout a software engineer, in 3 easy steps]
+
+== Notes
+
+* {source}[How to burnout a software engineer, in 3 easy steps]
+** Steps
+*** 1. Don't trust your engineers
+*** 2. Introduce unnecessary, time-wasting processes
+*** 3. Don't ship code to customers.
+*** 4. Over-promise and under-deliver
+** Lessons
+*** Burnout doesn't necessarily come from hours worked.
+*** Burnout happens when my work doesn't matter.
+*** I need to be attached to the mission.
+*** Burnout is more common than I thought.
+** Wonderful Quotes
+*** _Perfectionism is often an excuse for procrastination._
+** Nice comic too that {mastodon-world-divinedragon-113218071056891993}[I posted]
+* {justinjackson-ca-surfing}[Business is Like Surfing]
+** Quite a wonderful analogy
+*** The founder steers and maneuvers their board (the product) to where the wave (the market) offers the most power and speed.
+*** How long a founder rides a wave is determined by its intrinsic energy, other surfers (competitors), the weather and surroundings (external events), and their skill in riding the wave where it has the most momentum.
+** Also, a great article to inspire yourself to start your entrepreneur journey
+** Lot's of references to additional articles
+* {justinjackson-ca-actions}[Ideas that Create Opportunities]
+** Podcast
+** Give a talk
+** Write a blog
+** Go to meetups
+** Take a course
+** Learn new skills
+** Get a remote job
+** Join a community
+** Grow your network
+** Promote your work
+** Go to a conference
+** Start a newsletter
+** Publish on YouTube
+** Apply for a new job
+** Create a side-project
+** Explore a new industry
+** Collaborate with a friend
+** Build something in public
+** Become an expert on a topic
+** Ship a free project on the internet
+** Sell a small product on the internet

@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-01-04"
+slug: "retries"
+title: "Retries"
+description: "Retries"
+tags: [ "computer-science" ]
+series: []
+images:
+  - "/reads/2024/01/images/04_retries.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://encore.dev/blog/retries
+:hero-image: ../images/04_retries.jpg
+
+
+
+
+
+== Source - {source}[encore.dev]
+
+image::{hero-image}[Retries]
+
+== Notes
+
+* {source}[Retries]
+** A visual explanation and everything related to Request Retrying

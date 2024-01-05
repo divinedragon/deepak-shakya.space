@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-01-05"
+slug: "bloom-filters"
+title: "Bloom Filters"
+description: "Bloom Filters"
+tags: [ "computer-science" ]
+series: []
+images:
+  - "/reads/2024/01/images/05_bloom-filters.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://samwho.dev/bloom-filters
+:hero-image: ../images/05_bloom-filters.jpg
+:wikipedia-wiki-bloom-filter: https://en.wikipedia.org/wiki/Bloom_filter
+
+
+
+
+
+== Source - {source}[samwho.dev]
+
+image::{hero-image}[Bloom Filters]
+
+== Notes
+
+* {source}[Bloom Filters]
+** A visual explanation and everything related to {wikipedia-wiki-bloom-filter}[Bloom Filters]

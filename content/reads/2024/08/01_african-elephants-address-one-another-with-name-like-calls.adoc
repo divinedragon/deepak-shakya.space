@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-08-01"
+slug: "african-elephants-address-one-another-with-name-like-calls"
+title: "African elephants address one another with name-like calls"
+description: "African elephants address one another with name-like calls"
+tags: [ "ai", "llm", "science", "nature" ]
+series: []
+images:
+  - "/reads/2024/08/images/01_african-elephants-address-one-another-with-name-like-calls.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://theconversation.com/african-elephants-address-one-another-with-name-like-calls-similar-to-humans-232096
+:hero-image: ../images/01_african-elephants-address-one-another-with-name-like-calls.jpg
+:earthspecies: https://www.earthspecies.org/
+:nature-articles-s41559-024-02420-w: https://www.nature.com/articles/s41559-024-02420-w
+
+
+
+
+
+== Source - {source}[theconversation.com]
+
+image::{hero-image}[African elephants address one another with name-like calls]
+
+== Notes
+
+* I am trying to make sense of the down pour of money by various companies to solve human problems, when I see so many real problems like Climate Change, should be so much front and center everywhere.
+* It is refreshing to see researchers using Machine Learning and Artificial Intelligence to be able to bring more visibility to the nature around us, and one of those research talking about {source}[Elephants using name-like calls], and use of Machine Learning to help with their study. I hope more efforts are put to projects like {earthspecies}[Earth Species] as opposed to finding new ways to make more money for corporate riches.
+* Quoting from the {source}[article] - _The model successfully {nature-articles-s41559-024-02420-w}[identified the recipient for 27.5%] of these calls - significantly better than what it would have achieved by randomly guessing. This result indicated that some rumbles contained information that allowed the model to identify the intended recipient of the call._

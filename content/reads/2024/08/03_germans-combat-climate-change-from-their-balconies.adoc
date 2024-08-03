@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-08-03"
+slug: "germans-combat-climate-change-from-their-balconies"
+title: "Germans Combat Climate Change From Their Balconies"
+description: "Germans Combat Climate Change From Their Balconies"
+tags: [ "science", "nature", "climate-change", "germany" ]
+series: []
+images:
+  - "/reads/2024/08/images/03_germans-combat-climate-change-from-their-balconies.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://archive.ph/20240729153259/https://www.nytimes.com/2024/07/29/business/germany-solar-panels-climate-change.html
+:hero-image: ../images/03_germans-combat-climate-change-from-their-balconies.jpg
+
+
+
+
+
+== Source - {source}[engineerscodex.com]
+
+image::{hero-image}[Germans Combat Climate Change From Their Balconies]
+
+== Notes
+
+* Plug-and-play solar panels are popping up in yards and on balcony railings across Germany, driven by bargain prices and looser regulations.
+* Start-up mentioned in the Article - solago

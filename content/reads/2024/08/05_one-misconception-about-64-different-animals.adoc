@@ -1,0 +1,49 @@
+---
+type: "page"
+date: "2024-08-05"
+slug: "one-misconception-about-64-different-animals"
+title: "One Misconception About 64 Different Animals"
+description: "One Misconception About 64 Different Animals"
+tags: [ "science", "nature", "fun" ]
+series: []
+images:
+  - "/reads/2024/08/images/05_one-misconception-about-64-different-animals.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.mentalfloss.com/posts/animal-misconceptions
+:hero-image: ../images/05_one-misconception-about-64-different-animals.jpg
+:wikipedia-wiki-sloth: https://en.wikipedia.org/wiki/Sloth
+:wikipedia-wiki-elephant: https://en.wikipedia.org/wiki/Elephant
+:wikipedia-wiki-cattle: https://en.wikipedia.org/wiki/Cattle
+:wikipedia-wiki-columbidae: https://en.wikipedia.org/wiki/Columbidae
+:sciencedaily-releases-2008-06-080613145535: https://www.sciencedaily.com/releases/2008/06/080613145535.htm
+:wikipedia-wiki-cat: https://en.wikipedia.org/wiki/Cat
+
+
+
+
+
+== Source - {source}[mentalfloss.com]
+
+image::{hero-image}[One Misconception About 64 Different Animals]
+
+== Notes
+
+* Misconception: {wikipedia-wiki-sloth}[Sloths] are lazy
+** {wikipedia-wiki-sloth}[Sloths] are notoriously slow but don't mistake their sluggishness for laziness. Their speed is due to a low metabolic rate, which means they need to conserve energy for survival - not for kicks.
+** I love sloths 🦥
+* Misconception: {wikipedia-wiki-elephant}[Elephants] are scared of mice
+** It's true that, just like humans, they don't particularly love it when little things come scurrying out and take them by surprise.
+** Elephants seem to react genuinely negatively to the insects, perhaps because they don't want to get them up their trunks.
+* Misconception: {wikipedia-wiki-cattle}[Cows] have four stomachs
+** While the digestion process is very different from how the human stomach works, it does take place in a single stomach, with some cud chewing along the way.
+* Misconception: {wikipedia-wiki-columbidae}[Pigeons] are stupid
+** {wikipedia-wiki-columbidae}[Pigeons] can remember over a hundred images and remember them two years later, can think abstractly, distinguish paintings, and, according to {sciencedaily-releases-2008-06-080613145535}[one report], have better self-cognition than some 3-year-old humans.
+** {wikipedia-wiki-columbidae}[Columbidae] - Bird family name of doves and pigeons
+* Misconception: {wikipedia-wiki-cat}[Cats] don't really care about their people
+** Cats actually do get attached to their owners and even view their humans as part of their family.
+** If your cat headbutts you or starts kneading their paws on you before curling up in your lap, rest assured it means you're loved.

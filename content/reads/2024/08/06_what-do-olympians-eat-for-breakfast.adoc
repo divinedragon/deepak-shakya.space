@@ -1,0 +1,67 @@
+---
+type: "page"
+date: "2024-08-06"
+slug: "what-do-olympians-eat-for-breakfast"
+title: "What Do Olympians Eat for Breakfast?"
+description: "What Do Olympians Eat for Breakfast?"
+tags: [ "fun", "sports", "olympics", "food" ]
+series: []
+images:
+  - "/reads/2024/08/images/06_what-do-olympians-eat-for-breakfast.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://archive.ph/20240724151840/https://www.nytimes.com/2024/07/24/well/eat/olympic-athletes-breakfast-nutrition.html
+:hero-image: ../images/06_what-do-olympians-eat-for-breakfast.jpg
+:breakfast-haley-batten: /reads/2024/08/images/breakfast-haley-batten.png
+:breakfast-luke-willian: /reads/2024/08/images/breakfast-luke-willian.png
+:breakfast-asia-hogan-rochester: /reads/2024/08/images/breakfast-asia-hogan-rochester.png
+:breakfast-kasra-mehdipournejad: /reads/2024/08/images/breakfast-kasra-mehdipournejad.png
+:breakfast-chuck-aoki: /reads/2024/08/images/breakfast-chuck-aoki.png
+:usainbolt: https://usainbolt.com/
+:archive-o-uzhyv-https-www-nbcsports-com-olympics-news-usain-bolt: https://archive.ph/o/uZhyV/https://www.nbcsports.com/olympics/news/usain-bolt-beijing-olympics-2008-chicken-nuggets
+:wikipedia-wiki-haley-batten: https://en.wikipedia.org/wiki/Haley_Batten
+:wikipedia-wiki-luke-willian: https://en.wikipedia.org/wiki/Luke_Willian
+:wikipedia-wiki-asia-hogan-rochester: https://en.wikipedia.org/wiki/Asia_Hogan-Rochester
+:wikipedia-wiki-kasra-mehdipournejad: https://en.wikipedia.org/wiki/Kasra_Mehdipournejad
+:wikipedia-wiki-chuck-aoki: https://en.wikipedia.org/wiki/Chuck_Aoki
+
+
+
+
+
+== Source - {source}[nytimes.com]
+
+image::{hero-image}[What Do Olympians Eat for Breakfast?]
+
+== Notes
+
+* {usainbolt}[Usain Bolt], for one, estimated that he ate {archive-o-uzhyv-https-www-nbcsports-com-olympics-news-usain-bolt}[100 McDonalds chicken nuggets] each day at the 2008 Beijing Olympics, because they were a familiar food he knew his stomach could handle. He went on to win three gold medals.
+* Current popular Olympic participants
+** {wikipedia-wiki-haley-batten}[Haley Batten] (Age - 25, Mountain Biking, US)
+*** Haley Batten has a race-day favorite that she also eats before hard workouts: pancakes topped with bananas and maple syrup. They're a good source of carbohydrates, she said. She usually eats roughly two to three hours before training or competing.
+
+image::{breakfast-haley-batten}[Haley Batten's Breakfast]
+
+** {wikipedia-wiki-luke-willian}[Luke Willian] (Age - 28, Triathlon, Australia)
+*** When Luke Willian woke up at 7:20 a.m. one day in July, he turned to his go-to breakfast: two cups of cornflakes with whole milk. He followed this meal with a hard open-water swim. After the swim, he ate two salami-and-cheese sandwiches and a cake bite at 10 a.m, for a mix of carbs and protein. Then he was off for an "easy" six-mile run, followed by a quick protein shake - and then a trip to a cafe for a latte and a piece of cheesecake. This was all before 11:30 in the morning.
+
+image::{breakfast-luke-willian}[Luke Willian's Breakfast]
+
+** {wikipedia-wiki-asia-hogan-rochester}[Asia Hogan-Rochester] (Age - 25, Rugby Sevens, Canada)
+*** At the athletes' village in Paris on Wednesday morning, they sampled the offerings with carbs and protein intake top of mind: granola with almond milk, watermelon, a croissant, yogurt and a few sides of chicken dim sum sausage, brie cheese and veggie pierogies.
+
+image::{breakfast-asia-hogan-rochester}[Asia Hogan-Rochester's Breakfast]
+
+** {wikipedia-wiki-kasra-mehdipournejad}[Kasra Mehdipournejad] (Age - 31, Taekwondo, Iran)
+*** Kasra started a recent day around 7 a.m., with a breakfast of banana pancakes with raspberries and blueberries. Three hours later, he snacked on cherries, blueberries and peaches, along with a boiled egg. At 10:30 a.m., exactly an hour before a strength training session with free weights, he had a shot of espresso.
+
+image::{breakfast-kasra-mehdipournejad}[Kasra Mehdipournejad's Breakfast]
+
+** {wikipedia-wiki-chuck-aoki}[Chuck Aoki] (Age - 33, Paralympic wheelchair rugby, US)
+*** His first meal was fruit and yogurt, around 7 a.m. His second, more substantial breakfast was turkey sausage, hash browns and scrambled eggs with hot sauce.
+
+image::{breakfast-chuck-aoki}[Chuck Aoki's Breakfast]

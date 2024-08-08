@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-08-08"
+slug: "5-annoying-things-in-vs-code-you-can-fix-right-now"
+title: "5 Annoying Things In VS Code You Can Fix Right Now"
+description: "5 Annoying Things In VS Code You Can Fix Right Now"
+tags: [ "tips-and-tricks", "vs-code", "productivity" ]
+series: []
+images:
+  - "/reads/2024/08/images/08_5-annoying-things-in-vs-code-you-can-fix-right-now.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://calebporzio.com/6-annoying-things-in-vs-code-you-can-fix-right-now
+:hero-image: ../images/08_5-annoying-things-in-vs-code-you-can-fix-right-now.jpg
+:code-visualstudio-docs-editor-custom-layout-tool-bars: https://code.visualstudio.com/docs/editor/custom-layout#_tool-bars
+:eclipse-downloads: https://www.eclipse.org/downloads/
+:calebporzio-post-images-1353159485-gif: https://calebporzio.com/post_images/1353159485.gif
+
+
+
+
+
+== Source - {source}[calebporzio.com]
+
+image::{hero-image}[5 Annoying Things In VS Code You Can Fix Right Now]
+
+== Notes
+
+* The most important one is the first one. {code-visualstudio-docs-editor-custom-layout-tool-bars}[Search Panel] crammed in the side bar was the biggest annoyance for me as well. I also use {eclipse-downloads}[Eclipse], and I am used to search results at the bottom. In {eclipse-downloads}[Eclipse], you could just move the panels around in whichever way you like, but I never thought you could do the same. Felt such a novice all this while. Here is how you can do it too (sourcing the gif directly from Caleb's post)
+
+image::{calebporzio-post-images-1353159485-gif}[Search Tool Re-position]

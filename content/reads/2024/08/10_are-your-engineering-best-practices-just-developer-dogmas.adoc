@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-08-10"
+slug: "are-your-engineering-best-practices-just-developer-dogmas"
+title: "Are your engineering 'best practices' just developer dogmas?"
+description: "Are your engineering 'best practices' just developer dogmas?"
+tags: [ "developer", "workplace" ]
+series: []
+images:
+  - "/reads/2024/08/images/10_are-your-engineering-best-practices-just-developer-dogmas.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://shiftmag.dev/software-engineering-best-practices-dogmas-1681/
+:hero-image: ../images/10_are-your-engineering-best-practices-just-developer-dogmas.jpg
+
+
+
+
+
+== Source - {source}[shiftmag.dev]
+
+image::{hero-image}[Are your engineering 'best practices' just developer dogmas?]
+
+== Notes
+
+* Everyone needs to talk to Igor from time to time
+* Also, I personally feel, things should always be purpose first. If they don't make sense today, you don't have to follow them.

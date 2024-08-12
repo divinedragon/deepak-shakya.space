@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-08-12"
+slug: "quiz-find-the-best-country-for-you"
+title: "Quiz: Find the Best Country for You"
+description: "Quiz: Find the Best Country for You"
+tags: [ "quiz", "life", "travel", "fun" ]
+series: []
+images:
+  - "/reads/2024/08/images/12_quiz-find-the-best-country-for-you.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.usnews.com/news/best-countries/articles/quiz-find-the-best-country-for-you
+:hero-image: ../images/12_quiz-find-the-best-country-for-you.jpg
+
+
+
+
+
+== Source - {source}[usnews.com]
+
+image::{hero-image}[Quiz: Find the Best Country for You]
+
+== Notes
+
+* I got Switzerland 😄. I knew it already

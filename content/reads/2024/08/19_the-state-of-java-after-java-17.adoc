@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-08-19"
+slug: "the-state-of-java-after-java-17"
+title: "The state of Java after Java 17"
+description: "The state of Java after Java 17"
+tags: [ "developer", "code", "programming", "java" ]
+series: []
+images:
+  - "/reads/2024/08/images/19_the-state-of-java-after-java-17.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://newrelic.com/blog/nerdlog/state-of-java-2022
+:hero-image: ../images/19_the-state-of-java-after-java-17.jpg
+:oracle-java: https://www.oracle.com/java/
+:aws-amazon-corretto: https://aws.amazon.com/corretto/
+:adoptium: https://adoptium.net/
+:azul-downloads-zulu: https://www.azul.com/downloads/#zulu
+:developers-redhat-products-openjdk-overview: https://developers.redhat.com/products/openjdk/overview
+:adoptopenjdk-icedtea-web: https://adoptopenjdk.net/icedtea-web.html
+
+
+
+
+
+== Source - {source}[newrelic.com]
+
+image::{hero-image}[The state of Java after Java 17]
+
+== Notes
+
+* While the vast majority of applications operated on Java 8 (84.48%) as of March 2020, nearly half (48%) of applications now use Java 11 in production, compared to 46.5% of applications in Java 8.
+* While {oracle-java}[Oracle] still leads the market at 34.5%, Amazon has grown to support 22% of the market with {aws-amazon-corretto}[Amazon Corretto]. Additionally, four other vendors command a market share of at least 5%: {adoptium}[Eclipse Adoptium (11.5%)], {azul-downloads-zulu}[Azul Systems (8.2%)], {developers-redhat-products-openjdk-overview}[Red Hat (6%)], and {adoptopenjdk-icedtea-web}[IcedTea (5.4%)]

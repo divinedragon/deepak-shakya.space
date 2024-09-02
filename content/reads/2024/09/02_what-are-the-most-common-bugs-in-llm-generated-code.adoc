@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-09-02"
+slug: "what-are-the-most-common-bugs-in-llm-generated-code"
+title: "What are the most common bugs in LLM-generated code?"
+description: "What are the most common bugs in LLM-generated code?"
+tags: [ "programming", "developer", "code", "ai", "llm" ]
+series: []
+images:
+  - "/reads/2024/09/images/02_what-are-the-most-common-bugs-in-llm-generated-code.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://rdel.substack.com/p/rdel-57-what-are-the-most-common
+:hero-image: ../images/02_what-are-the-most-common-bugs-in-llm-generated-code.jpg
+
+
+
+
+
+== Source - {source}[rdel.substack.com]
+
+image::{hero-image}[What are the most common bugs in LLM-generated code?]
+
+== Notes
+
+* The most common bug patterns included
+** _Misinterpretations (20.77%)_: where the LLM-generated code deviates from the intended functionality described in the prompt
+** _Missing Corner Cases (15.27%)_: where the LLM produces code that works for typical inputs but fails to account for less common or edge cases.
+** _Hallucinated Objects (9.57%)_: where LLMs generate code that references objects or functions that do not exist, leading to execution errors.
+* Recommendations for teams/leaders
+** Implement Rigorous Testing Frameworks - To catch bugs
+** Enhance Code Review Processes - Consider LLM code to be written by Junior Developer
+** Set Rules - Guidance on which topics to avoid using LLMs to generate code
+** Provide Training - Better prompts and workflows to reduce errors in generated code

@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-09-05"
+slug: "svg-coding-examples-useful-recipes-for-writing-vectors-by-hand"
+title: "SVG Coding Examples: Useful Recipes For Writing Vectors By Hand"
+description: "SVG Coding Examples: Useful Recipes For Writing Vectors By Hand"
+tags: [ "programming", "developer", "code", "graphics", "svg" ]
+series: []
+images:
+  - "/reads/2024/09/images/05_svg-coding-examples-useful-recipes-for-writing-vectors-by-hand.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.smashingmagazine.com/2024/09/svg-coding-examples-recipes-writing-vectors-by-hand/
+:hero-image: ../images/05_svg-coding-examples-useful-recipes-for-writing-vectors-by-hand.jpg
+
+
+
+
+
+== Source - {source}[smashingmagazine.com]
+
+image::{hero-image}[SVG Coding Examples: Useful Recipes For Writing Vectors By Hand]
+
+== Notes
+
+* A very detailed guide to create SVGs manually

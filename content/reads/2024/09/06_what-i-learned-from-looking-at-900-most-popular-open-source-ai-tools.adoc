@@ -1,0 +1,51 @@
+---
+type: "page"
+date: "2024-09-06"
+slug: "what-i-learned-from-looking-at-900-most-popular-open-source-ai-tools"
+title: "What I learned from looking at 900 most popular open source AI tools"
+description: "What I learned from looking at 900 most popular open source AI tools"
+tags: [ "programming", "developer", "code", "ai", "llm", "open-source" ]
+series: []
+images:
+  - "/reads/2024/09/images/06_what-i-learned-from-looking-at-900-most-popular-open-source-ai-tools.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://huyenchip.com/2024/03/14/ai-oss.html
+:hero-image: ../images/06_what-i-learned-from-looking-at-900-most-popular-open-source-ai-tools.jpg
+
+
+
+
+
+== Source - {source}[gomakethings.com]
+
+image::{hero-image}[What I learned from looking at 900 most popular open source AI tools]
+
+== Notes
+
+* The new AI stack
+** Infrastructure
+*** Compute Management - skypilot
+*** Data Management - faiss, milvus, qdrant, lancedb
+*** Serving - vllm, NVIDIA's Triton
+*** Monitoring
+** Model Development
+*** Dataset Engineering
+*** Inference optimization ggml, openai/triton
+*** Modeling and Training - transformers, pytorch, DeepSpeed
+** Application development
+*** Prompt Engineering
+*** AI interface
+*** RAG
+*** Evaluation
+* Applications
+** Coding - 30.9%
+** Bots - 29.8%
+** Info Aggregation - 13.3%
+** Image Production - 12.2%
+** Workflow Automation - 10.5%
+** Writing - 3.3%

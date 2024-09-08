@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-09-08"
+slug: "vinted-search-scaling-chapter-8-goodbye-elasticsearch-hello-vespa-search-engine"
+title: "Vinted Search Scaling Chapter 8: Goodbye Elasticsearch, Hello Vespa Search Engine"
+description: "Vinted Search Scaling Chapter 8: Goodbye Elasticsearch, Hello Vespa Search Engine"
+tags: [ "developer", "elastic-search", "search" ]
+series: []
+images:
+  - "/reads/2024/09/images/08_vinted-search-scaling-chapter-8-goodbye-elasticsearch-hello-vespa-search-engine.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://vinted.engineering/2024/09/05/goodbye-elasticsearch-hello-vespa/
+:hero-image: ../images/08_vinted-search-scaling-chapter-8-goodbye-elasticsearch-hello-vespa-search-engine.jpg
+:vinted: https://www.vinted.com/
+:vespa: https://vespa.ai/
+
+
+
+
+
+== Source - {source}[vinted.engineering]
+
+image::{hero-image}[Vinted Search Scaling Chapter 8: Goodbye Elasticsearch, Hello Vespa Search Engine]
+
+== Notes
+
+{vinted}[Vinted] transitioned from Elasticsearch to {vespa}[Vespa] to improve its recommendation system's scalability, efficiency, and flexibility. Key points from their journey include:
+
+* _Limitations of Elasticsearch_: While Elasticsearch was powerful, it struggled with specific demands such as low-latency vector searches with metadata-based filtering, essential for personalized recommendations.
+* _Evaluation of Vespa_: Vespa offered first-class support for machine learning-based search and ranking, real-time data updates, and flexibility for metadata filtering. It also aligned with Vinted's preference for open-source software.
+* _Performance Benchmarks_: Vespa demonstrated superior performance, achieving 3.8x faster document indexing and 8x higher query throughput with significantly lower latency.
+* _Adoption Results_: Vespa simplified configuration, provided detailed monitoring, and improved scalability while ensuring user satisfaction during A/B testing.

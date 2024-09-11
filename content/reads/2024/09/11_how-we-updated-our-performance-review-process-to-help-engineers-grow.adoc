@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-09-11"
+slug: "how-we-updated-our-performance-review-process-to-help-engineers-grow"
+title: "How we updated our Performance Review process to help engineers grow"
+description: "How we updated our Performance Review process to help engineers grow"
+tags: [ "developer", "appraisals", "salary" ]
+series: []
+images:
+  - "/reads/2024/09/images/11_how-we-updated-our-performance-review-process-to-help-engineers-grow.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://eng.wealthfront.com/2024/09/06/how-we-updated-our-performance-review-process-to-help-engineers-grow/
+:hero-image: ../images/11_how-we-updated-our-performance-review-process-to-help-engineers-grow.jpg
+
+
+
+
+
+== Source - {source}[eng.wealthfront.com]
+
+image::{hero-image}[How we updated our Performance Review process to help engineers grow]
+
+== Notes
+
+* I liked the `Responsibility` aspect. This allows to get a broader understanding, ownership, and support for individuals. Otherwise, people just review technical aspects. Responsibility aspect will allow Engineers who remain in cocoon to come out. It also will promote collaboration with-in and cross-functional teams.

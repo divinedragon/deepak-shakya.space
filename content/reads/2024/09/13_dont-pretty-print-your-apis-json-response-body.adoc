@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-09-13"
+slug: "dont-pretty-print-your-apis-json-response-body"
+title: "Don't pretty print your API's JSON response body"
+description: "Don't pretty print your API's JSON response body"
+tags: [ "programming", "developer", "tips-and-tricks", "json", "api" ]
+series: []
+images:
+  - "/reads/2024/09/images/13_dont-pretty-print-your-apis-json-response-body.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.jvt.me/posts/2024/09/16/api-pretty/
+:hero-image: ../images/13_dont-pretty-print-your-apis-json-response-body.jpg
+:github-jqlang-jq: https://github.com/jqlang/jq
+
+
+
+
+
+== Source - {source}[jvt.me]
+
+image::{hero-image}[Don't pretty print your API's JSON response body]
+
+== Notes
+
+* Do not use pretty-printed JSON. Why?
+** You save bandwidth during transfer since the unformatted JSON is smaller is size
+** Less overhead during serializing/de-serializing
+* If you still need the pretty printed JSON because you are debugging
+** Use utilities like {github-jqlang-jq}[`jq`] or Javascript console
+** Request a pretty-printed JSON as part request param (`?pretty=true`)
+* I think most libraries are already configured by default, unless the pretty-printing is explicitly enabled by developer. It might be hard to find such a developer who is doing this, but life always has it's way of surprising 😄

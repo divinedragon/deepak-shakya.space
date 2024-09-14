@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-09-14"
+slug: "amazons-return-to-office-message-from-ceo-andy-jassy-strengthening-our-culture-and-teams"
+title: "Amazon's Return to Office - Message from CEO Andy Jassy: Strengthening our culture and teams"
+description: "Amazon's Return to Office - Message from CEO Andy Jassy: Strengthening our culture and teams"
+tags: [ "programming", "developer", "workplace", "amazon" ]
+series: []
+images:
+  - "/reads/2024/09/images/14_amazons-return-to-office-message-from-ceo-andy-jassy-strengthening-our-culture-and-teams.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio
+:hero-image: ../images/14_amazons-return-to-office-message-from-ceo-andy-jassy-strengthening-our-culture-and-teams.jpg
+
+
+
+
+
+== Source - {source}[aboutamazon.com]
+
+image::{hero-image}[Amazon's Return to Office - Message from CEO Andy Jassy: Strengthening our culture and teams]
+
+== Notes
+
+* As if Amazon stopped making money since the work from home policy got in place with Covid-19 pandemic. As of today, Amazon stock is up by 118% since Jan-2020.

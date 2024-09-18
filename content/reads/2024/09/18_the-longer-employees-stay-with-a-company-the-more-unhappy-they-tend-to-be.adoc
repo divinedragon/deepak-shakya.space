@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-09-18"
+slug: "the-longer-employees-stay-with-a-company-the-more-unhappy-they-tend-to-be"
+title: "The longer employees stay with a company, the more unhappy they tend to be"
+description: "The longer employees stay with a company, the more unhappy they tend to be"
+tags: [ "workplace", "opinion" ]
+series: []
+images:
+  - "/reads/2024/09/images/18_the-longer-employees-stay-with-a-company-the-more-unhappy-they-tend-to-be.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.hr-brew.com/stories/2024/09/16/the-longer-employees-stay-with-a-company-the-more-unhappy-they-tend-to-be
+:hero-image: ../images/18_the-longer-employees-stay-with-a-company-the-more-unhappy-they-tend-to-be.jpg
+:bamboohr-resources-guides-employee-happiness-index-employee-tenure: https://www.bamboohr.com/resources/guides/employee-happiness-index#employee-tenure-not-correlating-to-happiness
+
+
+
+
+
+== Source - {source}[hr-brew.com]
+
+image::{hero-image}[The longer employees stay with a company, the more unhappy they tend to be]
+
+== Notes
+
+* Employees who've been with a company an average of less than three years are 3% happier than those who've been with a company three or more years, according to a {bamboohr-resources-guides-employee-happiness-index-employee-tenure}[BambooHR analysis] of employee satisfaction data from January 2020 to June 2024.
+* That means, one should be switching jobs every 3 years 😅

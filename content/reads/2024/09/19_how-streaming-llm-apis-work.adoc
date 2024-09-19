@@ -1,0 +1,57 @@
+---
+type: "page"
+date: "2024-09-19"
+slug: "how-streaming-llm-apis-work"
+title: "How streaming LLM APIs work"
+description: "How streaming LLM APIs work"
+tags: [ "ai", "llm", "programming", "streaming", "http" ]
+series: []
+images:
+  - "/reads/2024/09/images/19_how-streaming-llm-apis-work.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://til.simonwillison.net/llms/streaming-llm-apis
+:hero-image: ../images/19_how-streaming-llm-apis-work.jpg
+:mozilla-en-us-docs-web-api-server-sent-events-using-server-sent: https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events#sending_events_from_the_server
+:curl-se-docs-manpage-n: https://curl.se/docs/manpage.html#-N
+
+
+
+
+
+== Source - {source}[simonwillison.net]
+
+image::{hero-image}[How streaming LLM APIs work]
+
+== Notes
+
+* The response is returned with Header - {mozilla-en-us-docs-web-api-server-sent-events-using-server-sent}[`Content-Type: text/event-stream`]
+* The response is sent in parts/blocks which are split by a sequence of `\r\n\r\n`
+* Each block contains information starts with `data:`
+* For curl, use the {curl-se-docs-manpage-n}[`--no-buffer`] option to see the data as it comes from the Server.
+* Example as taken verbatim from {source}[Simon's article]
+
+[source,bash]
+----
+curl https://api.openai.com/v1/chat/completions \
+    -H "Content-Type: application/json" \
+    -H "Authorization: Bearer $OPENAI_API_KEY" \
+    -d '
+    {
+      "model": "gpt-4o-mini",
+      "messages": [{"role": "user", "content": "Tell me a joke"}],
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      }
+    }' \
+    --no-buffer
+
+data: {"id":"chatcmpl-A8dyC7f6pKkQ516qqRHK6ep7Z3yG9","object":"chat.completion.chunk","created":1726623632,"model":"gpt-4o-mini-2024-07-18","system_fingerprint":"fp_483d39d857","choices":[{"index":0,"delta":{"role":"assistant","content":"","refusal":null},"logprobs":null,"finish_reason":null}],"usage":null}
+
+data: {"id":"chatcmpl-A8dyC7f6pKkQ516qqRHK6ep7Z3yG9","object":"chat.completion.chunk","created":1726623632,"model":"gpt-4o-mini-2024-07-18","system_fingerprint":"fp_483d39d857","choices":[{"index":0,"delta":{"content":"Why"},"logprobs":null,"finish_reason":null}],"usage":null}
+----

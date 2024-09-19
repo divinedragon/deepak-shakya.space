@@ -1,0 +1,118 @@
+---
+type: "page"
+date: "2024-09-19"
+slug: "dataset-hunt"
+title: "Dataset Hunt"
+description: "Find the Perfect Dataset for Your AI Projects. Your one-stop directory for exploring and accessing open datasets."
+tags: [ "website", "databases", "data-science", "tools", "analytics", "dataset" ]
+series: []
+images:
+  - "/bookmarks/2024/09/images/19_dataset-hunt.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://datasethunt.webflow.io/
+:dataset-search: https://datasetsearch.research.google.com/
+:physionet: https://physionet.org/content/?topic=
+:kaggle: https://www.kaggle.com/datasets
+:dryad: https://datadryad.org/search?utf8=%E2%9C%93&q=
+:data-gov: https://data.gov/
+:stanford-aimi: https://aimi.stanford.edu/shared-datasets
+:hugging-face: https://huggingface.co/datasets
+:papers-with-code: https://paperswithcode.com/datasets
+:uci-repository: https://archive.ics.uci.edu/datasets
+:european-data: https://data.europa.eu/data/datasets?query=&locale=en
+:mendeley-data: https://data.mendeley.com/research-data/
+:icpsr: https://www.icpsr.umich.edu/web/ICPSR/search/studies?q=
+:pangaea: https://www.pangaea.de/
+:harvard-dataverse: https://dataverse.harvard.edu/dataverse/harvard?q=
+:nyc-open-data: https://opendata.cityofnewyork.us/
+:github: https://github.com/search?q=dataset&type=repositories
+:re3data: https://www.re3data.org/search?query=
+:nasa-s-open-data: https://data.nasa.gov/browse/?limitTo=dataset
+:r-datasets-subreddit: https://www.reddit.com/r/datasets/
+:datacite-commons: https://commons.datacite.org/
+:figshare: https://figshare.com/
+:oecd: https://www.oecd.org/en/data.html
+:datahub: https://datahub.io/collections
+:five-thirtyeight: https://data.fivethirtyeight.com/
+:world-bank-open-data: https://data.worldbank.org/
+:nasa-s-earthdata: https://www.earthdata.nasa.gov/
+:scale-ai-open-data: https://scale.com/open-av-datasets
+:hero-image: ../images/19_dataset-hunt.jpg
+
+
+
+
+
+{website}[Dataset Hunt] - Find the Perfect Dataset for Your AI Projects. Your one-stop directory for exploring and accessing open datasets.
+
+image::{hero-image}[Dataset Hunt Screenshot]
+
+Find the Perfect Dataset for Your AI Projects. Your one-stop directory for exploring and accessing open datasets.
+
+Available Dataset providers:
+
+* {dataset-search}[Dataset search]
+* {physionet}[Physionet]
+* {kaggle}[Kaggle]
+* {dryad}[Dryad]
+* {data-gov}[Data.gov]
+* {stanford-aimi}[Stanford AIMI]
+* {hugging-face}[Hugging Face]
+* {papers-with-code}[Papers with Code]
+* {uci-repository}[UCI Repository]
+* {european-data}[European data]
+* {mendeley-data}[Mendeley Data]
+* {icpsr}[ICPSR]
+* {pangaea}[PANGAEA]
+* {harvard-dataverse}[Harvard Dataverse]
+* {nyc-open-data}[NYC Open Data]
+* {github}[GitHub]
+* {re3data}[Re3data]
+* {nasa-s-open-data}[NASA's open data]
+* {r-datasets-subreddit}[r/Datasets subreddit]
+* {datacite-commons}[DataCite Commons]
+* {figshare}[Figshare]
+* {oecd}[OECD]
+* {datahub}[DataHub]
+* {five-thirtyeight}[Five ThirtyEight]
+* {world-bank-open-data}[World Bank Open Data]
+* {nasa-s-earthdata}[NASA's Earthdata]
+* {scale-ai-open-data}[Scale AI Open data]
+
+
+
+== Links
+
+* Website - {website}[datasethunt.webflow.io]
+* {dataset-search}[Dataset search]
+* {physionet}[Physionet]
+* {kaggle}[Kaggle]
+* {dryad}[Dryad]
+* {data-gov}[Data.gov]
+* {stanford-aimi}[Stanford AIMI]
+* {hugging-face}[Hugging Face]
+* {papers-with-code}[Papers with Code]
+* {uci-repository}[UCI Repository]
+* {european-data}[European data]
+* {mendeley-data}[Mendeley Data]
+* {icpsr}[ICPSR]
+* {pangaea}[PANGAEA]
+* {harvard-dataverse}[Harvard Dataverse]
+* {nyc-open-data}[NYC Open Data]
+* {github}[GitHub]
+* {re3data}[Re3data]
+* {nasa-s-open-data}[NASA's open data]
+* {r-datasets-subreddit}[r/Datasets subreddit]
+* {datacite-commons}[DataCite Commons]
+* {figshare}[Figshare]
+* {oecd}[OECD]
+* {datahub}[DataHub]
+* {five-thirtyeight}[Five ThirtyEight]
+* {world-bank-open-data}[World Bank Open Data]
+* {nasa-s-earthdata}[NASA's Earthdata]
+* {scale-ai-open-data}[Scale AI Open data]

@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-09-20"
+slug: "infinite-dataset-hub"
+title: "Infinite Dataset Hub"
+description: "An endless catalog of datasets, created just for you. It can generate data on any subject/topic"
+tags: [ "website", "databases", "data-science", "tools", "analytics", "dataset", "fun" ]
+series: []
+images:
+  - "/bookmarks/2024/09/images/20_infinite-dataset-hub.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://huggingface.co/spaces/infinite-dataset-hub/infinite-dataset-hub
+:hero-image: ../images/20_infinite-dataset-hub.jpg
+
+
+
+
+
+{website}[Infinite Dataset Hub] - An endless catalog of datasets, created just for you. It can generate data on any subject/topic
+
+image::{hero-image}[Infinite Dataset Hub Screenshot]
+
+An endless catalog of datasets, created just for you. It can generate data on any subject/topic
+
+
+
+== Links
+
+* Website - {website}[huggingface.co/spaces/infinite-dataset-hub/infinite-dataset-hub]

@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-09-21"
+slug: "what-kind-of-writer-is-chatgpt"
+title: "What Kind of Writer Is ChatGPT"
+description: "What Kind of Writer Is ChatGPT"
+tags: [ "programming", "developer", "code", "ai", "llm", "chatgpt" ]
+series: []
+images:
+  - "/reads/2024/09/images/21_what-kind-of-writer-is-chatgpt.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://archive.ph/20241020180102/https://www.newyorker.com/culture/annals-of-inquiry/what-kind-of-writer-is-chatgpt#selection-889.105-893.279
+:hero-image: ../images/21_what-kind-of-writer-is-chatgpt.jpg
+
+
+
+
+
+== Source - {source}[newyorker.com]
+
+image::{hero-image}[What Kind of Writer Is ChatGPT]
+
+== Notes
+
+* Writing (ok images as well) is probably the best suited use cases for GenerativeAI.
+* My concern is always when you take that and try to solve every conceivable problem in every domain
+* The mindless grit to ride the wave is what deters to use GenerativeAI in places where it can really excel

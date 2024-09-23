@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-09-23"
+slug: "hacking-misconfigured-aws-s3-buckets-a-complete-guide"
+title: "Hacking misconfigured AWS S3 buckets: A complete guide"
+description: "Hacking misconfigured AWS S3 buckets: A complete guide"
+tags: [ "programming", "developer", "code", "hacking", "aws", "s3", "security" ]
+series: []
+images:
+  - "/reads/2024/09/images/23_hacking-misconfigured-aws-s3-buckets-a-complete-guide.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://blog.intigriti.com/hacking-tools/hacking-misconfigured-aws-s3-buckets-a-complete-guide
+:hero-image: ../images/23_hacking-misconfigured-aws-s3-buckets-a-complete-guide.jpg
+
+
+
+
+
+== Source - {source}[blog.intigriti.com]
+
+image::{hero-image}[Hacking misconfigured AWS S3 buckets: A complete guide]
+
+== Notes
+
+* It's so amazing how small mis-configurations become vulnerabilities and attack vectors
+* Tools are worth evaluating
+** /saves/s3-enum/[S3enum]
+** /saves/cloud-enum/[cloud_enum]
+** /saves/lazy-s3/[lazy-s3]
+** /saves/aws-extender/[aws-extender]
+** /saves/nuclei/[nuclei]

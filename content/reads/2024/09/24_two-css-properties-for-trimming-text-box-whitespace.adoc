@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-09-24"
+slug: "two-css-properties-for-trimming-text-box-whitespace"
+title: "Two CSS Properties for Trimming Text Box Whitespace"
+description: "Two CSS Properties for Trimming Text Box Whitespace"
+tags: [ "css", "tips-and-tricks", "web" ]
+series: []
+images:
+  - "/reads/2024/09/images/24_two-css-properties-for-trimming-text-box-whitespace.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://css-tricks.com/two-css-properties-for-trimming-text-box-whitespace/
+:hero-image: ../images/24_two-css-properties-for-trimming-text-box-whitespace.jpg
+:caniuse-css-text-box-trim: https://caniuse.com/css-text-box-trim
+
+
+
+
+
+== Source - {source}[css-tricks.com]
+
+image::{hero-image}[Two CSS Properties for Trimming Text Box Whitespace]
+
+== Notes
+
+* CSS properties (experimental) - {caniuse-css-text-box-trim}[text-box-trim, text-box-edge, text-box]
+* CSS has come a long way in-terms of how much you can control the style
+* While we usually just rely on design libraries, it is so important for developers of design system libraries to know about such properties to allow seamless usage.
+* Reminds me of 100-page PDF back around in 2010s just on the property - `text-align`
+
+[2]: https://developer.mozilla.org/en-US/docs/Web/CSS/text-align

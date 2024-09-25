@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-09-25"
+slug: "video-calling-tools"
+title: "Video Calling Tools"
+description: "This project enables easy one-to-one video calls directly from your web browser using WebRTC technology."
+tags: [ "tools", "video", "calls", "meeting", "open-source", "github", "web-rtc" ]
+series: []
+images:
+  - "/bookmarks/2024/09/images/25_video-calling-tools.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/miroslavpejic85/call-me
+:hero-image: ../images/25_video-calling-tools.png
+
+
+
+
+
+{github}[Video Calling Tools] - This project enables easy one-to-one video calls directly from your web browser using WebRTC technology.
+
+image::{hero-image}[Call-Me Screenshot]
+
+== {github}[Call Me]
+
+This project enables easy one-to-one video calls directly from your web browser using WebRTC technology.
+
+
+
+== Links
+
+* Repository - {github}[@miroslavpejic85/call-me]

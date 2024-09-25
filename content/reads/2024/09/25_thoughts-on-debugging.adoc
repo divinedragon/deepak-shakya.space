@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-09-25"
+slug: "thoughts-on-debugging"
+title: "Thoughts on Debugging"
+description: "Thoughts on Debugging"
+tags: [ "programming", "developer", "code", "tips-and-tricks", "debugging" ]
+series: []
+images:
+  - "/reads/2024/09/images/25_thoughts-on-debugging.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://catskull.net/thoughts-on-debugging.html
+:hero-image: ../images/25_thoughts-on-debugging.jpg
+
+
+
+
+
+== Source - {source}[catskull.net]
+
+image::{hero-image}[Thoughts on Debugging]
+
+== Notes
+
+* One simple rule for debugging - _Reproduce the issue._
+** Reproducing the issue should be the team's number 1 priority. The issue must be reproduced exactly, not just symptoms of the same behavior.
+* Logging
+** If we can observe the patterns in the logs while reproducing the issue, then we can observe the patterns for the original instances of the issue.
+* Finally a word of caution to those junior engineers among us:
+** There is no such thing as a favor in business.
+* Absolutely loved the whole debugging narration. Couldn't relate and agree more. 😇

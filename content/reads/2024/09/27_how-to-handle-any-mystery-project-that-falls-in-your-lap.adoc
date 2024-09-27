@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-09-27"
+slug: "how-to-handle-any-mystery-project-that-falls-in-your-lap"
+title: "How to handle any mystery project that falls in your lap"
+description: "How to handle any mystery project that falls in your lap"
+tags: [ "developer", "leadership", "project" ]
+series: []
+images:
+  - "/reads/2024/09/images/27_how-to-handle-any-mystery-project-that-falls-in-your-lap.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://shiftmag.dev/how-to-handle-any-mystery-project-that-falls-in-your-lap-3761/
+:hero-image: ../images/27_how-to-handle-any-mystery-project-that-falls-in-your-lap.jpg
+
+
+
+
+
+== Source - {source}[shiftmag.dev]
+
+image::{hero-image}[How to handle any mystery project that falls in your lap]
+
+== Notes
+
+* Bring people together
+* Have the procedures in place
+* Get your hands dirty
+* Anything which is not important and taking your time, push it out to backlog
+* Fast cycle PoCs - Remember, it doesn't have to be perfect
+* Reaping rewards
+** Let the team grow
+** Profit

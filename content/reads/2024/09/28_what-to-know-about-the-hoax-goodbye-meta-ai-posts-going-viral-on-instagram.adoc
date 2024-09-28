@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-09-28"
+slug: "what-to-know-about-the-hoax-goodbye-meta-ai-posts-going-viral-on-instagram"
+title: "What to know about the hoax 'Goodbye Meta AI' posts going viral on Instagram"
+description: "What to know about the hoax 'Goodbye Meta AI' posts going viral on Instagram"
+tags: [ "ai", "llm", "humans", "facepalm", "social-media" ]
+series: []
+images:
+  - "/reads/2024/09/images/28_what-to-know-about-the-hoax-goodbye-meta-ai-posts-going-viral-on-instagram.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://abcnews.go.com/GMA/News/hoax-goodbye-meta-ai-posts-viral-instagram/story?id=114118866
+:hero-image: ../images/28_what-to-know-about-the-hoax-goodbye-meta-ai-posts-going-viral-on-instagram.jpg
+
+
+
+
+
+== Source - {source}[abcnews.go.com]
+
+image::{hero-image}[What to know about the hoax 'Goodbye Meta AI' posts going viral on Instagram]
+
+== Notes
+
+* And there you have Humans being humans, and behaving like herds of cattle 🤦‍♂️
+* So much effort on making people a bit more responsible and doing a bit of research before following a trend, nope, humans won't listen.

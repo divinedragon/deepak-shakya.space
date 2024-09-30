@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-09-30"
+slug: "make-it-work-make-it-right-make-it-fast"
+title: "Make It Work, Make It Right, Make It Fast"
+description: "Make It Work, Make It Right, Make It Fast"
+tags: [ "science", "ai", "llm", "nature" ]
+series: []
+images:
+  - "/reads/2024/09/images/30_make-it-work-make-it-right-make-it-fast.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://wiki.c2.com/?MakeItWorkMakeItRightMakeItFast#
+:hero-image: ../images/30_make-it-work-make-it-right-make-it-fast.jpg
+
+
+
+
+
+== Source - {source}[wiki.c2.com]
+
+image::{hero-image}[Make It Work, Make It Right, Make It Fast]
+
+== Notes
+
+* I particularly resonate with this interpretation
+** I always interpreted this phrase in terms of business needs, not coding standards.
+*** 1. Meet the minimum requirements for the business to call project a success. (Make it work.)
+*** 2. Add bells and whistles to make the program less prone to error and more feature rich. (Make it right.)
+*** 3. Find and eliminate waste in the process. Some assumptions from the start will have been incorrect. Remove unnecessary business logic. Included in this step is to improve code for better performance. (Make it fast.)
+* Relates to previous article - /reads/let-small-fires-burn/[Let small fires burn]

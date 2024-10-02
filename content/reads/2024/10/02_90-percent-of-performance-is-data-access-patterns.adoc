@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-10-02"
+slug: "90-percent-of-performance-is-data-access-patterns"
+title: "90% of performance is data access patterns"
+description: "90% of performance is data access patterns"
+tags: [ "programming", "performance", "system-design" ]
+series: []
+images:
+  - "/reads/2024/10/images/02_90-percent-of-performance-is-data-access-patterns.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://swizec.com/blog/90p-of-performance-is-data-access-patterns/
+:hero-image: ../images/02_90-percent-of-performance-is-data-access-patterns.jpg
+
+
+
+
+
+== Source - {source}[swizec.com]
+
+image::{hero-image}[90% of performance is data access patterns]
+
+== Notes
+
+* Underlines the importance of why understanding the data access mechanisms/patterns is important. It is sad, that sometimes this gets overlooked.
+* Especially in teams where frontend and backend teams are different and they are working in silos or not looking the functionality from end-to-end perspective.
+* A better understanding of the underlying dependencies or upstream dependencies can really help design systems better.

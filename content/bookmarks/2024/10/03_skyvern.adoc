@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-10-03"
+slug: "skyvern"
+title: "skyvern - Automate browser-based workflows"
+description: "Automate browser-based workflows"
+tags: [ "repository", "github", "open-source", "browsers", "workflows", "automation", "ai", "llm" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/03_skyvern.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/skyvern-ai/skyvern
+:video: https://cdn.prod.website-files.com/658de66b1a92050dc8fb1a19%2F66790418a5b21c3563217645_job_application_demo_jun20-transcode.mp4
+:hero-image: ../images/03_skyvern.jpg
+
+
+
+
+
+{github}[skyvern] - Automate browser-based workflows
+
+image::{hero-image}[skyvern Screenshot]
+
+{github}[Skyvern] automates browser-based workflows using LLMs and computer vision. It provides a simple API endpoint to fully automate manual workflows on a large number of websites, replacing brittle or unreliable automation solutions.
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+
+
+== Links
+
+* Repository - {github}[@skyvern-ai/skyvern]

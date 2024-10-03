@@ -1,0 +1,62 @@
+---
+type: "page"
+date: "2024-10-03"
+slug: "hugo-notes"
+title: "Hugo - Notes"
+description: "Hugo - Notes | Reference | Cheat-sheet"
+tags: [ "hugo", "cheat-sheet" ]
+series: []
+images:
+  - "/blog/2024/10/images/01_hugo-notes.png"
+audio: []
+videos: []
+---
+
+
+
+:notes: /notes/hugo/
+:hugo: https://gohugo.io/documentation/
+:simple-analytics: https://www.simpleanalytics.com/
+:giscus: https://giscus.app/
+:hero-image: ../images/01_hugo-notes.png
+
+
+
+
+
+image::{hero-image}[Hugo Notes]
+
+I have been collecting a lot of notes over the years for various technologies, in different formats. Sometimes, they are bookmarks, sometimes just a simple note file, and sometimes in my old diary. But, lately it has been very difficult to access these notes effectively. Also, a lot of these notes might be useful for others as well.
+
+So, I decided to put all these link:{notes}[notes here]. I will keep updating these notes over the period and also add more of my notes.
+
+I use {hugo}[Hugo] to build this blog and time to time I keep going back to these notes. Here is the link to the link:{notes}[dedicated notes for Hugo]. I will keep adding the notes as I go, but here are a couple of notes that are always handy for anyone who is starting with {hugo}[Hugo].
+
+== Starting the Hugo Server locally
+
+The very first things that you would with hugo is starting the local server. Simplistic way is.
+
+[source,bash]
+----
+hugo server
+----
+
+But a better way is to start the blog with `--baseURL` argument, that generates the content very close to the Production build.
+
+[source,bash]
+----
+hugo server --baseURL="http://localhost:1313"
+----
+
+== Skip rendering certain elements on local Hugo Server
+
+With time, you will start to have more things integrated in the blog. I use {simple-analytics}[SimpleAnalytics] and {giscus}[Gisqus] for blog analytics and commenting support respectively. While it might be ok include scripts for such integrations while setting them up, after you have done that, you might not want to include them locally, just to avoid additional calls and getting distracted, while you write.
+
+A simple way to exclude such things to be excluded from rendering process on Local Server is by the use of conditionals with `hugo.IsServer`. Something like this.
+
+[source,hugo]
+----
+{{ if not hugo.IsServer }}
+    <!-- This is rendered only on Production Build  -->
+{{ end }}
+----

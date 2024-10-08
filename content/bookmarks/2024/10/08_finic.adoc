@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-08"
+slug: "finic"
+title: "finic - Stealth browsers as a service"
+description: "Stealth browsers as a service"
+tags: [ "repository", "open-source", "github", "tools", "browsers", "scraping" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/08_finic.gif"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/finic-ai/finic
+:hero-image: ../images/08_finic.gif
+
+
+
+
+
+{github}[finic] - Stealth browsers as a service
+
+image::{hero-image}[Finic Demo]
+
+{github}[Finic] provides browser infrastructure for developers building web scrapers, browser automation, and AI agents in Python. It does this by giving you a browser in the cloud you can control remotely using Playwright or Puppeteer (in just a few lines), or Selenium (with some work).
+
+
+
+== Links
+
+* Repository - {github}[@finic-ai/finic]

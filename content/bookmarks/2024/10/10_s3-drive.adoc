@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-10"
+slug: "s3-drive"
+title: "S3Drive - Connect AWS S3 as Local Drive"
+description: "Connect AWS S3 as Local Drive"
+tags: [ "resources", "website", "tools", "aws", "s3" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/10_s3-drive.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.callback.com/s3drive
+:hero-image: ../images/10_s3-drive.jpg
+
+
+
+
+
+{website}[S3Drive] - Connect AWS S3 as Local Drive
+
+image::{hero-image}[S3Drive Demo]
+
+{website}[S3Drive] - Easily connect to any Amazon S3 compatible storage service via a local virtual drive. Browse and interact directly with your remote files without creating local copies.
+
+
+
+== Links
+
+* Website - {website}[www.callback.com/s3drive]

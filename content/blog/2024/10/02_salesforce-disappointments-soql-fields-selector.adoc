@@ -1,0 +1,81 @@
+---
+type: "page"
+date: "2024-10-11"
+slug: "salesforce-disappointments-soql-fields-selector"
+title: "Why Salesforce, Why? - Part 1"
+description: "Salesforce's 'FIELDS' Feature: A Game-Changer for SOQL, But here's the catch"
+tags: [ "salesforce", "rant", "why-salesforce", "programming" ]
+series: []
+images:
+  - "/blog/2024/10/images/02_salesforce-disappointments-soql-fields-selector.png"
+audio: []
+videos: []
+---
+
+
+
+:soql: https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_sosl_intro.htm
+:salesforce: https://developer.salesforce.com/docs#browse
+:orm: https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping
+:orm-history: https://www.sciencedirect.com/science/article/abs/pii/S0950584916301859
+:salesforce-rants: https://dfox.devrant.com/rants/704087/
+:spring-21-release: https://help.salesforce.com/s/articleView?id=release-notes.rn_api_soql.htm&release=230&type=5
+:fields: https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ref_guide.htm
+:apex: https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ref_guide.htm
+:cli: https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_top.htm
+:bulk-api: https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api_asynch/asynch_api_intro.htm
+:rest-api: https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm
+:soap-api: https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_quickstart_intro.htm
+:custom-fields: https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/custom_fields.htm
+:hero-image: ../images/02_salesforce-disappointments-soql-fields-selector.png
+
+
+
+
+
+image::{hero-image}[Salesforce FIELDS feature illustration]
+
+When you write {soql}[SOQL queries] in {salesforce}[Salesforce], you need to specify all fields of the Objects (Internal, External, Custom Settings, etc.). In a world where {orm}[Object-Relation Mapping (ORM)] have {orm-history}[existed more than 20 years], you can understand the {salesforce-rants}[pain of developers] when they have to manually specify the fields of the objects. Every-time, you add a new field, manually adjust the {soql}[SOQLs] where you need the new field.
+
+It felt a bit of a surprise, when {spring-21-release}[Salesforce rolled-out the feature] to provide fields using {fields}[`FIELDS`] keyword. Essentially, you could convert queries like this:
+
+[source,sql]
+----
+SELECT Id, CaseNumber, Type, Origin, Status FROM Case WHERE Id = :caseId
+----
+
+to
+
+[source,sql]
+----
+SELECT FIELDS(STANDARD) FROM Case WHERE Id = :caseId
+----
+
+You can specify:
+
+. `FIELDS(STANDARD)` - To fetch all Standard Fields of the Object
+. `FIELDS(CUSTOM)` - To fetch all Custom Fields of the Object
+. `FIELDS(ALL)` - To fetch both Standard and Custom Fields of the Object
+
+[quote]
+____
+Isn't this such a wonderful feature for developers? Making their life easy and seeing less pain for developers?
+____
+
+Well, not so fast. Here are the pitfalls:
+
+* `FIELDS(ALL)` and `FIELDS(CUSTOM)` is not supported in both {apex}[Apex] and {bulk-api}[Bulk API]
+** Are you serious Salesforce? Really?
+** Anybody who has done half decent work in {salesforce}[Salesforce], knows {custom-fields}[Custom Fields] are inevitable. {soql}[SOQLs] are primarily written in {apex}[Apex] where developers are painstakingly specifying each individual fields of the Objects (especially Custom Fields). And this is the place you don't want developers to use this. The sole purpose of this feature is to avoid explicit specification of fields, and yet, you decided to keep {apex}[Apex] out of this scope. Absolutely brilliant. 🙄
+** Also, definitely stop people using this for {bulk-api}[Bulk API], because, hey, we don't want to make life easy for people doing exports and taking data out of Salesforce for analysis outside. That should encourage people use Salesforce more. 🙄
+* `FIELDS(ALL)` and `FIELDS(CUSTOM)` is supported in both {rest-api}[REST API] and {soap-api}[SOAP API] with `LIMIT` clause
+** Wow, such generosity.
+** So, you want to make life easier for developers outside of {salesforce}[Salesforce] and integrating via the APIs. I wonder, Why? 🤔
+** Oh I know. So, that developers outside of {salesforce}[Salesforce] might feel that Salesforce is doing their best to improve developer experience overall, and that they don't end up writing posts like this one.
+** Essentially, Developers who are external to Salesforce and integrate with Salesforce via APIs, somehow are more important than Developers who work within Salesforce with Apex Classes, Triggers. Looks like your heart is in the right place. 🙄
+* You only have `FIELDS(STANDARD)` which is supported in {apex}[Apex], {cli}[CLI], and APIs({bulk-api}[Bulk API], {rest-api}[REST API] and {soap-api}[SOAP API])
+** Of course this is what is fully supported since Salesforce would like you to stick to their standard implementation. It is well tested and less operational pain for Salesforce during support. 😒
+
+I genuinely wonder, about the considerations for providing this feature with such restrictions, and why can't this feature be rolled-out everywhere.
+
+It's been more then 4 years (at the time of writing this post) since the {spring-21-release}[Spring 2021 Release], and no further adjustments have been made to this feature, till date. And while hoping is usually a good thing and you never say never, the chances for any adjustments for supporting it across all places, seems quite unlikely.

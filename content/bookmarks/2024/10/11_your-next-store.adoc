@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-10-11"
+slug: "your-next-store"
+title: "YourNextStore - Modern Commerce with Next.js"
+description: "Modern Commerce with Next.js"
+tags: [ "repository", "github", "open-source", "e-commerce" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/11_your-next-store.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/yournextstore/yournextstore
+:video: https://github.com/user-attachments/assets/64197310-29bd-4dd3-a736-1494340e20e8
+:hero-image: ../images/11_your-next-store.jpg
+
+
+
+
+
+{github}[YourNextStore] - Modern Commerce with Next.js
+
+image::{hero-image}[YourNextStore Screenshot]
+
+{github}[YourNextStore] - Modern Commerce with Next.js and Stripe as the backend.
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+
+
+== Links
+
+* Repository - {github}[@yournextstore/yournextstore]

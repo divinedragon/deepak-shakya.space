@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-12"
+slug: "offline-ux-patterns"
+title: "Offline UX Patterns"
+description: "Offline UX Patterns"
+tags: [ "ui-ux", "design", "programming", "apps" ]
+series: []
+images:
+  - "/reads/2024/10/images/12_offline-ux-patterns.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://github.com/Expensify/App/blob/main/contributingGuides/OFFLINE_UX.md
+:hero-image: ../images/12_offline-ux-patterns.jpg
+:github-expensify-app-raw-main-contributingguides-offlineux-patterns: https://github.com/Expensify/App/raw/main/contributingGuides/OfflineUX_Patterns_Flowchart.png
+
+
+
+
+
+== Source - {source}[github.com]
+
+image::{hero-image}[Offline UX Patterns]
+
+== Notes
+
+* This flowchart depicts the patterns and guides how to chose one
+
+image::{github-expensify-app-raw-main-contributingguides-offlineux-patterns}[Choosing an Offline UX Pattern Flowchart]

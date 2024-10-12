@@ -1,0 +1,64 @@
+---
+type: "page"
+date: "2024-10-12"
+slug: "monospace-font-collection"
+title: "monospace fonts collection"
+description: "Monospace Font Collection"
+tags: [ "resources", "fonts" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/12_monospace-font-collection.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.nerdfonts.com/font-downloads
+:heavy-data-nerd-font: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/HeavyData.zip
+:mononoki-nerd-font: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/Mononoki.zip
+:opendyslexic-nerd-font: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/OpenDyslexic.zip
+:symbols-nerd-font: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/NerdFontsSymbolsOnly.zip
+:ubuntumono-nerd-font: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/UbuntuMono.zip
+:monaspace: https://monaspace.githubnext.com/
+:comic-mono: https://dtinth.github.io/comic-mono-font/
+:codingfont: https://www.codingfont.com/
+:hero-image: ../images/12_monospace-font-collection.png
+
+
+
+
+
+{website}[monospace fonts collection] - Monospace Font Collection
+
+image::{hero-image}[Monospace Fonts Collection]
+
+== Monospace Font Collection
+
+=== {website}[Nerd Fonts]
+
+* {heavy-data-nerd-font}[Heavy Data Nerd Font]
+* {mononoki-nerd-font}[Mononoki Nerd Font] - I use this one
+* {opendyslexic-nerd-font}[OpenDyslexic Nerd Font]
+* {symbols-nerd-font}[Symbols Nerd Font]
+* {ubuntumono-nerd-font}[UbuntuMono Nerd Font]
+
+=== {monaspace}[Monaspace]
+
+=== {comic-mono}[Comic Mono]
+
+=== {codingfont}[CodingFont]
+
+
+
+== Links
+
+* Website - {website}[www.nerdfonts.com/font-downloads]
+* {heavy-data-nerd-font}[Heavy Data Nerd Font]
+* {mononoki-nerd-font}[Mononoki Nerd Font]
+* {opendyslexic-nerd-font}[OpenDyslexic Nerd Font]
+* {symbols-nerd-font}[Symbols Nerd Font]
+* {ubuntumono-nerd-font}[UbuntuMono Nerd Font]
+* {monaspace}[Monaspace]
+* {comic-mono}[Comic Mono]
+* {codingfont}[CodingFont]

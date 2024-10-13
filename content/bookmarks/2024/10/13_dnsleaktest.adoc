@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-13"
+slug: "dnsleaktest"
+title: "dnsleaktest - Terminal script to check DNS Leaks"
+description: "Terminal script to check DNS Leaks"
+tags: [ "repository", "open-source", "github", "tools", "command-line", "networking", "dns" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/13_dnsleaktest.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/macvk/dnsleaktest
+:hero-image: ../images/13_dnsleaktest.jpg
+
+
+
+
+
+{github}[dnsleaktest] - Terminal script to check DNS Leaks
+
+image::{hero-image}[dnsleaktest screenshot]
+
+{github}[dnsleaktest] - The test shows DNS leaks and your external IP. If you use the same ASN for DNS and connection - you have no leak, otherwise here might be a problem.
+
+
+
+== Links
+
+* Repository - {github}[@macvk/dnsleaktest]

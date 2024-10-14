@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-10-14"
+slug: "you-should-be-using-an-rss-reader"
+title: "You should be using an RSS reader"
+description: "You should be using an RSS reader"
+tags: [ "rss", "productivity" ]
+series: []
+images:
+  - "/reads/2024/10/images/14_you-should-be-using-an-rss-reader.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://pluralistic.net/2024/10/16/keep-it-really-simple-stupid/
+:hero-image: ../images/14_you-should-be-using-an-rss-reader.jpg
+:wikipedia-wiki-rss: https://en.wikipedia.org/wiki/RSS
+:feedly: https://feedly.com
+
+
+
+
+
+== Source - {source}[pluralistic.net]
+
+image::{hero-image}[You should be using an RSS reader]
+
+== Notes
+
+* I tried to use so many news/feed aggregators. And never I could get the reading workflow to my liking.
+* That is when, I started to create my own feeds via {wikipedia-wiki-rss}[RSS] back in 2019.
+* It is dead simple, no clutter, no ads, and the best part - you are in control.
+* I use {feedly}[Feedly] for my feeds, just so that I can read in both my laptop and mobile, and have them in sync.
+* I don't follow any feeds that are available to chose from. Instead, I specifically curated my feeds from the sources, which I feel provide value with their posts.

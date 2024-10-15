@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2024-10-15"
+slug: "a-history-of-microwave-ovens"
+title: "A History of Microwave Ovens"
+description: "A History of Microwave Ovens"
+tags: [ "til", "microwaves", "electronics", "history" ]
+series: []
+images:
+  - "/reads/2024/10/images/15_a-history-of-microwave-ovens.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://taylor.town/history-of-microwave-ovens
+:hero-image: ../images/15_a-history-of-microwave-ovens.jpg
+
+
+
+
+
+== Source - {source}[taylor.town]
+
+image::{hero-image}[A History of Microwave Ovens]
+
+== Notes
+
+* Nice to go back in time and look at the evolution of microwave ovens.
+
+Microwaves ovens have come a long way, from very first design
+
+++++
+<img src="https://taylor.town/Raytheon%20model%201132.jpg" alt="Image of First Commercial Microwave" class="image-center" style="height:400px" />
+++++
+
+latest (2024),
+
+++++
+<img src="https://taylor.town/ge-kh-2.jpg" alt="Image of GE Kitchen Hub 2 Touch Screen Microwave" class="image-center" style="height:400px" />
+++++

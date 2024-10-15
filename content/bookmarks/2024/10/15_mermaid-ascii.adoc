@@ -1,0 +1,60 @@
+---
+type: "page"
+date: "2024-10-15"
+slug: "mermaid-ascii"
+title: "mermaid-ascii - Render Mermaid graphs inside your terminal"
+description: "Render Mermaid graphs inside your terminal"
+tags: [ "repository", "open-source", "github", "tools", "command-line", "ascii", "text", "graphs" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/15_mermaid-ascii.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://mermaid-ascii.art/
+:hero-image: ../images/15_mermaid-ascii.jpg
+
+
+
+
+
+{website}[mermaid-ascii] - Render Mermaid graphs inside your terminal
+
+image::{hero-image}[mermaid-ascii Screenshot]
+
+{website}[Mermain ASCII] - Render Mermaid graphs inside your terminal. You can render graphs directly from the command line or start a web interface to render them interactively.
+
+[source, bash]
+----
+$ cat test.mermaid
+graph LR
+A --> B & C
+B --> C & D
+D --> C
+
+$ cat test.mermaid | mermaid-ascii --ascii
++---+     +---+     +---+
+|   |     |   |     |   |
+| A |---->| B |---->| D |
+|   |     |   |     |   |
++---+     +---+     +---+
+  |         |         |
+  |         |         |
+  |         |         |
+  |         |         |
+  |         v         |
+  |       +---+       |
+  |       |   |       |
+  ------->| C |<-------
+          |   |
+          +---+
+----
+
+
+
+== Links
+
+* Website - {website}[mermaid-ascii.art]

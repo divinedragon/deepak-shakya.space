@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-16"
+slug: "perspectives-on-floating-point"
+title: "Perspectives on Floating Point"
+description: "Perspectives on Floating Point"
+tags: [ "programming", "mathematics" ]
+series: []
+images:
+  - "/reads/2024/10/images/16_perspectives-on-floating-point.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.eigentales.com/Floating-Point/
+:hero-image: ../images/16_perspectives-on-floating-point.jpg
+:wikipedia-wiki-floating-point-arithmetic: https://en.wikipedia.org/wiki/Floating-point_arithmetic
+:oracle-cd-e19957-01-806-3568-ncg-goldberg: https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
+
+
+
+
+
+== Source - {source}[eigentales.com]
+
+image::{hero-image}[Perspectives on Floating Point]
+
+== Notes
+
+* Includes how Rounding error comes into picture with {wikipedia-wiki-floating-point-arithmetic}[floating-point] operations
+* Also, any programmer out there who hasn't checked {oracle-cd-e19957-01-806-3568-ncg-goldberg}[this paper earlier], you should.

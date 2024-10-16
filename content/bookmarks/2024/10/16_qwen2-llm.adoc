@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2024-10-16"
+slug: "qwen2-llm"
+title: "Qwen2-VL - Multi-modal LLM from Alibaba"
+description: "Multi-modal LLM from Alibaba"
+tags: [ "repository", "open-source", "github", "ai", "llm", "images" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/16_qwen2-llm.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/QwenLM/Qwen2-VL
+:hero-image: ../images/16_qwen2-llm.jpg
+
+
+
+
+
+{github}[Qwen2-VL] - Multi-modal LLM from Alibaba
+
+image::{hero-image}[Qwen2-VL details]
+
+{github}[Qwen2-VL] is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
+
+After a year's relentless efforts, today we are thrilled to release {github}[Qwen2-VL]! {github}[Qwen2-VL] is the latest version of the vision language models in the Qwen model families.
+
+Key Enhancements:
+
+* _SoTA understanding of images of various resolution & ratio_: Qwen2-VL achieves state-of-the-art performance on visual understanding benchmarks, including MathVista, DocVQA, RealWorldQA, MTVQA, etc.
+* _Understanding videos of 20min+_: with the online streaming capabilities, Qwen2-VL can understand videos over 20 minutes by high-quality video-based question answering, dialog, content creation, etc.
+* _Agent that can operate your mobiles, robots, etc._: with the abilities of complex reasoning and decision making, Qwen2-VL can be integrated with devices like mobile phones, robots, etc., for automatic operation based on visual environment and text instructions.
+* _Multilingual Support_: to serve global users, besides English and Chinese, Qwen2-VL now supports the understanding of texts in different languages inside images, including most European languages, Japanese, Korean, Arabic, Vietnamese, etc.
+
+
+
+== Links
+
+* Repository - {github}[@QwenLM/Qwen2-VL]

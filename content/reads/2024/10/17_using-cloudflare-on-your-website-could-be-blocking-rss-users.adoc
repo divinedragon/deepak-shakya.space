@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-17"
+slug: "using-cloudflare-on-your-website-could-be-blocking-rss-users"
+title: "Using Cloudflare on your website could be blocking RSS users"
+description: "Using Cloudflare on your website could be blocking RSS users"
+tags: [ "rss", "privacy", "security" ]
+series: []
+images:
+  - "/reads/2024/10/images/17_using-cloudflare-on-your-website-could-be-blocking-rss-users.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://openrss.org/blog/using-cloudflare-on-your-website-could-be-blocking-rss-users
+:hero-image: ../images/17_using-cloudflare-on-your-website-could-be-blocking-rss-users.jpg
+:wikipedia-wiki-rss: https://en.wikipedia.org/wiki/RSS
+
+
+
+
+
+== Source - {source}[openrss.org]
+
+image::{hero-image}[Using Cloudflare on your website could be blocking RSS users]
+
+== Notes
+
+* Just yesterday only, /reads/you-should-be-using-an-rss-reader/[I was reading and commenting] about how {wikipedia-wiki-rss}[RSS] are so much better and need of the hour. And today, you see this 😒
+* While I do understand security aspects, I cannot imagine why the process of configuring approved clients is so challenging.
+* I would purposefully avoid any solution which is related to Cloudflare for the same reason.

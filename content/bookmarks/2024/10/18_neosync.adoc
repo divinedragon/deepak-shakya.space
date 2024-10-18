@@ -1,0 +1,46 @@
+---
+type: "page"
+date: "2024-10-18"
+slug: "neosync"
+title: "neosync - Open source data anonymization and synthetic data orchestration"
+description: "Open source data anonymization and synthetic data orchestration"
+tags: [ "repository", "open-source", "github", "tools", "privacy", "anonymization" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/18_neosync.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/nucleuscloud/neosync
+:hero-image: ../images/18_neosync.jpg
+
+
+
+
+
+{github}[neosync] - Open source data anonymization and synthetic data orchestration
+
+image::{hero-image}[How Neosync works]
+
+{github}[Neosync] is an open-source, developer-first way to anonymize PII, generate synthetic data and sync environments for better testing, debugging and developer experience.
+
+== Features
+
+* Generate synthetic data based on your schema
+* Anonymize existing production-data for a better developer experience
+* Subset your production database for local and CI testing using any SQL query
+* Complete async pipeline that automatically handles job retries, failures and playback using an event-sourcing model
+* Referential integrity for your data automatically
+* Declarative, GitOps based configs as a step in your CI pipeline to hydrate your CI DB
+* Pre-built data transformers for all major data types
+* Custom data transformers using javascript or LLMs
+* Pre-built integrations with Postgres, Mysql, S3
+
+
+
+== Links
+
+* Repository - {github}[@nucleuscloud/neosync]

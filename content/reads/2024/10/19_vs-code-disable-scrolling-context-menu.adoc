@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-19"
+slug: "vs-code-disable-scrolling-context-menu"
+title: "VS Code - Disable Scrolling Context Menu"
+description: "VS Code - Disable Scrolling Context Menu"
+tags: [ "vs-code", "productivity" ]
+series: []
+images:
+  - "/reads/2024/10/images/19_vs-code-disable-scrolling-context-menu.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://stackoverflow.com/questions/78866375/
+:hero-image: ../images/19_vs-code-disable-scrolling-context-menu.jpg
+:code-visualstudio-updates-v1-92: https://code.visualstudio.com/updates/v1_92
+
+
+
+
+
+== Source - {source}[stackoverflow.com]
+
+image::{hero-image}[VS Code - Disable Scrolling Context Menu]
+
+== Notes
+
+* Same week, another annoyance removed. The latest update ({code-visualstudio-updates-v1-92}[v.1.92]) with Context Menu with Scrolling - I am not a fan. I prefer all options to be present.
+* Until there is a config to adjust this behavior, you can reset the window style - `"window.titleBarStyle": "custom"`
+* You will need to restart

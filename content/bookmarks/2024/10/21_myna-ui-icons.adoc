@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-21"
+slug: "myna-ui-icons"
+title: "myna-ui - MynaUI Icons"
+description: "MynaUI Icons"
+tags: [ "tools", "icons", "images", "stock", "resources" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/21_myna-ui-icons.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://mynaui.com/icons
+:hero-image: ../images/21_myna-ui-icons.png
+
+
+
+
+
+{website}[myna-ui] - MynaUI Icons
+
+image::{hero-image}[Myna UI Icons]
+
+{website}[Myna UI Icons] - Beautifully crafted open source icons for your next project.
+
+
+
+== Links
+
+* Website - {website}[mynaui.com/icons]

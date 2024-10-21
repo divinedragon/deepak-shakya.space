@@ -1,0 +1,126 @@
+---
+type: "page"
+date: "2024-10-21"
+slug: "topological-sort"
+title: "Topological Sort"
+description: "Topological Sort"
+tags: [ "programming", "algorithms", "graphs" ]
+series: []
+images:
+  - "/reads/2024/10/images/21_topological-sort.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://rednafi.com/go/topological_sort/
+:hero-image: ../images/21_topological-sort.jpg
+:wikipedia-wiki-topological-sorting: https://en.wikipedia.org/wiki/Topological_sorting
+
+
+
+
+
+== Source - {source}[rednafi.com]
+
+image::{hero-image}[Topological Sort]
+
+== Notes
+
+* Nice, and step-by-step explanation of the algorithm
+* A more detailed version is available at {wikipedia-wiki-topological-sorting}[Wikipedia].
+
+=== Full Example in Go
+
+[source,go]
+----
+package main
+
+import "fmt"
+
+type Graph struct {
+    vertices map[string][]string // Task dependencies
+    inDegree map[string]int      // Number of unmet dependencies
+    queue    []string            // Ready tasks
+    active   int                 // Active task count
+}
+
+func NewGraph() *Graph {
+    return &Graph{
+        vertices: make(map[string][]string),
+        inDegree: make(map[string]int),
+        queue:    []string{},
+        active:   0,
+    }
+}
+
+func (g *Graph) AddEdge(source, destination string) {
+    // Add the destination task to the source's dependency list
+    g.vertices[source] = append(g.vertices[source], destination)
+    // Increment the in-degree of the destination task
+    g.inDegree[destination]++
+    // Ensure the source task is tracked with in-degree 0 if new
+    if _, exists := g.inDegree[source]; !exists {
+        g.inDegree[source] = 0
+    }
+}
+
+func (g *Graph) Prepare() {
+    // Load tasks with no unmet dependencies (in-degree 0)
+    for task, degree := range g.inDegree {
+        if degree == 0 {
+            g.queue = append(g.queue, task)
+        }
+    }
+    g.active = len(g.queue) // Set active task count
+}
+
+func (g *Graph) IsActive() bool {
+    return g.active > 0 // Check if there are active tasks left
+}
+
+func (g *Graph) GetReady() []string {
+    batch := make([]string, len(g.queue)) // Create batch of ready tasks
+    copy(batch, g.queue)                  // Copy tasks to the batch
+    g.queue = []string{}                  // Clear queue after processing
+    return batch                          // Return ready tasks
+}
+
+func (g *Graph) Done(tasks ...string) {
+    // For each completed task, decrement in-degree of its dependents
+    for _, task := range tasks {
+        for _, dependent := range g.vertices[task] {
+            g.inDegree[dependent]--
+            // If dependent has no unmet dependencies, add to queue
+            if g.inDegree[dependent] == 0 {
+                g.queue = append(g.queue, dependent)
+            }
+        }
+    }
+    g.active = len(g.queue) // Update active task count
+}
+
+func TopologicalSortBatch(graph *Graph) {
+    graph.Prepare()        // Prepare initial batch of tasks
+    for graph.IsActive() { // Process tasks while there are active ones
+        batch := graph.GetReady()         // Get the next batch
+        fmt.Println("Next batch:", batch) // Output batch
+        graph.Done(batch...)              // Mark tasks in the batch as done
+    }
+}
+
+// Usage
+func main() {
+    g := NewGraph()
+
+    // Define task dependencies
+    g.AddEdge("A", "B")
+    g.AddEdge("A", "C")
+    g.AddEdge("B", "D")
+    g.AddEdge("C", "D")
+
+    // Perform topological sort in batches
+    TopologicalSortBatch(g)
+}
+----

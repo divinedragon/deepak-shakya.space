@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-10-24"
+slug: "blinkshot-io"
+title: "blinkshot.io - A realtime AI image generator"
+description: "A realtime AI image generator"
+tags: [ "tools", "icons", "images", "resources", "ai", "llm" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/24_blinkshot-io.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.blinkshot.io/
+:hero-image: ../images/24_blinkshot-io.png
+
+
+
+
+
+{website}[blinkshot.io] - A realtime AI image generator
+
+image::{hero-image}[BlinkShot AI Screenshot]
+
+{website}[BlinkShot.AI] - An open source real-time AI image generator. Powered by Flux through Together.ai.
+
+== Notes
+
+* Works pretty well for simple images. But a more detailed prompt, might be tricky
+
+
+
+== Links
+
+* Website - {website}[www.blinkshot.io]

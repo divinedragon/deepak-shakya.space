@@ -1,0 +1,45 @@
+---
+type: "page"
+date: "2024-10-25"
+slug: "love-letter-generator"
+title: "Love Letter Generator"
+description: "Love Letter Generator - A PHP implementation of Christopher Strachey's \"Loveletters\" program (1952)"
+tags: [ "fun", "website" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/25_love-letter-generator.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.gingerbeardman.com/loveletter/
+:hero-image: ../images/25_love-letter-generator.jpg
+
+
+
+
+
+{website}[Love Letter Generator] - A PHP implementation of Christopher Strachey's "Loveletters" program (1952)
+
+image::{hero-image}[Love Letter Generator Screenshot]
+
+{website}[Love Letter Generator] - A PHP implementation of Christopher Strachey's "Loveletters" program (1952)
+
+== Example Letter
+
+....
+Honey Jewel,
+
+My winning thirst fondly pants for your eager sympathy. You are my lovesick little liking. My passionate craving anxiously woos your unsatisfied longing. You are my affectionate fancy. My loveable love hopes for your wish.
+
+Yours beautifully,
+M.U.C.
+....
+
+
+
+== Links
+
+* Website - {website}[www.gingerbeardman.com/loveletter]

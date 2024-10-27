@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-10-27"
+slug: "apples-study-proves-that-llm-based-ai-models-are-flawed-because-they-cannot-reason"
+title: "Apple's study proves that LLM-based AI models are flawed because they cannot reason"
+description: "Apple's study proves that LLM-based AI models are flawed because they cannot reason"
+tags: [ "apple", "ai", "llm" ]
+series: []
+images:
+  - "/reads/2024/10/images/27_apples-study-proves-that-llm-based-ai-models-are-flawed-because-they-cannot-reason.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://appleinsider.com/articles/24/10/12/apples-study-proves-that-llm-based-ai-models-are-flawed-because-they-cannot-reason
+:hero-image: ../images/27_apples-study-proves-that-llm-based-ai-models-are-flawed-because-they-cannot-reason.jpg
+:archive-20241010150836-https-www-economist-com-science-and-technology: https://archive.ph/20241010150836/https://www.economist.com/science-and-technology/2024/10/10/ai-wins-big-at-the-nobels
+
+
+
+
+
+== Source - {source}[appleinsider.com]
+
+image::{hero-image}[Apple's study proves that LLM-based AI models are flawed because they cannot reason]
+
+== Notes
+
+* I just hope this gets shared as well by the AI Evangelists, as much as they bask the news of {archive-20241010150836-https-www-economist-com-science-and-technology}[AI winning Nobel Prize]
+* AI alone is not going to do wonders. It is the data and the careful applications that bears the fruit of efforts. AI (and especially Generative AI) is not a silver bullet for everything.

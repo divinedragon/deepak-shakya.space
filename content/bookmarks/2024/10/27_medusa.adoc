@@ -1,0 +1,44 @@
+---
+type: "page"
+date: "2024-10-27"
+slug: "medusa"
+title: "Medusa - world's most flexible commerce platform"
+description: "world's most flexible commerce platform"
+tags: [ "website", "github", "open-source", "e-commerce" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/27_medusa.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://medusajs.com
+:github-link: https://github.com/medusajs/medusa
+:hero-image: ../images/27_medusa.png
+
+
+
+
+
+{website}[Medusa] - world's most flexible commerce platform
+
+image::{hero-image}[Medusa Screenshot]
+
+{website}[Medusa] - Medusa is a digital commerce platform with a built-in framework for customization.
+
+Medusa ships with three main tools:
+
+* A suite of commerce modules that provide core commerce functionalities, such as tracking inventory, calculating cart totals, accepting payments, managing orders, and much more.
+* A framework to build custom functionalities specific to your business, product, or industry. This includes tools for introducing custom API endpoints, business logic, and data models; building workflows and automations; and integrating with third-party services.
+* A customizable admin dashboard for merchants to configure and operate their store.
+
+{github-link}[Github Link]
+
+
+
+== Links
+
+* Website - {website}[medusajs.com]
+* {github-link}[Github Link]

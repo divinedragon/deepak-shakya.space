@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2024-10-28"
+slug: "neobrutalism"
+title: "neobrutalism.dev - Collection of neobrutalism-styled Tailwind components"
+description: "Collection of neobrutalism-styled Tailwind components"
+tags: [ "github", "tailwind", "components", "resources", "open-source", "design" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/28_neobrutalism.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/ekmas/neobrutalism-components
+:neobrutalism-style: https://neobrutalism.com/
+:hero-image: ../images/28_neobrutalism.png
+
+
+
+
+
+{github}[neobrutalism.dev] - Collection of neobrutalism-styled Tailwind components
+
+image::{hero-image}[neobrutalism demo screenshot]
+
+{github}[neobrutalism.dev] - Collection of neobrutalism-styled Tailwind components.
+
+____
+I created this collection of components for people who want to learn more about {neobrutalism-style}[neobrutalism style] and to help them get started with creating neobrutalism layouts.
+____
+
+
+
+== Links
+
+* Repository - {github}[@ekmas/neobrutalism-components]
+* {neobrutalism-style}[neobrutalism style]

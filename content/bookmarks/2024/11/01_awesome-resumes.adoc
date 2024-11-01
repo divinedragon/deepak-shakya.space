@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-01"
+slug: "awesome-resumes"
+title: "awesome-resumes - Creative and Themed Interactive Resumes"
+description: "Creative and Themed Interactive Resumes"
+tags: [ "github", "resumes", "inspiration", "art" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/01_awesome-resumes.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/JUSTSUJAY/awesome-resume
+:hero-image: ../images/01_awesome-resumes.jpg
+
+
+
+
+
+{github}[awesome-resumes] - Creative and Themed Interactive Resumes
+
+image::{hero-image}[awesome-resumes Screenshot]
+
+A curated collection of {github}[creative and themed interactive resume templates] to help you stand out in your job search!
+
+
+
+== Links
+
+* Repository - {github}[@JUSTSUJAY/awesome-resume]

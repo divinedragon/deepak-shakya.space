@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-01"
+slug: "wimbledon-abolishes-line-judges-after-147-years"
+title: "Wimbledon abolishes line judges after 147 years"
+description: "Wimbledon abolishes line judges after 147 years"
+tags: [ "sports", "tennis", "society" ]
+series: []
+images:
+  - "/reads/2024/11/images/01_wimbledon-abolishes-line-judges-after-147-years.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.theguardian.com/sport/2024/oct/09/tennis-wimbledon-abolishes-line-judges-after-147-years-electronic-line-calling
+:hero-image: ../images/01_wimbledon-abolishes-line-judges-after-147-years.jpg
+
+
+
+
+
+== Source - {source}[theguardian.com]
+
+image::{hero-image}[Wimbledon abolishes line judges after 147 years]
+
+== Notes
+
+* While I totally understand the technological superiority in decisions like this, I also feel that this changes the way Sports are played.
+* What becomes of Tennis, or any other sport for that matter when we remove all humans from it. Why not just have robots play tennis, otherwise.
+* Any sporting body today makes more than sufficient money to still keep the human folks around, even if they are deemed redundant. It preserves the legacy, originality, and nostalgic feel of the sport.

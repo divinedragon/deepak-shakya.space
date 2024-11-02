@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-02"
+slug: "how-zendesk-intentionally-left-a-backdoor-in-hundreds-of-fortune-500-companies"
+title: "How Zendesk intentionally left a backdoor in hundreds of Fortune 500 companies"
+description: "How Zendesk intentionally left a backdoor in hundreds of Fortune 500 companies"
+tags: [ "security" ]
+series: []
+images:
+  - "/reads/2024/11/images/02_how-zendesk-intentionally-left-a-backdoor-in-hundreds-of-fortune-500-companies.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://gist.github.com/hackermondev/68ec8ed145fcee49d2f5e2b9d2cf2e52
+:hero-image: ../images/02_how-zendesk-intentionally-left-a-backdoor-in-hundreds-of-fortune-500-companies.jpg
+:zendesk-documentation: https://developer.zendesk.com/documentation/
+
+
+
+
+
+== Source - {source}[gist.github.com]
+
+image::{hero-image}[How Zendesk intentionally left a backdoor in hundreds of Fortune 500 companies]
+
+== Notes
+
+* While you could argue {zendesk-documentation}[ZenDesk] might not be too happy when the issue was reported and maybe finding a way to not pay the Bug Bounty, but it's so bizarre that they did not do anything about it.
+* They only got into action when their Customers started asking questions

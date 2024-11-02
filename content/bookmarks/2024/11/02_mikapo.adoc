@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-02"
+slug: "mikapo"
+title: "MiKaPo - MMD motion capture on Web"
+description: "MMD motion capture on Web"
+tags: [ "github", "video", "open-source", "tools" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/02_mikapo.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/AmyangXYZ/MiKaPo
+:hero-image: ../images/02_mikapo.jpg
+
+
+
+
+
+{github}[MiKaPo] - MMD motion capture on Web
+
+image::{hero-image}[Mikapo Demo]
+
+{github}[MiKaPo] is a Web-based tool that poses MMD models from video input in real-time.
+
+
+
+== Links
+
+* Repository - {github}[@AmyangXYZ/MiKaPo]

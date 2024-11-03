@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-11-03"
+slug: "ai-robots-txt"
+title: "ai.robots.txt - List of AI Agents and Robots to Block"
+description: "List of AI Agents and Robots to Block"
+tags: [ "github", "ai", "open-source", "bots", "scraping" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/03_ai-robots-txt.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/ai-robots-txt/ai.robots.txt
+:dark-visitors: https://darkvisitors.com/
+:hero-image: ../images/03_ai-robots-txt.png
+
+
+
+
+
+{github}[ai.robots.txt] - List of AI Agents and Robots to Block
+
+image::{hero-image}[Active Bots Graph]
+
+This is an {github}[open list of web crawlers] associated with AI companies and the training of LLMs to block. A number of these crawlers have been sourced from {dark-visitors}[Dark Visitors] and we appreciate the ongoing effort they put in to track these crawlers.
+
+
+
+== Links
+
+* Repository - {github}[@ai-robots-txt/ai.robots.txt]
+* {dark-visitors}[Dark Visitors]

@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-11-04"
+slug: "ten-agent"
+title: "TEN-Agent"
+description: "TEN Agent, powered by the world's first real-time multimodal framework. It is open-source, with the ability to speak, see, and access a knowledge base."
+tags: [ "github", "ai", "open-source", "bots", "tools", "llm", "rag" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/04_ten-agent.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/TEN-framework/TEN-Agent
+:hero-image: ../images/04_ten-agent.jpg
+
+
+
+
+
+{github}[TEN-Agent], powered by the world's first real-time multimodal framework. It is open-source, with the ability to speak, see, and access a knowledge base.
+
+image::{hero-image}[TEN-Agent Screenshot]
+
+{github}[TEN Agent], powered by the world's first real-time multimodal framework. It is open-source, with the ability to speak, see, and access a knowledge base.
+
+video::_AZ3RedzvRg[youtube, options=controls, width=100%, height=500]
+
+
+
+== Links
+
+* Repository - {github}[@TEN-framework/TEN-Agent]

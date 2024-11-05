@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-05"
+slug: "deep-learning-dot-ai"
+title: "DeepLearning.AI"
+description: "DeepLearning.AI is an education technology company that is empowering the global workforce to build an AI-powered future through world-class education, hands-on training."
+tags: [ "courses", "ai", "llm", "data-science" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/05_deep-learning-dot-ai.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.deeplearning.ai/courses/
+:hero-image: ../images/05_deep-learning-dot-ai.jpg
+
+
+
+
+
+{website}[DeepLearning.AI] is an education technology company that is empowering the global workforce to build an AI-powered future through world-class education, hands-on training, and a collaborative community.
+
+image::{hero-image}[DeepLearning AI]
+
+{website}[DeepLearning.AI] is an education technology company that is empowering the global workforce to build an AI-powered future through world-class education, hands-on training, and a collaborative community.
+
+
+
+== Links
+
+* Website - {website}[www.deeplearning.ai/courses]

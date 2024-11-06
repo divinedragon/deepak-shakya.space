@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-06"
+slug: "bbc-sound-effects"
+title: "BBC Sound Effects"
+description: "The BBC Sound Effects Archive is available for personal, educational or research purposes. There are over 33,000 clips from across the world from the past 100 years."
+tags: [ "audio", "sound", "stock", "resources", "website" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/06_bbc-sound-effects.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://sound-effects.bbcrewind.co.uk/
+:hero-image: ../images/06_bbc-sound-effects.jpg
+
+
+
+
+
+{website}[BBC Sound Effects] - The {website}[BBC Sound Effects Archive] is available for personal, educational or research purposes. There are over 33,000 clips from across the world from the past 100 years. These include clips made by the BBC Radiophonic workshop, recordings from the Blitz in London, special effects made for BBC TV and Radio productions, as well as 15,000 recordings from the Natural History Unit archive. You can explore sounds from every continent - from the college bells ringing in Oxford to a Patagonian waterfall - or listen to a submarine klaxon or the sound of a 1969 Ford Cortina door slamming shut.
+
+image::{hero-image}[BBC Sound Effects Screenshot]
+
+The {website}[BBC Sound Effects Archive] is available for personal, educational or research purposes. There are over 33,000 clips from across the world from the past 100 years. These include clips made by the BBC Radiophonic workshop, recordings from the Blitz in London, special effects made for BBC TV and Radio productions, as well as 15,000 recordings from the Natural History Unit archive. You can explore sounds from every continent - from the college bells ringing in Oxford to a Patagonian waterfall - or listen to a submarine klaxon or the sound of a 1969 Ford Cortina door slamming shut.
+
+
+
+== Links
+
+* Website - {website}[sound-effects.bbcrewind.co.uk]

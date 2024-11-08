@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-08"
+slug: "rustpad"
+title: "Rustpad - Efficient and minimal collaborative code editor"
+description: "Efficient and minimal collaborative code editor"
+tags: [ "tools", "resources", "editor", "website", "github" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/08_rustpad.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/ekzhang/rustpad
+:hero-image: ../images/08_rustpad.png
+
+
+
+
+
+{github}[Rustpad] - Efficient and minimal collaborative code editor
+
+image::{hero-image}[Rustpad Screenshot]
+
+{github}[Rustpad.io] - Efficient and minimal collaborative code editor, self-hosted, no database required
+
+
+
+== Links
+
+* Repository - {github}[@ekzhang/rustpad]

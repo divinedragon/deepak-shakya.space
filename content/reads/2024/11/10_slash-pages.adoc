@@ -1,0 +1,104 @@
+---
+type: "page"
+date: "2024-11-10"
+slug: "slash-pages"
+title: "Slash Pages"
+description: "Slash Pages"
+tags: [ "blogs", "social-media", "internet", "communication" ]
+series: []
+images:
+  - "/reads/2024/11/images/10_slash-pages.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://slashpages.net/
+:hero-image: ../images/10_slash-pages.jpg
+:aboutideasnow: https://aboutideasnow.com
+:google-spreadsheets-d-e-2pacx-1vtho3so7ddshcfznuldz0sds1c: https://docs.google.com/spreadsheets/d/e/2PACX-1vThO3so7dDshcfzNUlDZ0SDs1c-pxpU0llcLHEgNoAiLdcBWOP5RQrnrF6GcXRUtYhYs1fSg7uSc6dF/pubhtml?gid=204057601&single=true
+:blogroll: https://blogroll.org
+:wikipedia-wiki-everyday-carry: https://en.wikipedia.org/wiki/Everyday_carry
+:indieweb-release-notes: https://indieweb.org/release_notes
+:indieweb-chipotle: https://indieweb.org/chipotle
+:indieweb-colophon: https://indieweb.org/colophon
+:indieweb-contact: https://indieweb.org/contact
+:defaults-rknight: https://defaults.rknight.me/
+:uses-tech: https://uses.tech/
+:indieweb-follow-following-vs-subscribing: https://indieweb.org/follow#Following_vs_subscribing
+:chrisburnell: https://chrisburnell.com/
+:bukmark-club: https://bukmark.club
+:rknight-next: https://rknight.me/next
+:baty-nope: https://baty.net/nope
+:nownownow: https://nownownow.com
+:now-garden: https://now.garden
+:wand3r-blogroll-slashpage: https://wand3r.net/blogroll-slashpage/
+:paul-af-slash-pricing: https://paul.af/slash-pricing
+:canion-blog-save: https://canion.blog/save/
+:gilest-see-my-shoebox: https://gilest.org/see-my-shoebox.html
+:indieweb-sitemap: https://indieweb.org/sitemap
+:flamedfury-slashes: https://flamedfury.com/slashes/
+:alexandersandberg-someday: https://alexandersandberg.com/someday/
+:github-jbranchaud-til: https://github.com/jbranchaud/til
+:indieweb-tip: https://indieweb.org/tip
+:mollywhite-verify: https://www.mollywhite.net/verify/
+:niqwithq-posts-where-are-you: https://niqwithq.com/posts/where-are-you
+:miriamsuzanne-2024-07-02-slash-why: https://www.miriamsuzanne.com/2024/07/02/slash-why/
+:taylor-town-wish-manifesto: https://taylor.town/wish-manifesto
+:fyr: https://fyr.io/
+
+
+
+
+
+== Source - {source}[slashpages.net]
+
+image::{hero-image}[Slash Pages]
+
+== Notes
+
+[quote]
+____
+Slash pages are common pages you can add to your website, usually with a standard, root-level slug like `/now`, `/about`, or `/uses`. They tend to describe the individual behind the site and are distinguishing characteristics of the IndieWeb.
+____
+
+* And to be consistent with this movement, I believe I will change my `/save` to `/bookmarks` soon
+
+== Different Slash Pages
+
+[cols="1,1,1"]
+|===
+h|Slash Page | Description | Example
+| /about | a page all about you | {aboutideasnow}[aboutideasnow.com]
+| /ai | a page on your website that describes how you use, or don't use, AI | {google-spreadsheets-d-e-2pacx-1vtho3so7ddshcfznuldz0sds1c}[Google Doc]
+| /blogroll | a list of other sites that you read, are a follower of, or recommend | {blogroll}[blogroll.org]
+| /carry | a list of your every day carry items | {wikipedia-wiki-everyday-carry}[Everyday Carry]
+| /changelog, /log | a summary of changes to your website | {indieweb-release-notes}[IndieWeb]
+| /chipotle | a page link to easily share your Chipotle order details to a friend | {indieweb-chipotle}[IndieWeb]
+| /colophon | a page describing how the site is made (tools & technologies) | {indieweb-colophon}[IndieWeb]
+| /contact, /hello | a way for people to contact you | {indieweb-contact}[IndieWeb]
+| /defaults, /uses | a list of the apps you uses | {defaults-rknight}[defaults.rknight.me], {uses-tech}[uses.tech]
+| /follow, /feeds, /subscribe | a page listing your RSS/Atom/JSON feeds and other way to subscribe | {indieweb-follow-following-vs-subscribing}[IndieWeb]
+| /ideas | things people want to make, or concepts they are considering | {aboutideasnow}[aboutideasnow.com]
+| /interests | a space for website authors to share and explore their passions. | {chrisburnell}[chrisburnell.com]
+| /links, /bookmarks | a list of links to sites you want link, share, or bookmark | {bukmark-club}[bukmark.club]
+| /next, /someday | what are you going to do next | {rknight-next}[rknight.me]
+| /nope | a list of things you don't like or don't want to do | {baty-nope}[baty.net]
+| /now | a page indicating what the person is focused on at this point | {nownownow}[nownownow.com], {now-garden}[now.garden]
+| /podroll | a list of podcasts that you recommend | {rknight-next}[rkinight.me]
+| /postroll | a list of interesting or impactful blog posts you've read | {wand3r-blogroll-slashpage}[wand3r.net]
+| /pricing | a page to learn about and purchase your products | {paul-af-slash-pricing}[paul.af]
+| /save | a list of referral links and discount codes for things you recommend | {canion-blog-save}[canion.blog]
+| /shoebox | put things here to delete them from other places. | {gilest-see-my-shoebox}[gilest.org]
+| /sitemap | list of pages on a website | {indieweb-sitemap}[IndieWeb]
+| /slashes | meta - a list of all your slash pages | {flamedfury-slashes}[flamedfury.com]
+| /someday | goals, aspirations, experiences & knowledge you hope to pursue someday | {alexandersandberg-someday}[alexandersandberg.com]
+| /til | a list of concise write-ups on small things you've learnt day to day | {github-jbranchaud-til}[jbranchaud]
+| /tip, /pay, /coffee | a page so those that enjoy your work can tip you or buy you a coffee | {indieweb-tip}[IndieWeb]
+| /verify | a page on your website to list and prove your online identities | {mollywhite-verify}[mollywhite.net]
+| /where | a place to let others know about your current location | {niqwithq-posts-where-are-you}[niqwithq.com]
+| /why | a manifesto on the purpose of your site, or your work | {miriamsuzanne-2024-07-02-slash-why}[miriamsuzanne.com]
+| /wish | sharing your wishlist gives people opportunities to connect with you | {taylor-town-wish-manifesto}[taylor.town]
+| /yep | a list of things you agree with or will do | {fyr}[fyr.io]
+|===

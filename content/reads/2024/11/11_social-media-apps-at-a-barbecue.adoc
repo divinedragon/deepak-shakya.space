@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-11"
+slug: "social-media-apps-at-a-barbecue"
+title: "Social-Media Apps at a Barbecue"
+description: "Social-Media Apps at a Barbecue"
+tags: [ "social-media", "society", "internet" ]
+series: []
+images:
+  - "/reads/2024/11/images/11_social-media-apps-at-a-barbecue.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://archive.ph/20240821172015/https://www.newyorker.com/humor/shouts-murmurs/social-media-apps-at-a-barbecue#selection-2352.0-2352.3
+:hero-image: ../images/11_social-media-apps-at-a-barbecue.jpg
+:mastodon-world-divinedragon-113339073819614245: https://mastodon.world/@divinedragon/113339073819614245
+
+
+
+
+
+== Source - {source}[newyorker.com]
+
+image::{hero-image}[Social-Media Apps at a Barbecue]
+
+== Notes
+
+* Anybody, know gets slightest of discomfort while reading the conversations, you are still sane and evaluate if you really need those Social Media apps now.
+* {mastodon-world-divinedragon-113339073819614245}[I posted] as well

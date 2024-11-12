@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-11-12"
+slug: "cryptpad"
+title: "cryptpad - Encrypted and Open-Source Collaborative Office Suite"
+description: "Encrypted and Open-Source Collaborative Office Suite"
+tags: [ "repository", "website", "office", "encryption", "productivity", "open-source" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/12_cryptpad.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://cryptpad.org/
+:cryptpad-screenshot-2: ../images/12_cryptpad-screenshot-suite.png
+:hero-image: ../images/12_cryptpad.png
+
+
+
+
+
+{website}[cryptpad] - Encrypted and Open-Source Collaborative Office Suite
+
+image::{hero-image}[CryptPad Screenshot 1]
+
+{website}[CryptPad] is a collaborative office suite that is end-to-end encrypted and open-source.
+
+image::{cryptpad-screenshot-2}[CryptPad Screenshot 2]
+
+
+
+== Links
+
+* Website - {website}[cryptpad.org]

@@ -1,0 +1,47 @@
+---
+type: "page"
+date: "2024-11-12"
+slug: "how-i-use-git"
+title: "How I use Git"
+description: "How I use Git"
+tags: [ "git", "productivity", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/11/images/12_how-i-use-git.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://registerspill.thorstenball.com/p/how-i-use-git
+:hero-image: ../images/12_how-i-use-git.jpg
+:github-en-repositories-configuring-branches-and-merges-in-your: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/configuring-commit-squashing-for-pull-requests
+
+
+
+
+
+== Source - {source}[registerspill.thorstenball.com]
+
+image::{hero-image}[How I use Git]
+
+== Notes
+
+* It was interesting to see the git workflow for somebody else
+* I must say, isn't quite different from mine. Here are a few slight variations, though:
+** I don't have any aliases. I prefer explicit command, so that I know what I am typing
+** I don't use {github-en-repositories-configuring-branches-and-merges-in-your}[squash-merge] strategy, so I pay a lot more attention to the commit messages
+* Other notes
+** Interesting point about the demo video. Might be useful for reviewers to get an understanding of how the changes were tested
+** Can't emphasize enough of this point
+
+> Before I ask someone to review my PR, I read through the diff on the pull request page myself. Something about it being not in your editor makes you spot more bugs and left-over print statements.
+
+** It still befuddles me that so many people still create PRs and straight away send it for review
+** On this
+
+> When I review someone else's code, I always try to check out the code and run it and test that it actually does what the pull request message says. You'd be surprised by how often it doesn't.
+
+*** As long as the team is aligned to do this, this should be really good way to keep the quality in check.
+*** At the same time, it can be a little laborious

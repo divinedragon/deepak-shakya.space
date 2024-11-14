@@ -1,0 +1,47 @@
+---
+type: "page"
+date: "2024-11-14"
+slug: "autossh"
+title: "autossh - Automatically restart SSH sessions and tunnels"
+description: "Automatically restart SSH sessions and tunnels"
+tags: [ "repository", "tools", "command-line", "ssh", "github", "open-source" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/14_autossh.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/Autossh/autossh
+:rstunnel: https://github.com/JayGoldberg/RSTunnel
+:hero-image: ../images/14_autossh.jpg
+
+
+
+
+
+{github}[autossh] - Automatically restart SSH sessions and tunnels
+
+image::{hero-image}[autossh Screenshot]
+
+{github}[autossh] is a program to start a copy of ssh and monitor it, restarting it as necessary should it die or stop passing traffic.
+
+The original idea and the mechanism were from {rstunnel}[rstunnel] (Reliable SSH Tunnel). With version 1.2 the method changed: {github}[autossh] now uses ssh to construct a loop of ssh forwardings (one from local to remote, one from remote to local), and then sends test data that it expects to get back.
+
+== Features
+
+* {github}[autossh] is a program to start a copy of ssh and monitor it, restarting it as necessary should it die or stop passing traffic. The idea is from {rstunnel}[rstunnel] (Reliable SSH Tunnel), but implemented in C.
+* The author's view is that it is not as fiddly as {rstunnel}[rstunnel] to get to work.
+* Connection monitoring using a loop of port forwardings or a remote echo service.
+* Backs off on rate of connection attempts when experiencing rapid failures such as connection refused.
+* Compiled and tested on OpenBSD, Linux, Solaris, Mac OS X, Cygwin, and AIX; should work on other BSDs.
+* Freeware.
+
+
+
+== Links
+
+* Repository - {github}[@Autossh/autossh]
+* {rstunnel}[rstunnel]

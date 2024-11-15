@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-15"
+slug: "introducing-the-prompt-function-use-the-power-of-llms-with-sql"
+title: "Introducing the prompt() Function: Use the Power of LLMs with SQL!"
+description: "Introducing the prompt() Function: Use the Power of LLMs with SQL!"
+tags: [ "llm", "ai", "prompt", "sql", "databases" ]
+series: []
+images:
+  - "/reads/2024/11/images/15_introducing-the-prompt-function-use-the-power-of-llms-with-sql.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.motherduck.com/blog/sql-llm-prompt-function-gpt-models/
+:hero-image: ../images/15_introducing-the-prompt-function-use-the-power-of-llms-with-sql.jpg
+
+
+
+
+
+== Source - {source}[motherduck.com]
+
+image::{hero-image}[Introducing the prompt() Function: Use the Power of LLMs with SQL!]
+
+== Notes
+
+* Yeah, doesn't surprise me at all to see this. Database tables are already structured, validated and refined. So, of course, you need a LLM to give you more context about this data.
+* This example is just funny. Why can't you just do this from any other LLM integration ```sql SELECT prompt('Write a poem about ducks', ‘gpt-4o') AS response; ```
+* Also, your junior developer does this and your OpenAI bill goes over the roof ```sql -- Table with 1 Million rows SELECT prompt('summarize the comment in a Haiku: ' || text) AS summary FROM sample_data.hn.hacker_news -- Skips LIMIT clause ```

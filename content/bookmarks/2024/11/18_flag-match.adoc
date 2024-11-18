@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-18"
+slug: "flag-match"
+title: "flagmatch - Match countries with their flags"
+description: "Match countries with their flags"
+tags: [ "website", "fun", "games", "explore", "knowledge" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/18_flag-match.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://flagmatch.com/
+:hero-image: ../images/18_flag-match.png
+
+
+
+
+
+{website}[flagmatch] - Match countries with their flags
+
+image::{hero-image}[flagmatch screenshot]
+
+{website}[flagmatch] - Match countries with their flags. There are 236 countries in the world. How many can you recognize by their flags?
+
+
+
+== Links
+
+* Website - {website}[flagmatch.com]

@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-11-19"
+slug: "math-is-still-catching-up-to-the-mysterious-genius-of-srinivasa-ramanujan"
+title: "Math Is Still Catching Up to the Mysterious Genius of Srinivasa Ramanujan"
+description: "Math Is Still Catching Up to the Mysterious Genius of Srinivasa Ramanujan"
+tags: [ "mathematics", "person-of-interest" ]
+series: []
+images:
+  - "/reads/2024/11/images/19_math-is-still-catching-up-to-the-mysterious-genius-of-srinivasa-ramanujan.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.quantamagazine.org/srinivasa-ramanujan-was-a-genius-math-is-still-catching-up-20241021/
+:hero-image: ../images/19_math-is-still-catching-up-to-the-mysterious-genius-of-srinivasa-ramanujan.jpg
+:wikipedia-wiki-srinivasa-ramanujan: https://en.wikipedia.org/wiki/Srinivasa_Ramanujan
+
+
+
+
+
+== Source - {source}[quantamagazine.org]
+
+image::{hero-image}[Math Is Still Catching Up to the Mysterious Genius of Srinivasa Ramanujan]
+
+== Notes
+
+* It is so fascinating that {wikipedia-wiki-srinivasa-ramanujan}[Ramanujan] was able to provide so much to the Mathematics without any formal training, and at a time when Computers as we know today, were hardly ever dreamt of.

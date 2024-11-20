@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-11-20"
+slug: "sava-os"
+title: "sava os - A desktop interface for your web browser"
+description: "A desktop interface for your web browser"
+tags: [ "website", "browsers", "inspiration", "user-interface" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/20_sava-os.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://savaos.com/
+:hero-image: ../images/20_sava-os.jpg
+
+
+
+
+
+{website}[sava os] - A desktop interface for your web browser
+
+image::{hero-image}[sava os screenshot]
+
+{website}[sava os] - A desktop interface for your web browser
+
+Manage, filter, share, and organize your online data in a familiar environment.
+
+
+
+== Links
+
+* Website - {website}[savaos.com]

@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-11-20"
+slug: "google-chrome-ublock-origin-phaseout-has-begun"
+title: "Google Chrome's uBlock Origin phaseout has begun"
+description: "Google Chrome's uBlock Origin phaseout has begun"
+tags: [ "google", "chrome", "browsers", "privacy", "security" ]
+series: []
+images:
+  - "/reads/2024/11/images/20_google-chrome-ublock-origin-phaseout-has-begun.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.theverge.com/2024/10/15/24270981/google-chrome-ublock-origin-phaseout-manifest-v3-ad-blocker
+:hero-image: ../images/20_google-chrome-ublock-origin-phaseout-has-begun.jpg
+:wikipedia-wiki-google-chrome: https://en.wikipedia.org/wiki/Google_Chrome
+
+
+
+
+
+== Source - {source}[theverge.com]
+
+image::{hero-image}[Google Chrome's uBlock Origin phaseout has begun]
+
+== Notes
+
+* I hope people (at least the developer community) put a thought and evaluate if they need to continue using {wikipedia-wiki-google-chrome}[Google Chrome].

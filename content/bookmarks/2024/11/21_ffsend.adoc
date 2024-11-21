@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2024-11-21"
+slug: "ffsend"
+title: "ffsend - Fully featured Firefox Send CLI client"
+description: "Fully featured Firefox Send CLI client"
+tags: [ "repository", "firefox", "file-share", "tools", "github", "open-source" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/21_ffsend.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/timvisee/ffsend
+:send: https://github.com/timvisee/send
+:use-this: https://send.vis.ee/
+:hero-image: ../images/21_ffsend.png
+
+
+
+
+
+{github}[ffsend] - Fully featured Firefox Send CLI client
+
+image::{hero-image}[Firefox Send Client]
+
+{github}[ffsend] - Easily and securely share files from the command line. A fully featured Firefox Send client.
+
+Easily and securely share files and directories from the command line through a safe, private and encrypted link using a single simple command. Files are shared using the {send}[Send] service and may be up to 1GB. Others are able to download these files with this tool, or through their web browser.
+
+If you prefer UI, then you can {use-this}[use this].
+
+
+
+== Links
+
+* Repository - {github}[@timvisee/ffsend]
+* {send}[Send]
+* {use-this}[use this]

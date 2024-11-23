@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-11-23"
+slug: "new-treatment-eliminates-insulin-for-86-percent-of-patients"
+title: "New Treatment Eliminates Insulin for 86% of Patients"
+description: "New Treatment Eliminates Insulin for 86% of Patients"
+tags: [ "health", "medicine", "treatment", "diabetes", "good-news" ]
+series: []
+images:
+  - "/reads/2024/11/images/23_new-treatment-eliminates-insulin-for-86-percent-of-patients.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.scitechdaily.com/diabetes-breakthrough-new-treatment-eliminates-insulin-for-86-percent-of-patients/
+:hero-image: ../images/23_new-treatment-eliminates-insulin-for-86-percent-of-patients.jpg
+:idf-diabetes-infographic1: /reads/2024/11/images/idf-diabetes-infographic1.png
+:idf-diabetes-infographic2: /reads/2024/11/images/idf-diabetes-infographic2.webp
+:idf-about-diabetes-diabetes-facts-figures: https://idf.org/about-diabetes/diabetes-facts-figures/
+
+
+
+
+
+== Source - {source}[scitechdaily.com]
+
+image::{hero-image}[New Treatment Eliminates Insulin for 86% of Patients]
+
+== Notes
+
+* I really look forward to this research. With Diabetes becoming a norm in pretty much anyone in their 40s and even 30s now, I really hope we are able to have medicine for treatment. The numbers of Type-2 Diabetes patients is growing ever so rapidly.
+* Here are a few info-graphics via {idf-about-diabetes-diabetes-facts-figures}[International Diabetes Federation] as of 2021.
+
+image::{idf-diabetes-infographic1}[Diabetes Data Summary via International Diabetes Federation]
+
+image::{idf-diabetes-infographic2}[World Map for Diabetes via International Diabetes Federation]

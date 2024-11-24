@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-24"
+slug: "man-page-dmidecode"
+title: "dmidecode"
+description: "dmidecode"
+tags: [ "command-line", "linux", "ubuntu", "system-diagnostics" ]
+series: []
+images:
+  - "/reads/2024/11/images/24_man-page-dmidecode.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://linux.die.net/man/8/dmidecode
+:hero-image: ../images/24_man-page-dmidecode.jpg
+
+
+
+
+
+== Source - {source}[linux.die.net]
+
+image::{hero-image}[dmidecode]
+
+== Notes
+
+* I have been trying to look-up specifications for the various parts of my laptop.
+* While probing is good, if you don't really care about a lot of details and just want to get the details of the parts, then `dmidecode` is for you.
+* I saved a bunch of quick commands under /notes/linux-system-diagnostics/#using-dmidecode[notes here]

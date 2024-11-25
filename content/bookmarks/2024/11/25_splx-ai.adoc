@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-25"
+slug: "splx-ai"
+title: "splx.ai - Automated and continuous Red Teaming for Conversational AI"
+description: "Automated and continuous Red Teaming for Conversational AI"
+tags: [ "website", "security", "ai", "llm", "privacy" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/25_splx-ai.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://splx.ai/
+:hero-image: ../images/25_splx-ai.png
+
+
+
+
+
+{website}[splx.ai] - Automated and continuous Red Teaming for Conversational AI
+
+image::{hero-image}[splx ai features]
+
+{website}[splx.ai] - Automated and continuous Red Teaming for Conversational AI. Discover vulnerabilities in your AI apps before an incident happens by simulating domain-specific attack scenarios.
+
+
+
+== Links
+
+* Website - {website}[splx.ai]

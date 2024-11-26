@@ -1,0 +1,46 @@
+---
+type: "page"
+date: "2024-11-26"
+slug: "mine-types-and-atom-bombs"
+title: "MIME types and atom bombs"
+description: "MIME types and atom bombs"
+tags: [ "http", "mime-types", "programming", "development", "trivia" ]
+series: []
+images:
+  - "/reads/2024/11/images/26_mine-types-and-atom-bombs.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.evanhahn.com/mime-types-and-atom-bombs/
+:hero-image: ../images/26_mine-types-and-atom-bombs.jpg
+:github-apache-httpd-blob-f5c4355420d4463c860aa0d85757bfb7a2dd0a40: https://github.com/apache/httpd/blob/f5c4355420d4463c860aa0d85757bfb7a2dd0a40/docs/conf/mime.types
+:lanl: https://www.lanl.gov/
+:energy-lm-trinity-site-worlds-first-nuclear-explosion: https://www.energy.gov/lm/trinity-site-worlds-first-nuclear-explosion
+:phys-news-2023-09-birthplace-atomic-braces-biggest-mission: https://phys.org/news/2023-09-birthplace-atomic-braces-biggest-mission.html
+
+
+
+
+
+== Source - {source}[evanhahn.com]
+
+image::{hero-image}[MIME types and atom bombs]
+
+== Notes
+
+* Full list of {github-apache-httpd-blob-f5c4355420d4463c860aa0d85757bfb7a2dd0a40}[MIME Types]
+* MIME Type - `text/uri-list`
+** Basically, it's a list of URLs separated by newlines, and it can have comments.
+
+```
+# this is a comment
+https://example.com/
+https://evanhahn.com/blog/
+```
+
+* Trivia
+** Proposed by someone named Ron Daniel Jr. who worked at {lanl}[Los Alamos National Laboratory, United States], sometimes called as {energy-lm-trinity-site-worlds-first-nuclear-explosion}["birthplace of the atomic bomb"]
+** And they are {phys-news-2023-09-birthplace-atomic-braces-biggest-mission}[still making them there]

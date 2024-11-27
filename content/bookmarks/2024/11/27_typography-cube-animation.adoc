@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-27"
+slug: "typography-cube-animation"
+title: "Typography Cube Animation"
+description: "A fun animation of Typography Cube. Move cube however you like and text change is controlled via the options."
+tags: [ "website", "fun", "animation", "web-gl", "typography" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/27_typography-cube-animation.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://radicalsoftware.xyz/labs/en/typography-cube/
+:hero-image: ../images/27_typography-cube-animation.png
+
+
+
+
+
+{website}[Typography Cube Animation] - A fun animation of {website}[Typography Cube]. Move cube however you like and text change is controlled via the options.
+
+image::{hero-image}[Typography Cube Animation screenshot]
+
+A fun animation of {website}[Typography Cube]. Move cube however you like and text change is controlled via the options.
+
+
+
+== Links
+
+* Website - {website}[radicalsoftware.xyz/labs/en/typography-cube]

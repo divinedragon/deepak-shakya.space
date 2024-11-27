@@ -1,0 +1,45 @@
+---
+type: "page"
+date: "2024-11-27"
+slug: "smurf-beyond-test-pyramid"
+title: "SMURF: Beyond the Test Pyramid"
+description: "SMURF: Beyond the Test Pyramid"
+tags: [ "testing", "programming" ]
+series: []
+images:
+  - "/reads/2024/11/images/27_smurf-beyond-test-pyramid.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://testing.googleblog.com/2024/10/smurf-beyond-test-pyramid.html
+:hero-image: ../images/27_smurf-beyond-test-pyramid.jpg
+:lh7-rt-googleusercontent-docsz-ad: https://lh7-rt.googleusercontent.com/docsz/AD_4nXcyv0Dd8EPZJHfBuLZfvsLwVhXGVnvpBFhkhmOAOlCfCg6WZMmVyETD8ZH_oWSSYVxte2s9jTjmyGvoBxBL2sawkk-7lJVXDQKyKTaXnXulHhAugimqXk8ZocdlXTGJA6pHudUWgP4W0Zr0EHI92vzDJ_Y=s16000?key=9eA8neKwqCIgXwSUpDaoQQ
+
+
+
+
+
+== Source - {source}[testing.googleblog.com]
+
+image::{hero-image}[SMURF: Beyond the Test Pyramid]
+
+== Notes
+
+* To scale your test suite, go beyond the test pyramid.
+
+image::{lh7-rt-googleusercontent-docsz-ad}[SMURF mnemonic spider-web]
+
+=== The SMURF mnemonic
+* An easy way to remember the tradeoffs to consider when balancing your test suite:
+** _Speed_: Unit tests are faster than other test types and can be run more often-you'll catch problems sooner.
+** _Maintainability_: The aggregated cost of debugging and maintaining tests (of all types) adds up quickly.
+** _Utilization_: Tests that use fewer resources (memory, disk, CPU) cost less to run.
+** _Reliability_: Reliable tests only fail when an actual problem has been discovered.
+** _Fidelity_: High-fidelity tests come closer to approximating real operating conditions (e.g., real databases or traffic loads) and better predict the behavior of our production systems.
+
+* The relationships between the SMURF dimensions are in tension
+** Improving one dimension can affect the others
+** If you can improve one or more dimensions of a test without harming the others, then you should do so

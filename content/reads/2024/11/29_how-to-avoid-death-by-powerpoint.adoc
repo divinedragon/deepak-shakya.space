@@ -1,0 +1,97 @@
+---
+type: "page"
+date: "2024-11-29"
+slug: "how-to-avoid-death-by-powerpoint"
+title: "How to avoid death By PowerPoint"
+description: "How to avoid death By PowerPoint"
+tags: [ "communication", "presentation", "best-practices" ]
+series: []
+images:
+  - "/reads/2024/11/images/29_how-to-avoid-death-by-powerpoint.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.youtube.com/watch?v=Iwpi1Lm6dFo
+:hero-image: ../images/29_how-to-avoid-death-by-powerpoint.jpg
+:brainrules-john-medina: https://brainrules.net/john-medina/
+:amzn-to-4e1k5ki: https://amzn.to/4e1K5KI
+:goodreads-author-show-5223-franz-kafka: https://www.goodreads.com/author/show/5223.Franz_Kafka
+
+
+
+
+
+== Source - {source}[TEDx]
+
+image::{hero-image}[How to avoid death By PowerPoint]
+
+{{< yt video="Iwpi1Lm6dFo" >}}
+
+== Notes
+
+=== Quotes
+
+[quote]
+____
+If companies would have as little respect for business as they have for presentations, the majority would go bankrupt - {brainrules-john-medina}[John Medina], Author of {amzn-to-4e1k5ki}[Brain Rules]
+____
+
+[quote]
+____
+"If it isn't written, write it yourself."' - {goodreads-author-show-5223-franz-kafka}[Franz Kafka]
+____
+
+=== Have one idea per slide
+* If you've got more than one message, the chance is big they will be focusing on this one and not that one, or that one and not this one. Just make it simple for human beings. Have one message per slide
+
+++++
+<img src="/reads/2024/11/images/death-by-powerpoint-1.png" alt="Image which demonstrates One Idea per Slide concept" class="image-center" />
+++++
+
+=== Slides with Text and Speaking at the same time is bad.
+* If you have text, sentences on your PowerPoint, and you persist with the annoying idea of speaking at the same time, what will be remembered by the audience is zero or very close to zero
+
+++++
+<img src="/reads/2024/11/images/death-by-powerpoint-2.png" alt="Image which demonstrates Less Text concept" class="image-center" />
+++++
+
+=== Size
+* The most important part of your PowerPoint should also be the biggest, nothing else
+* How often is the headline the most important part in a PowerPoint? It's very rare.
+* People will be spending 70% of the time on the headline when it's not the most important part
+
+++++
+<img src="/reads/2024/11/images/death-by-powerpoint-3.png" alt="Image which demonstrates using bigger text for the actual idea as compared to the Title" class="image-center" />
+++++
+
+=== Contrast
+* Use contrast to keep the attention of the audience on a specific topic and not get distracted
+
+++++
+<img src="/reads/2024/11/images/death-by-powerpoint-4.png" alt="Image which demonstrates using Contrast to focus Audience attention" class="image-center" />
+++++
+
+=== Use Black Backgrounds
+* If I use the Black Background, your eyes relax. You focus on me. I'm the biggest object. I'm the most contrast-rich object. I got your focus. Why is that important?
+* It's important because I am, I always have been, and I always will be the presentation. That is my visual aid.
+
+++++
+<img src="/reads/2024/11/images/death-by-powerpoint-5.png" alt="Image which demonstrates using Black Backgrounds" class="image-center" />
+++++
+
+=== Use no more than six objects per slide
+* Less object on the slide makes the audience feel comfortable and not lose focus
+* Six or less objects take about 0.2 seconds for brain to recognize
+* Sever or more takes about 1.2 seconds
+* 10 or more takes about 2 seconds
+
+++++
+<img src="/reads/2024/11/images/death-by-powerpoint-6.png" alt="Image which demonstrates using less objects per slide" class="image-center" />
+++++
+
+=== More Slides are ok
+* With less objects on each slide, your slides will become longer, yes.
+* But that is not a problem because you will go through those slides quicker because you are talking about only 1 concept, and have more attention from your audience.

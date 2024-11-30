@@ -1,0 +1,49 @@
+---
+type: "page"
+date: "2024-11-30"
+slug: "everything-is-a-conspiracy-theory-when-you-dont-bother-to-educate-yourself"
+title: "Everything Is A Conspiracy Theory When You Don't Bother To Educate Yourself"
+description: "Everything Is A Conspiracy Theory When You Don't Bother To Educate Yourself"
+tags: [ "confirmation-bias", "elon-musk", "bias", "society" ]
+series: []
+images:
+  - "/reads/2024/11/images/30_everything-is-a-conspiracy-theory-when-you-dont-bother-to-educate-yourself.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.techdirt.com/2024/10/23/everything-is-a-conspiracy-theory-when-you-dont-bother-to-educate-yourself/
+:hero-image: ../images/30_everything-is-a-conspiracy-theory-when-you-dont-bother-to-educate-yourself.jpg
+:youtube-vlogbrothers: https://www.youtube.com/@vlogbrothers
+:wikipedia-wiki-elon-musk: https://en.wikipedia.org/wiki/Elon_Musk
+
+
+
+
+
+== Source - {source}[techdirt.com]
+
+image::{hero-image}[Everything Is A Conspiracy Theory When You Don't Bother To Educate Yourself]
+
+== Notes
+
+* TL;DR
+
+> I'd say folks are better off being more like {youtube-vlogbrothers}[Hank Green] (intellectually curious, willing to seek out information and be proven wrong) and less like {wikipedia-wiki-elon-musk}[Elon Musk] (intellectually uncurious, willing to believe utter nonsense so long as it reinforces your priors).
+
+* Here is the video from Hank, in which he investigates why his ballot paper had democrats listed at the bottom of the ballot.
+* He got angry initially because he thought it was a way for people in power were trying to manipulate the system, but then when we dig a little more, we understood that the list is randomized.
+* To the quote below
+
+> Everything is a conspiracy theory when you don't understand how anything works.
+
+Hank gives a more accurate version below
+
+> Everything is a conspiracy theory _when you don't trust anything._
+
+Because, You have to not trust anything and also not have the intellectual curiosity to find out what's true
+* Even though he was initially concerned, before he spouted off, he did the research and found out that his concerns were unfounded.
+
+[2]: https://youtu.be/_-uJl_Db4Rw

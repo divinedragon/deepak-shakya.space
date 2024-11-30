@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-11-30"
+slug: "num-script"
+title: "Numscript - Declarative language to model financial transactions"
+description: "Declarative language to model financial transactions"
+tags: [ "website", "fun", "finance", "github", "open-source", "repository" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/30_num-script.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://playground.numscript.org/
+:command-line-tool: https://github.com/formancehq/numscript
+:hero-image: ../images/30_num-script.png
+
+
+
+
+
+{website}[Numscript] - Declarative language to model financial transactions
+
+image::{hero-image}[Numscript Playground Screenshost]
+
+{website}[Numscript Playground] - A simple, declarative language that helps you model financial transactions.
+
+There is also a {command-line-tool}[command-line tool] to model transactions locally.
+
+
+
+== Links
+
+* Website - {website}[playground.numscript.org]
+* {command-line-tool}[command-line tool]

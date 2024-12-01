@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-12-01"
+slug: "arctic-sea-ice-figures"
+title: "Arctic Sea Ice Figures"
+description: "Zack Labe tracks Arctic Sea Ice Metrics on his website."
+tags: [ "website", "climate-change", "metrics", "analytics" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/01_arctic-sea-ice-figures.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://fediscience.org/@ZLabe
+:arctic-sea-ice-metrics: https://zacklabe.com/arctic-sea-ice-figures/
+:hero-image: ../images/01_arctic-sea-ice-figures.jpg
+
+
+
+
+
+{website}[Arctic Sea Ice Figures] tracks {arctic-sea-ice-metrics}[Arctic Sea Ice Metrics] on his website.
+
+image::{hero-image}[Article Ice Metrics]
+
+{website}[Zack Labe] tracks {arctic-sea-ice-metrics}[Arctic Sea Ice Metrics] on his website.
+
+
+
+== Links
+
+* Website - {website}[fediscience.org/@ZLabe]
+* {arctic-sea-ice-metrics}[Arctic Sea Ice Metrics]

@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-02"
+slug: "lusion-labs"
+title: "Lusion Labs - Amazing WebGL Animations"
+description: "Amazing WebGL Animations"
+tags: [ "website", "animation", "web-gl", "inspiration", "fun" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/02_lusion-labs.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://labs.lusion.co/
+:hero-image: ../images/02_lusion-labs.jpg
+
+
+
+
+
+{website}[Lusion Labs] - Amazing WebGL Animations
+
+image::{hero-image}[Lusion Lab Hair Animation]
+
+{website}[Lusion Labs] - A space dedicated to anticipate how new technologies will affect brands and how we interact with them through R&D.
+
+
+
+== Links
+
+* Website - {website}[labs.lusion.co]

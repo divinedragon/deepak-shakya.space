@@ -1,0 +1,53 @@
+---
+type: "page"
+date: "2024-12-03"
+slug: "git-aliases-switch-to-mainster-etc"
+title: "Git aliases: switch to mainster, etc"
+description: "Git aliases: switch to mainster, etc"
+tags: [ "git", "productivity", "tips-and-tricks", "til" ]
+series: []
+images:
+  - "/reads/2024/12/images/03_git-aliases-switch-to-mainster-etc.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://nedbatchelder.com/blog/202410/git_aliases_switch_to_mainster_etc.html
+:hero-image: ../images/03_git-aliases-switch-to-mainster-etc.jpg
+:github-nedbat-dot-blob-master-config-git-config: https://github.com/nedbat/dot/blob/master/.config/git/config
+
+
+
+
+
+== Source - {source}[nedbatchelder.com]
+
+image::{hero-image}[Git aliases: switch to mainster, etc]
+
+== Notes
+
+* TIL - I didn't know we could use aliases directly from the gitconfig file 🤯
+* A {github-nedbat-dot-blob-master-config-git-config}[very detailed gitconfig is this] which you can use for your own usage/reference
+* Example aliases
+
+```properties
+[alias]
+br = branchz
+co = checkout
+sw = switch
+d = diff
+di = diff
+s = status -s -b --show-stash
+```
+* Even more surprising, you can combine multiple commands in a function 🤯🤯🤯
+
+```properties
+[alias]
+# Find the name of the primary branch, either "main" or "master".
+primary = "!f() { \
+git branch -a | \
+sed -n -E -e '/remotes.origin.ma(in|ster)$/s@remotes/origin/@@p'; \
+}; f"
+```

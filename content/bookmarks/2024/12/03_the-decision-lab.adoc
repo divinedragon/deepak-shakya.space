@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-03"
+slug: "the-decision-lab"
+title: "The Decision Lab"
+description: "The Decision Lab - A definitive guide to foundational concepts in decision-making to help you understand the research and turn it into impact."
+tags: [ "website", "analytics", "behavior-science", "psychology", "mind" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/03_the-decision-lab.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://thedecisionlab.com/reference-guide
+:hero-image: ../images/03_the-decision-lab.jpg
+
+
+
+
+
+{website}[The Decision Lab] - A definitive guide to foundational concepts in decision-making to help you understand the research and turn it into impact.
+
+image::{hero-image}[Decision Lab Hero Image]
+
+{website}[The Decision Lab] - A definitive guide to foundational concepts in decision-making to help you understand the research and turn it into impact.
+
+
+
+== Links
+
+* Website - {website}[thedecisionlab.com/reference-guide]

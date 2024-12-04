@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-04"
+slug: "activity-watch"
+title: "ActivityWatch - Privacy focussed Automated Time Tracker"
+description: "Privacy focussed Automated Time Tracker"
+tags: [ "repository", "github", "time-management", "productivity", "tools" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/04_activity-watch.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/ActivityWatch/activitywatch/
+:hero-image: ../images/04_activity-watch.png
+
+
+
+
+
+{github}[ActivityWatch] - Privacy focussed Automated Time Tracker
+
+image::{hero-image}[Activity Watch Screenshot]
+
+{github}[ActivityWatch] - The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.
+
+
+
+== Links
+
+* Repository - {github}[@ActivityWatch/activitywatch]

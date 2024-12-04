@@ -1,0 +1,73 @@
+---
+type: "page"
+date: "2024-12-04"
+slug: "before-you-buy-a-domain-name-first-check-to-see-if-its-haunted"
+title: "Before you buy a domain name, first check to see if it's haunted"
+description: "Before you buy a domain name, first check to see if it's haunted"
+tags: [ "internet", "domain", "networks", "privacy", "best-practices" ]
+series: []
+images:
+  - "/reads/2024/12/images/04_before-you-buy-a-domain-name-first-check-to-see-if-its-haunted.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.bryanbraun.com/2024/10/25/before-you-buy-a-domain-name-first-check-to-see-if-its-haunted/
+:hero-image: ../images/04_before-you-buy-a-domain-name-first-check-to-see-if-its-haunted.jpg
+:musicbox-fun: https://musicbox.fun/
+:web-archive: https://web.archive.org/
+:wikipedia-wiki-digital-millennium-copyright-act: https://en.wikipedia.org/wiki/Digital_Millennium_Copyright_Act
+:transparencyreport-google-copyright-domains-musicbox-fun: https://transparencyreport.google.com/copyright/domains/musicbox.fun
+:lumendatabase-notices-search-term-https-musicbox-fun-term-exact: https://lumendatabase.org/notices/search?term=%22https%3A%2F%2Fmusicbox.fun%22&term-exact-search=true&sort_by=
+:ahrefs: https://ahrefs.com/
+:webmasters-stackexchange-a-145283-36576: https://webmasters.stackexchange.com/a/145283/36576
+:search-google-search-console: https://search.google.com/search-console
+:bing-webmasters: https://www.bing.com/webmasters
+:webmasters-stackexchange-a-99701-36576: https://webmasters.stackexchange.com/a/99701/36576
+
+
+
+
+
+== Source - {source}[bryanbraun.com]
+
+image::{hero-image}[Before you buy a domain name, first check to see if it's haunted]
+
+== Notes
+
+Author's Haunted Domain - {musicbox-fun}[musicbox.fun]
+
+[quote]
+____
+In a perfect world, when your legitimately good content isn't being surfaced by Google, it's a failure on _their_ part, and _their_ problem to solve, not yours. In practice, it is your problem and you have to do a bunch of work to help them see that their current assessment of your domain name is no longer accurate.
+____
+
+=== Haunted Domain
+* Something terrible happened at the domain name in the past.
+* On the surface, nothing seems wrong with the domain name.
+* Then there are signs that something isn't right.
+* Obligatory jump-scare when you discover what happened.
+* Internal debate: do you abandon it or try to fix it?
+* There's a ton of superstition around how to fix it.
+* Superficial fixes don't seem to work.
+
+=== How to check if a domain name is haunted
+
+* 1. Check the Way-back Machine at {web-archive}[archive.org]
+* 2. Search {wikipedia-wiki-digital-millennium-copyright-act}[DMCA complaints]
+** {transparencyreport-google-copyright-domains-musicbox-fun}[Google's Transparency Report]
+** {lumendatabase-notices-search-term-https-musicbox-fun-term-exact}[Lumen Database]
+* 3. Search historical SEO data
+** Could use {ahrefs}[ahrefs.com]
+
+=== My domain is haunted. What now?
+
+* 1. Talk to the search engines
+** Take guidance from this {webmasters-stackexchange-a-145283-36576}[StackOverflow post]
+** Create profile in Webmaster tools like {search-google-search-console}[Google Search Console] and {bing-webmasters}[Big Webmaster Tools] and report when the issues have been resolved
+* 2. Double-down on best practices
+** SEO basics, like high-quality, structured, accessible, content on a fast-loading site, are table stakes.
+* 3. Wait for a while?
+** {webmasters-stackexchange-a-99701-36576}[Detailed explanation of trust scores] and how they are affected by {wikipedia-wiki-digital-millennium-copyright-act}[DMCA complaints]

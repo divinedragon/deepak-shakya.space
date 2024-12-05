@@ -1,0 +1,47 @@
+---
+type: "page"
+date: "2024-12-05"
+slug: "apples-have-never-tasted-so-delicious-heres-why"
+title: "Apples Have Never Tasted So Delicious. Here's Why"
+description: "Apples Have Never Tasted So Delicious. Here's Why"
+tags: [ "science", "nature", "fun", "food" ]
+series: []
+images:
+  - "/reads/2024/12/images/05_apples-have-never-tasted-so-delicious-heres-why.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.scientificamerican.com/article/apples-have-never-tasted-so-delicious-heres-why/
+:hero-image: ../images/05_apples-have-never-tasted-so-delicious-heres-why.jpg
+:treesandshrubsonline-articles-malus-malus-sieversii: https://www.treesandshrubsonline.org/articles/malus/malus-sieversii/
+:wikipedia-wiki-silk-road: https://en.wikipedia.org/wiki/Silk_Road
+:wikipedia-wiki-quince: https://en.wikipedia.org/wiki/Quince
+:wikipedia-wiki-trojan-war: https://en.wikipedia.org/wiki/Trojan_War
+:wikipedia-wiki-honeycrisp: https://en.wikipedia.org/wiki/Honeycrisp
+:wikipedia-wiki-grafting: https://en.wikipedia.org/wiki/Grafting
+:static-scientificamerican-dam-m-752d8dad524d5290-original-honeycrisp: https://static.scientificamerican.com/dam/m/752d8dad524d5290/original/Honeycrisp_apples.jpg?m=1729775272.851&w=2000
+
+
+
+
+
+== Source - {source}[scientificamerican.com]
+
+image::{hero-image}[Apples Have Never Tasted So Delicious. Here's Why]
+
+== Notes
+
+* Ancestor - {treesandshrubsonline-articles-malus-malus-sieversii}[Malus sieversii]
+* Just like most things, {wikipedia-wiki-silk-road}[Silk Road] helped the spread
+* {wikipedia-wiki-quince}[Quince] fruit was the reason for {wikipedia-wiki-trojan-war}[Trojan War]. Never saw or heard that fruit until now.
+* Before {wikipedia-wiki-honeycrisp}[HoneyCrisp] and after {wikipedia-wiki-honeycrisp}[HoneyCrisp]
+** HoneyCrisp's texture - the crispness - had never been combined with a high-acidity, high-sugar apple.
+** Before, there were basically two categories to describe texture - soft/mealy or hard/firm/dense
+** Once you've had crisp, it's hard to go back.
+* {wikipedia-wiki-grafting}[Grafting] - New seedlings or branches that produce the desired fruit are notched into a "rootstock" apple tree.
+* Apple breeders continue to test new varieties for five to 15 years after the initial taste test to screen for disease resistance, heat resilience, winter hardiness, the ability to bear every year (some bear only every other year) and other traits.
+
+image::{static-scientificamerican-dam-m-752d8dad524d5290-original-honeycrisp}[HoneyCrisp Apples on a Tree]

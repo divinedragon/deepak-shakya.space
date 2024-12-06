@@ -1,0 +1,45 @@
+---
+type: "page"
+date: "2024-12-06"
+slug: "light-panda"
+title: "Light Panda - The future of browser automation"
+description: "The future of browser automation"
+tags: [ "tools", "browsers", "automation", "testing", "scraping", "website" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/06_light-panda.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://lightpanda.io/
+:hero-image: ../images/06_light-panda.png
+
+
+
+
+
+{website}[Light Panda] - The future of browser automation
+
+image::{hero-image}[Light Panda execution comparison of Light Panda against Google Chrome]
+
+{website}[Light Panda] - Combining the flexibility of a Headless Chrome API with an innovative tailor-made browser for unmatched performance and efficiency in browser automation.
+
+{website}[Lightpanda] is the open-source browser made for headless usage:
+
+* Javascript execution
+* Support of Web APIs (partial, WIP)
+* Compatible with Playwright, Puppeteer through CDP (WIP)
+
+Fast web automation for AI agents, LLM training, scraping and testing with minimal memory footprint:
+
+* Ultra-low memory footprint (9x less than Chrome)
+* Exceptionally fast execution (11x faster than Chrome) & instant startup
+
+
+
+== Links
+
+* Website - {website}[lightpanda.io]

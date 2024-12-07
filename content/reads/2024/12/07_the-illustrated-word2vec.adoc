@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2024-12-07"
+slug: "the-illustrated-word2vec"
+title: "The Illustrated Word2vec"
+description: "The Illustrated Word2vec"
+tags: [ "ai", "llm", "embeddings", "machine-learning" ]
+series: []
+images:
+  - "/reads/2024/12/images/07_the-illustrated-word2vec.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://jalammar.github.io/illustrated-word2vec/
+:hero-image: ../images/07_the-illustrated-word2vec.jpg
+:wikipedia-wiki-chatgpt: https://en.wikipedia.org/wiki/ChatGPT
+:wikipedia-wiki-word2vec: https://en.wikipedia.org/wiki/Word2vec
+:wikipedia-wiki-machine-learning: https://en.wikipedia.org/wiki/Machine_learning
+:wikipedia-wiki-word-embedding: https://en.wikipedia.org/wiki/Word_embedding
+:youtu-be-ispid9lhc1g: https://youtu.be/ISPId9Lhc1g
+
+
+
+
+
+== Source - {source}[jalammar.github.io]
+
+image::{hero-image}[The Illustrated Word2vec]
+
+== Notes
+
+* Even before {wikipedia-wiki-chatgpt}[ChatGPT] became so popular, {wikipedia-wiki-word2vec}[Word2vec] was at the heart of {wikipedia-wiki-machine-learning}[Machine Learning].
+* A very detailed explainer of how a word gets converted to a vector (or point in a n-dimensional space). This process is called {wikipedia-wiki-word-embedding}[embedding] or more precisely {wikipedia-wiki-word-embedding}[word embedding].
+* The article is also available as a {youtu-be-ispid9lhc1g}[YouTube video]
+* The embeddings array represents the point in the n-dimensional space (also referred as a vector)
+* Since, each model generate the point in its own way (Gemini's text-embeddings-004 returns a array of 768 numbers, Voyage AI's voyage-3 model returns an array of 1024 numbers), you cannot use embeddings from different providers interchangeably.
+* Similar words are placed near to each other in the n-dimensional space
+* The concept of positioning items in a multi-dimensional space like this, where related items are clustered near each other, goes by the wonderful name of {wikipedia-wiki-chatgpt}[latent space].
+* I kind of like the idea of providing content embeddings as part of well-known URIs. Allows sites (eg. documentation) to be used along with the LLM model of your choice.
+** Example - /embeddings

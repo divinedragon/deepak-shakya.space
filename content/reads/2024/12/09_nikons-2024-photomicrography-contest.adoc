@@ -1,0 +1,60 @@
+---
+type: "page"
+date: "2024-12-09"
+slug: "nikons-2024-photomicrography-contest"
+title: "Nikon's 2024 photomicrography contest"
+description: "Nikon's 2024 photomicrography contest"
+tags: [ "images", "photography" ]
+series: []
+images:
+  - "/reads/2024/12/images/09_nikons-2024-photomicrography-contest.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.nikonsmallworld.com/galleries/2024-photomicrography-competition
+:hero-image: ../images/09_nikons-2024-photomicrography-contest.jpg
+:wikipedia-wiki-micrograph: https://en.wikipedia.org/wiki/Micrograph
+:nikonsmallworld-people-bruno-cisterna: https://www.nikonsmallworld.com/people/bruno-cisterna
+:nikonsmallworld-people-eric-vitriol: https://www.nikonsmallworld.com/people/eric-vitriol
+:nikonsmallworld-people-marcel-clemens: https://www.nikonsmallworld.com/people/marcel-clemens
+:nikonsmallworld-people-chris-romaine: https://www.nikonsmallworld.com/people/chris-romaine
+
+
+
+
+
+== Source - {source}[nikonsmallworld.com]
+
+image::{hero-image}[Nikon's 2024 photomicrography contest]
+
+== Notes
+
+=== What is {wikipedia-wiki-micrograph}[Micrograph]
+* A micrograph is an image, captured photographically or digitally, taken through a microscope or similar device to show a magnified image of an object.
+* Micrography is the practice or art of using microscopes to make photographs. A photographic micrograph is a photomicrograph, and one taken with an electron microscope is an electron micrograph.
+
+=== Winner
+* Differentiated mouse brain tumor cells (actin, micro-tubules, and nuclei) - {nikonsmallworld-people-bruno-cisterna}[Dr. Bruno Cisterna], {nikonsmallworld-people-eric-vitriol}[Dr. Eric Vitriol]
+
+++++
+<img src="https://www.nikonsmallworld.com/images/photos/2024/1st-2024_Cisterna_Bruno_e34391_f23807.jpg" alt="Differentiated mouse brain tumor cells (actin, micro-tubules, and nuclei)" class="image-center" />
+++++
+
+=== 1st Runner-Up
+* Electrical arc between a pin and a wire - {nikonsmallworld-people-marcel-clemens}[Dr. Marcel Clemens]
+
+++++
+<img src="https://www.nikonsmallworld.com/images/photos/2024/2nd-2024_Clemens_Marcel_e33787_f22817.jpg" alt="Electrical arc between a pin and a wire" class="image-center" />
+++++
+
+=== 2nd Runner-Up
+* Leaf of a cannabis plant. The bulbous glands are trichomes. The bubbles inside are cannabinoid vesicles - {nikonsmallworld-people-chris-romaine}[Chris Romaine]
+
+++++
+<img src="https://www.nikonsmallworld.com/images/photos/2024/3rd-2024_Romaine_Chris_e33468_f22309.jpg" alt="Leaf of a cannabis plant. The bulbous glands are trichomes. The bubbles inside are cannabinoid vesicles." class="image-center" />
+++++
+
+=== {source}[Full List is here]

@@ -1,0 +1,46 @@
+---
+type: "page"
+date: "2024-12-09"
+slug: "s3-enum"
+title: "s3-enum - Fast and Stealthy S3 Bucket enumeration"
+description: "Fast and Stealthy S3 Bucket enumeration"
+tags: [ "tools", "aws", "s3", "bucket", "security", "tools" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/09_s3-enum.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/koenrh/s3enum
+:target-github: https://koen.io/2016/02/13/github-bug-bounty-hunting/
+:wordlist-txt: https://github.com/koenrh/s3enum/blob/main/examples/wordlist.txt
+:elsewhere: https://github.com/bitquark/dnspop/tree/master/results
+:hero-image: ../images/09_s3-enum.jpeg
+
+
+
+
+
+{github}[s3-enum] - Fast and Stealthy S3 Bucket enumeration
+
+image::{hero-image}[S3 Enum Cover (AI Generated)]
+
+{github}[s3-enum] is a fast and stealthy Amazon S3 bucket enumeration tool. It leverages DNS instead of HTTP, which means it does not hit AWS infrastructure directly.
+
+It was originally built back in 2016 to {target-github}[target GitHub]
+
+== Usage
+
+You need to specify the base name of the target (e.g., hackerone), and a word list. You could either use the example {wordlist-txt}[`wordlist.txt`] file from this repository, or get a word list {elsewhere}[elsewhere]. Optionally, you could specify the number of threads (defaults to 5).
+
+
+
+== Links
+
+* Repository - {github}[@koenrh/s3enum]
+* {target-github}[target GitHub]
+* {wordlist-txt}[wordlist.txt]
+* {elsewhere}[elsewhere]

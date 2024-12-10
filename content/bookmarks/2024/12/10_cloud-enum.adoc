@@ -1,0 +1,59 @@
+---
+type: "page"
+date: "2024-12-10"
+slug: "cloud-enum"
+title: "cloud-enum - Enumerate public resources in AWS, Azure and Google Cloud"
+description: "Enumerate public resources in AWS, Azure and Google Cloud"
+tags: [ "tools", "cloud", "aws", "azure", "google", "security" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/10_cloud-enum.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/initstring/cloud_enum
+:hero-image: ../images/10_cloud-enum.jpg
+
+
+
+
+
+{github}[cloud-enum] - Enumerate public resources in AWS, Azure and Google Cloud
+
+image::{hero-image}[cloud-enum Screenshot]
+
+{github}[cloud-enum] - Multi-cloud OSINT tool. Enumerate public resources in AWS, Azure, and Google Cloud.
+
+video::pTUDJhWJ1m0[youtube, options=controls, width=100%, height=500]
+
+Currently enumerates the following:
+
+== Amazon Web Services:
+
+* Open / Protected S3 Buckets
+* awsapps (WorkMail, WorkDocs, Connect, etc.)
+
+== Microsoft Azure:
+
+* Storage Accounts
+* Open Blob Storage Containers
+* Hosted Databases
+* Virtual Machines
+* Web Apps
+
+== Google Cloud Platform
+
+* Open / Protected GCP Buckets
+* Open / Protected Firebase Realtime Databases
+* Google App Engine sites
+* Cloud Functions (enumerates project/regions with existing functions, then brute forces actual function names)
+* Open Firebase Apps
+
+
+
+== Links
+
+* Repository - {github}[@initstring/cloud_enum]

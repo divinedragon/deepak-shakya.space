@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-11"
+slug: "in-the-land-of-llms-can-we-do-better-mock-data-generation"
+title: "In the land of LLMs, can we do better mock data generation?"
+description: "In the land of LLMs, can we do better mock data generation?"
+tags: [ "ai", "llm", "mocking", "testing" ]
+series: []
+images:
+  - "/reads/2024/12/images/11_in-the-land-of-llms-can-we-do-better-mock-data-generation.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://neurelo.substack.com/p/in-the-land-of-llms-can-we-do-better
+:hero-image: ../images/11_in-the-land-of-llms-can-we-do-better-mock-data-generation.jpg
+:substackcdn-image-fetch-w-1456-c-limit-f-webp-q-auto-good-fl: https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b23ad2a-afab-4773-9e5c-6e913227d776_1999x1652.png
+
+
+
+
+
+== Source - {source}[neurelo.substack.com]
+
+image::{hero-image}[In the land of LLMs, can we do better mock data generation?]
+
+== Notes
+
+* Didn't think of this use case for LLMs, but this looks very interesting and promising
+* Here is the designed pipeline
+
+image::{substackcdn-image-fetch-w-1456-c-limit-f-webp-q-auto-good-fl}[Mock Data Generation Pipeline]

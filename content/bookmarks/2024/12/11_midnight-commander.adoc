@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-12-11"
+slug: "midnight-commander"
+title: "midnight-commander - Feature packed Terminal File Manager"
+description: "Feature packed Terminal File Manager"
+tags: [ "tools", "terminal", "file-manager", "linux", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/11_midnight-commander.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://midnight-commander.org/
+:hero-image: ../images/11_midnight-commander.jpg
+
+
+
+
+
+{website}[midnight-commander] - Feature packed Terminal File Manager
+
+image::{hero-image}[Midnight Commander Screenshot]
+
+{website}[midnight-commander] is a visual file manager, licensed under GNU General Public License and therefore qualifies as Free Software. It's a feature rich full-screen text mode application that allows you to copy, move and delete files and whole directory trees, search for files and run commands in the sub-shell. Internal viewer and editor are included.
+
+Midnight Commander is based on versatile text interfaces, such as Ncurses or S-Lang, which allows it to work on a regular console, inside an X Window terminal, over SSH connections and all kinds of remote shells.
+
+
+
+== Links
+
+* Website - {website}[midnight-commander.org]

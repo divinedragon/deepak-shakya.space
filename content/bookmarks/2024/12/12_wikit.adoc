@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-12"
+slug: "wikit"
+title: "wikit - Wikipedia summaries in Terminal"
+description: "Wikipedia summaries in Terminal"
+tags: [ "tools", "wikipedia", "node.js", "terminal", "wikipedia" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/12_wikit.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/KorySchneider/wikit
+:hero-image: ../images/12_wikit.png
+
+
+
+
+
+{github}[wikit] - Wikipedia summaries in Terminal
+
+image::{hero-image}[Wikit Screenshot]
+
+{github}[wikit] - A command line program for getting Wikipedia summaries easily.
+
+
+
+== Links
+
+* Repository - {github}[@KorySchneider/wikit]

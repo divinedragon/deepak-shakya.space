@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-12-13"
+slug: "bad-css-dad-jokes-part-iii"
+title: "Bad CSS-Dad Jokes - Part III"
+description: "Bad CSS-Dad Jokes - Part III"
+tags: [ "fun", "css", "jokes", "developer" ]
+series: []
+images:
+  - "/reads/2024/12/images/13_bad-css-dad-jokes-part-iii.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://dev.to/alvaromontoro/bad-css-dad-jokes-iii-1ma6
+:hero-image: ../images/13_bad-css-dad-jokes-part-iii.jpg
+:mastodon-world-divinedragon-113222958880054802: https://mastodon.world/@divinedragon/113222958880054802
+
+
+
+
+
+== Source - {source}[dev.to]
+
+image::{hero-image}[Bad CSS-Dad Jokes - Part III]
+
+== Notes
+
+* My Favorite one are:
+** I searched for the perfect grayish-purplish color. It took a long time, but I found it in a `#DECADE`
+*** {mastodon-world-divinedragon-113222958880054802}[Posted it as well]
+** Why do `<script>` and `<link>` have trust issues? Because the other HTML elements don't have `integrity`.
+** What is a CSS Developer's favorite dessert? Chocolate `padding`

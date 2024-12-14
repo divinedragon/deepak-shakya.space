@@ -1,0 +1,41 @@
+---
+type: "page"
+date: "2024-12-14"
+slug: "how-not-to-change-postgresql-column-type"
+title: "How not to change PostgreSQL column type"
+description: "How not to change PostgreSQL column type"
+tags: [ "developer", "databases", "postgres", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/12/images/14_how-not-to-change-postgresql-column-type.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://notso.boringsql.com/posts/how-not-to-change-postgresql-column-type/
+:hero-image: ../images/14_how-not-to-change-postgresql-column-type.jpg
+:reorg-github-pg-repack: https://reorg.github.io/pg_repack/
+:github-cybertec-postgresql-pg-squeeze: https://github.com/cybertec-postgresql/pg_squeeze
+:notso-boringsql-posts-the-bloat-busters-pg-repack-pg-squeeze: https://notso.boringsql.com/posts/the-bloat-busters-pg-repack-pg-squeeze/
+
+
+
+
+
+== Source - {source}[notso.boringsql.com]
+
+image::{hero-image}[How not to change PostgreSQL column type]
+
+== Notes
+
+* Ideal Approach
+** Add a new column
+** Setup a trigger to update the new column
+** Batch migrate the values from old to new column over time
+** Create constraints and indexes that reflect the new column
+** Drop the legacy column
+** Rename the new column
+** Restart of all the application relying on the changed table
+** VACUUM FULL if your table is small and you have a planned outage. Otherwise, consider {reorg-github-pg-repack}[`pg_repack`] or {github-cybertec-postgresql-pg-squeeze}[`pg_squeeze`]. Check this article - {notso-boringsql-posts-the-bloat-busters-pg-repack-pg-squeeze}[The Bloat Busters: pg_repack vs pg_squeeze]

@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-12-15"
+slug: "re-architecting-redis-to-sqlite"
+title: "Re-architecting: Redis to SQLite"
+description: "Re-architecting: Redis to SQLite"
+tags: [ "developer", "programming", "databases", "redis", "sqlite", "system-design" ]
+series: []
+images:
+  - "/reads/2024/12/images/15_re-architecting-redis-to-sqlite.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://wafris.org/blog/rearchitecting-for-sqlite
+:hero-image: ../images/15_re-architecting-redis-to-sqlite.jpg
+:sqlite: https://www.sqlite.org/index.html
+
+
+
+
+
+== Source - {source}[wafris.org]
+
+image::{hero-image}[Re-architecting: Redis to SQLite]
+
+== Notes
+
+* {sqlite}[SQLite] does not compete with client/server databases. SQLite competes with {sqlite}[fopen()].
+* A local sqlite database can solve scalability, and network bottlenecks on a single redis or database.
+* Just proves why we popular applications/tools aren't always the right solution. We should always strive for simplicity, and consider trade-offs.

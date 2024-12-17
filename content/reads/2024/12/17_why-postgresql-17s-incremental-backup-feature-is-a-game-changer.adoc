@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-12-17"
+slug: "why-postgresql-17s-incremental-backup-feature-is-a-game-changer"
+title: "Why PostgreSQL 17's Incremental Backup Feature is a Game-Changer"
+description: "Why PostgreSQL 17's Incremental Backup Feature is a Game-Changer"
+tags: [ "developer", "programming", "databases", "postgres" ]
+series: []
+images:
+  - "/reads/2024/12/images/17_why-postgresql-17s-incremental-backup-feature-is-a-game-changer.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.enterprisedb.com/blog/why-postgresql-17s-incremental-backup-feature-game-changer
+:hero-image: ../images/17_why-postgresql-17s-incremental-backup-feature-is-a-game-changer.jpg
+:postgresql-message-id-cakzirmybh-v9c4wcnzaytjwjcvmfsufcmq1tfx2s: https://www.postgresql.org/message-id/CAKZiRmybH_v9C4WcnzAYtJwjCvmFsuFcMq1Tfx2s+RB9hOUyNA@mail.gmail.com
+
+
+
+
+
+== Source - {source}[medium.com]
+
+image::{hero-image}[Why PostgreSQL 17's Incremental Backup Feature is a Game-Changer]
+
+== Notes
+
+* Here's how it works:
+** _Full Backup vs. Incremental Backup:_ A full backup copies everything in the database, while an incremental backup only captures the changes made since the last backup.
+** _Recovery Process:_ By taking regular full backups and adding incremental backups in between, you can speed up the recovery process significantly. Instead of replaying all the data changes (WAL) from the last full backup, you only need to apply the smaller, incremental changes.
+* In {postgresql-message-id-cakzirmybh-v9c4wcnzaytjwjcvmfsufcmq1tfx2s}[early testing], supported by EDB, we've seen a significant improvement in recovery times for PostgreSQL, dropping from 78 minutes to just 4 minutes in one test, a reduction in recovery time by almost 95%.
+* My side note - I hope, now we are able test our database backup playbooks.

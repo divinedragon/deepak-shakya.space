@@ -1,0 +1,47 @@
+---
+type: "page"
+date: "2024-12-19"
+slug: "gurubase"
+title: "gurubase - AI-powered Q&A assistants for any topic"
+description: "AI-powered Q&A assistants for any topic"
+tags: [ "tools", "reference", "learnings", "technology" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/19_gurubase.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://gurubase.io/
+:embed-it-on-your-website: https://github.com/Gurubase/gurubase-widget
+:install-md: https://github.com/Gurubase/gurubase/blob/master/INSTALL.md
+:hero-image: ../images/19_gurubase.jpg
+
+
+
+
+
+{website}[gurubase] - AI-powered Q&A assistants for any topic
+
+image::{hero-image}[Gurubase Screenshot]
+
+{website}[gurubase] is an open-source RAG system that lets you create AI-powered Q&A assistants ("Gurus") for any topic or need.
+
+== Create a new Guru by adding:
+
+* 📄 Webpages
+* 📑 PDFs
+* 🎥 YouTube videos
+* 💻 GitHub repositories
+
+Start asking questions directly on {website}[Gurubase], or {embed-it-on-your-website}[embed it on your website] to let your users ask questions about your product. It's already being used by hundreds of open-source repositories. You can also install the entire system on your server, check {install-md}[INSTALL.md] for instructions on how to self-host Gurubase.
+
+
+
+== Links
+
+* Website - {website}[gurubase.io]
+* {embed-it-on-your-website}[embed it on your website]
+* {install-md}[INSTALL.md]

@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-20"
+slug: "webz-io-weekly-news-dataset"
+title: "webz.io weekly news dataset"
+description: "Webz.io Weekly News Dataset - Weekly free datasets from global news sites"
+tags: [ "dataset", "news", "api" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/20_webz-io-weekly-news-dataset.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/Webhose/free-news-datasets
+:hero-image: ../images/20_webz-io-weekly-news-dataset.png
+
+
+
+
+
+{github}[webz.io weekly news dataset] - Weekly free datasets from global news sites
+
+image::{hero-image}[Webz.io Weekly News Dataset]
+
+{github}[Webz.io Weekly News Dataset] - Weekly free datasets from global news sites
+
+
+
+== Links
+
+* Repository - {github}[@Webhose/free-news-datasets]

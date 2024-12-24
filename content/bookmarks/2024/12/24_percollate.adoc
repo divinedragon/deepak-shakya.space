@@ -1,0 +1,50 @@
+---
+type: "page"
+date: "2024-12-24"
+slug: "percollate"
+title: "percollate - Turn Web-Pages into Readable PDF, EPUB or Markdown"
+description: "Turn Web-Pages into Readable PDF, EPUB or Markdown"
+tags: [ "web", "reading", "pdf", "markdown", "learnings", "tools", "terminal" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/24_percollate.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/danburzo/percollate
+:hero-image: ../images/24_percollate.png
+
+
+
+
+
+{github}[percollate] - Turn Web-Pages into Readable PDF, EPUB or Markdown
+
+image::{hero-image}[Percollate Screenshot]
+
+{github}[percollate] is a command-line tool that turns web pages into beautifully formatted PDF, EPUB, HTML or Markdown files.
+
+== Usage
+
+Percollate is invoked on one or more operands (usually URLs):
+
+[source, bash]
+----
+percollate <command> [options] url [url]...
+----
+
+The following commands are available:
+
+* `percollate pdf` produces a PDF file;
+* `percollate epub` produces an EPUB file;
+* `percollate html` produces a HTML file.
+* `percollate md` produces a Markdown file.
+
+
+
+== Links
+
+* Repository - {github}[@danburzo/percollate]

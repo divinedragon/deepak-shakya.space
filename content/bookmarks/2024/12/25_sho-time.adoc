@@ -1,0 +1,48 @@
+---
+type: "page"
+date: "2024-12-25"
+slug: "sho-time"
+title: "sho-time - Self-Hosted Web-App for Authorization of Google Services"
+description: "Self-Hosted Web-App for Authorization of Google Services"
+tags: [ "open-source", "security", "authorization", "google", "web-app" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/25_sho-time.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://shotime.streamlit.app/
+:streamlit: https://streamlit.io/
+:hero-image: ../images/25_sho-time.jpg
+
+
+
+
+
+{website}[sho-time] - Self-Hosted Web-App for Authorization of Google Services
+
+image::{hero-image}[sho-time Screenshot]
+
+{website}[sho-time] - A simple self-hosted web app for Authorization of selected Google API Oauth2 scopes. Supports Google Drive, Google Photos and Youtube.
+
+== Features
+
+* supports headless machine, GUI environment is not required for completing OAuth 2.0 flow
+* self-hosted, full control over your own data
+* privacy-oriented, manually clear session anytime you want to start over or exit
+* clears record every 12 hours
+* open-source
+* light-weight design
+* cookie support, remembers last used state
+* fine-grained control over level of access(read-only or full access)
+* convenient deployment via {streamlit}[Streamlit]
+
+
+
+== Links
+
+* Website - {website}[shotime.streamlit.app]
+* {streamlit}[Streamlit]

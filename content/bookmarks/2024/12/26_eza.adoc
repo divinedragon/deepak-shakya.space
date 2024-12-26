@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-12-26"
+slug: "eza"
+title: "eza - A modern, maintained replacement for ls, written in rust"
+description: "A modern, maintained replacement for ls, written in rust"
+tags: [ "terminal", "linux", "rust", "tools", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/26_eza.gif"
+audio: []
+videos: []
+---
+
+
+
+:website: https://eza.rocks/
+:hero-image: ../images/26_eza.gif
+
+
+
+
+
+{website}[eza] - A modern, maintained replacement for ls, written in rust
+
+image::{hero-image}[eza Showcase]
+
+{website}[eza] - A modern, maintained replacement for ls, written in rust
+
+eza is a modern, maintained replacement for the venerable file-listing command-line program ls that ships with Unix and Linux operating systems, giving it more features and better defaults. It uses colours to distinguish file types and metadata. It knows about symlinks, extended attributes, and Git. And it’s _small_, _fast_, and just _one single binary_.
+
+
+
+== Links
+
+* Website - {website}[eza.rocks]

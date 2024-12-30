@@ -1,0 +1,58 @@
+---
+type: "page"
+date: "2024-12-30"
+slug: "ez-book-keeping"
+title: "ezbookkeeping - Lightweight personal bookkeeping"
+description: "Lightweight personal bookkeeping"
+tags: [ "tools", "finance", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/30_ez-book-keeping.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://ezbookkeeping.mayswind.net/
+:hero-image: ../images/30_ez-book-keeping.png
+
+
+
+
+
+{website}[ezbookkeeping] - Lightweight personal bookkeeping
+
+image::{hero-image}[EZ Book Booking Desktop Screenshot]
+
+{website}[ezbookkeeping] is a lightweight personal bookkeeping app hosted by yourself. It can be deployed on almost all platforms, including Windows, macOS and Linux on x86, amd64 and ARM architectures. You can even deploy it on an raspberry device. It also supports many different databases, including sqlite and mysql.
+
+== Features
+
+* Open source & Self-hosted
+* Lightweight & Fast
+* Easy to install
+** Docker support
+** Multiple database support (SQLite, MySQL, PostgreSQL, etc.)
+** Multiple operation system & hardware support (Windows, macOS, Linux & x86, amd64, ARM)
+* User-friendly interface
+** Both desktop and mobile UI
+** Close to native app experience (for mobile device)
+** Two-level account & two-level category support
+** Plentiful preset categories
+** Geographic location and map support
+** Searching & filtering history records
+** Data statistics
+** Dark theme
+* Multiple currency support & automatically updating exchange rates
+* Multiple timezone support
+* Multi-language support
+* Two-factor authentication
+* Application lock (PIN code / WebAuthn)
+* Data import & export (OFX, QFX, QIF, IIF, GnuCash, FireFly III, etc.)
+
+
+
+== Links
+
+* Website - {website}[ezbookkeeping.mayswind.net]

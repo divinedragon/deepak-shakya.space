@@ -1,0 +1,51 @@
+---
+type: "page"
+date: "2025-01-03"
+slug: "indeed-2024-work-wellbeing-100"
+title: "Indeed 2024 Work Wellbeing 100"
+description: "Indeed 2024 Work Wellbeing 100"
+tags: [ "work", "job" ]
+series: []
+images:
+  - "/reads/2025/01/images/03_indeed-2024-work-wellbeing-100.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.indeed.com/employers/work-wellbeing/work-wellbeing-100-ranking
+:hero-image: ../images/03_indeed-2024-work-wellbeing-100.jpg
+:hrblock: http://www.hrblock.com/
+:delta-us-en-careers-overview: https://www.delta.com/us/en/careers/overview
+:l3harris: https://www.l3harris.com/
+:accenture: https://www.accenture.com/
+:jobs-nike: https://jobs.nike.com/
+:tradesmeninternational: http://www.tradesmeninternational.com/
+:disneyconnect-dpep: https://disneyconnect.com/dpep/
+:addusjobs: https://www.addusjobs.com/
+:ibm: https://www.ibm.com/
+:flex-amazon: https://flex.amazon.com/
+
+
+
+
+
+== Source - {source}[indeed.com]
+
+image::{hero-image}[Indeed 2024 Work Wellbeing 100]
+
+== Notes
+
+* Top 10 companies are
+** {hrblock}[H&R Block]
+** {delta-us-en-careers-overview}[Delta Airlines]
+** {l3harris}[L3Harris]
+** {accenture}[Accenture]
+** {jobs-nike}[Nike]
+** {tradesmeninternational}[Tradesmen International]
+** {disneyconnect-dpep}[Disney Experiences]
+** {addusjobs}[Addus HomeCare]
+** {ibm}[IBM]
+** {flex-amazon}[Amazon Flex]
+* I would have loved to see their evaluation criteria as well. The fact that Accenture is placed so high, and knowing the work culture back in India, I have my doubts on this list.

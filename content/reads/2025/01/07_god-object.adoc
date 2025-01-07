@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2025-01-07"
+slug: "god-object"
+title: "God Object"
+description: "God Object"
+tags: [ "philosophy", "programming", "developer" ]
+series: []
+images:
+  - "/reads/2025/01/images/07_god-object.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://en.wikipedia.org/wiki/God_object
+:hero-image: ../images/07_god-object.jpg
+:softwareengineering-stackexchange-questions-285481-class-becoming-god: https://softwareengineering.stackexchange.com/questions/285481/class-becoming-god-object-what-pattern-to-use
+
+
+
+
+
+== Source - {source}[wikipedia.org]
+
+image::{hero-image}[God Object]
+
+== Notes
+
+* Also called an `omniscient` or `all-knowing object`
+* An object that references a large number of distinct types, has too many unrelated or uncategorized methods, or some combination of both.
+* This {softwareengineering-stackexchange-questions-285481-class-becoming-god}[stackoverflow question] has a very nice example

@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2025-01-08"
+slug: "sms-llm"
+title: "SMS LLM"
+description: "SMS LLM"
+tags: [ "sms", "llm", "ai", "automation" ]
+series: []
+images:
+  - "/reads/2025/01/images/08_sms-llm.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://evan.widloski.com/software/sms_llm/
+:hero-image: ../images/08_sms-llm.jpg
+:evan-widloski-software-sms-llm-conv3-png: https://evan.widloski.com/software/sms_llm/conv3.png
+
+
+
+
+
+== Source - {source}[evan.widloski.com]
+
+image::{hero-image}[SMS LLM]
+
+== Notes
+
+* Such a simple setup. The article showcases that sometimes things need not be overly sophisticated. Simple things can be very effective too
+* Here are a sample resultant conversations
+
+{source}[image:{evan-widloski-software-sms-llm-conv3-png}[Resultant Conversation]]

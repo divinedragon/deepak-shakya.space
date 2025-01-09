@@ -1,0 +1,44 @@
+---
+type: "page"
+date: "2025-01-09"
+slug: "siri-is-super-dumb-and-getting-dumber"
+title: "Siri Is Super Dumb and Getting Dumber"
+description: "Siri Is Super Dumb and Getting Dumber"
+tags: [ "llm", "ai", "apple", "siri", "duckduckgo", "chatgpt" ]
+series: []
+images:
+  - "/reads/2025/01/images/09_siri-is-super-dumb-and-getting-dumber.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://daringfireball.net/2025/01/siri_is_super_dumb_and_getting_dumber
+:hero-image: ../images/09_siri-is-super-dumb-and-getting-dumber.jpg
+:bbc-news-articles-cq5ggew08eyo: https://www.bbc.com/news/articles/cq5ggew08eyo
+:daringfireball: https://daringfireball.net
+:kagi-announcing-assistant: https://blog.kagi.com/announcing-assistant
+:chatgpt: https://chatgpt.com/
+:duckduckgo-duckduckgo-help-pages-results-duckassist: https://duckduckgo.com/duckduckgo-help-pages/results/duckassist/
+
+
+
+
+
+== Source - {source}[daringfireball.net]
+
+image::{hero-image}[Siri Is Super Dumb and Getting Dumber]
+
+== Notes
+
+* And yet again, we have AI disappointing with their outcomes, while AI grit continues to steam. A very suitable continuance from the {bbc-news-articles-cq5ggew08eyo}[recall of Apple Intelligence].
+* Summary
+** {daringfireball}[John Gruber] compares Siri's performance to other answer engines
+*** Question
+**** Super Bowl winners
+**** Who won the 2004 North Dakota high school boys' state basketball championship?
+** {kagi-announcing-assistant}[Kagi Assistant] does a very good job for Super Bowl questions along North Dakota high school boys championship
+** {chatgpt}[ChatGPT] also answered correctly, and even gave a Youtube link
+** {duckduckgo-duckduckgo-help-pages-results-duckassist}[DuckDuckGo AI Assist] was partially correct - Giving result for Class B champions and not Class A
+** Google came to rescue Siri with its embarrassing with the single worst answer.

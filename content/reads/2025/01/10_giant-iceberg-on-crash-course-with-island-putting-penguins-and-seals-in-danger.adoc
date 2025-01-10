@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2025-01-10"
+slug: "giant-iceberg-on-crash-course-with-island-putting-penguins-and-seals-in-danger"
+title: "Giant iceberg on crash course with island, putting penguins and seals in danger"
+description: "Giant iceberg on crash course with island, putting penguins and seals in danger"
+tags: [ "nature", "climate-change" ]
+series: []
+images:
+  - "/reads/2025/01/images/10_giant-iceberg-on-crash-course-with-island-putting-penguins-and-seals-in-danger.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.bbc.com/news/articles/cd64vvg4z6go
+:hero-image: ../images/10_giant-iceberg-on-crash-course-with-island-putting-penguins-and-seals-in-danger.jpg
+:ichef-bbci-co-uk-news-1024-cpsprodpb-e88f-live-5ab28fa0-d8d5-11ef: https://ichef.bbci.co.uk/news/1024/cpsprodpb/e88f/live/5ab28fa0-d8d5-11ef-902e-cf9b84dc1357.jpg.webp
+
+
+
+
+
+== Source - {source}[bbc.com]
+
+image::{hero-image}[Giant iceberg on crash course with island, putting penguins and seals in danger]
+
+== Notes
+
+* The world's largest iceberg, `A23a`, is heading towards the British island of South Georgia.
+* It is currently 173 miles away and could potentially ground and smash into pieces, putting penguins and seals in danger.
+* A23a once measured 3,900 sq km but is now around 3,500 sq km and is slowly decaying.
+* It calved from the Filchner Ice Shelf in Antarctica in 1986 and has been on its final journey since December 2023.
+* The warmer waters north of Antarctica are melting and weakening its sides.
+* A23a could break into vast segments any day, which may then hang around for years.
+* South Georgia is home to precious colonies of King penguins and millions of elephant and fur seals.
+
+image::{ichef-bbci-co-uk-news-1024-cpsprodpb-e88f-live-5ab28fa0-d8d5-11ef}[A picture of earth showing the A23a Iceberg as seen from Space and its location relative to the South Georgia island]

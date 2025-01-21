@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2025-01-21"
+slug: "iwastesomuchtime"
+title: "iwastesomuchtime - World's Funniest Memes"
+description: "World's Funniest Memes"
+tags: [ "website", "meme", "fun", "jokes" ]
+series: []
+images:
+  - "/bookmarks/2025/01/images/21_iwastesomuchtime.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://web.archive.org/web/20261019044319/https://www.iwastesomuchtime.com/17259-2
+:hero-image: ../images/21_iwastesomuchtime.jpg
+
+
+
+
+
+{website}[iwastesomuchtime] - World's Funniest Memes
+
+image::{hero-image}[Meme of a cool story between a Girlfriend and a Boyfriend]
+
+{website}[iwastesomuchtime] Indulge your inner procrastinator with the finest collection of hilarious memes and gifs on the internet! Your go-to destination for replacing productivity with dank memes and entertainment since 2010.
+
+This is the meme that made me chuckle.
+
+
+
+== Links
+
+* Website - {website}[www.iwastesomuchtime.com]

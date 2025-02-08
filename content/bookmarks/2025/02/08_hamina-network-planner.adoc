@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2025-02-08"
+slug: "hamina-network-planner"
+title: "Hamina Network Planner"
+description: "Hamina Network Planner - Designing, enhancing or analyzing a Wi-Fi, 5G, or IoT wireless network is now easier than ever with Hamina Network Planner."
+tags: [ "networks", "wifi", "tools" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/08_hamina-network-planner.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.hamina.com/planner
+:video: https://www.hamina.com/hubfs/Hamina-Planner-Title.mp4
+:hero-image: ../images/08_hamina-network-planner.jpg
+
+
+
+
+
+{website}[Hamina Network Planner] - Designing, enhancing or analyzing a Wi-Fi, 5G, or IoT wireless network is now easier than ever with Hamina Network Planner. It's fast and totally cloud-based, making it the ultimate solution for efficiency and user-friendliness, catering to IT network admins and wireless consultants.
+
+image::{hero-image}[Hamina Network Planner Screenshot]
+
+{website}[Hamina Network Planner] - Designing, enhancing or analyzing a Wi-Fi, 5G, or IoT wireless network is now easier than ever with Hamina Network Planner. It's fast and totally cloud-based, making it the ultimate solution for efficiency and user-friendliness, catering to IT network admins and wireless consultants.
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+Design, analyze and troubleshoot wireless networks across various industries, including offices, hotels, hospitals, warehouses, campuses, and stadiums.
+
+
+
+== Links
+
+* Website - {website}[www.hamina.com/planner]

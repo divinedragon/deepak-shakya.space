@@ -1,0 +1,54 @@
+---
+type: "page"
+date: "2025-02-10"
+slug: "drawflow"
+title: "Drawflow - Simple flow library"
+description: "Simple flow library"
+tags: [ "github", "tools", "flows", "library", "user-interface" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/10_drawflow.gif"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/jerosoler/Drawflow
+:hero-image: ../images/10_drawflow.gif
+
+
+
+
+
+{github}[Drawflow] - Simple flow library
+
+image::{hero-image}[Dataflow Screen-cast]
+
+{github}[Drawflow] allows you to create data flows easily and quickly. Installing only a javascript library and with four lines of code.
+
+== Features
+
+* Drag Nodes
+* Multiple Inputs / Outputs
+* Multiple connections
+* Delete Nodes and Connections
+* Add/Delete inputs/outputs
+* Reroute connections
+* Data sync on Nodes
+* Zoom in / out
+* Clear data module
+* Support modules
+* Editor mode edit, fixed or view
+* Import / Export data
+* Events
+* Mobile support
+* Vanilla javascript (No dependencies)
+* NPM
+* Vue Support component nodes && Nuxt
+
+
+
+== Links
+
+* Repository - {github}[@jerosoler/Drawflow]

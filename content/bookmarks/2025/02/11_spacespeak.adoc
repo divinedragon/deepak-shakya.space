@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2025-02-11"
+slug: "spacespeak"
+title: "SpaceSpeak - Broadcasting Messages Across the Cosmos"
+description: "Broadcasting Messages Across the Cosmos"
+tags: [ "fun", "space", "universe" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/11_spacespeak.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.spacespeak.com/
+:hero-image: ../images/11_spacespeak.jpg
+
+
+
+
+
+{website}[SpaceSpeak] - Broadcasting Messages Across the Cosmos
+
+image::{hero-image}[SpaceSpeak Cover Image]
+
+{website}[SpaceSpeak] will take your message, encode it, and beam it out into space where it will travel the heavens for millions of years.
+
+image::{hero-image}[SpaceSpeak Cover Image]
+
+Long after the Earth is gone, photons from your message will be racing across the cosmos in silent testament to your thoughts. Whether it's a poem, a prayer, a message in support of a cause, or a note to any intelligent life forms that may be listening, your text, image, or audio clip will be broadcast into space with our radio transmitter. Check back later to see how far it has traveled! SpaceSpeak provides a platform where people of cultures from around the world can see and share the best of humanity while learning about science, engineering, and math through our STEM projects.
+
+
+
+== Links
+
+* Website - {website}[www.spacespeak.com]

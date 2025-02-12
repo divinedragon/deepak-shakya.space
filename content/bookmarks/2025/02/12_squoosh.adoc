@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2025-02-12"
+slug: "squoosh"
+title: "Squoosh - Local Image Compression"
+description: "Local Image Compression"
+tags: [ "github", "tools", "images", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/12_squoosh.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://squoosh.app
+:hero-image: ../images/12_squoosh.png
+
+
+
+
+
+{website}[Squoosh] - Local Image Compression
+
+image::{hero-image}[Squoosh Screenshot]
+
+{website}[Squoosh] is an image compression web app that reduces image sizes through numerous formats.
+
+Squoosh does not send your image to a server. All image compression processes locally.
+
+However, Squoosh utilizes Google Analytics to collect the following:
+
+* Basic visitor data.
+* The before and after image size value.
+* If Squoosh PWA, the type of Squoosh installation.
+* If Squoosh PWA, the installation time and date.
+
+
+
+== Links
+
+* Website - {website}[squoosh.app]

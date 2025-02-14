@@ -1,0 +1,44 @@
+---
+type: "page"
+date: "2025-02-14"
+slug: "music-lab"
+title: "MusicLab - Interactive Music Experiments"
+description: "Interactive Music Experiments"
+tags: [ "fun", "music", "audio", "animation", "inspiration" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/14_music-lab.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://musiclab.chromeexperiments.com/Experiments
+:web-audio-api: https://en.wikipedia.org/wiki/HTML5_Audio#Web_Audio_API_and_MediaStream_Processing_API
+:webmidi: https://www.w3.org/TR/webmidi/
+:tone-js: https://tonejs.github.io/
+:here-on-github: https://github.com/googlecreativelab/chrome-music-lab
+:hero-image: ../images/14_music-lab.png
+
+
+
+
+
+{website}[MusicLab] - Interactive Music Experiments
+
+image::{hero-image}[Music Lab Screenshot]
+
+{website}[MusicLab] is a website that makes learning music more accessible through fun, hands-on experiments.
+
+All our experiments are all built with freely accessible web technology such as {web-audio-api}[Web Audio API], {webmidi}[WebMIDI], {tone-js}[Tone.js], and more. These tools make it easier for coders to build new interactive music experiences. You can get the open-source code to lots of these experiments {here-on-github}[here on Github].
+
+
+
+== Links
+
+* Website - {website}[musiclab.chromeexperiments.com/Experiments]
+* {web-audio-api}[Web Audio API]
+* {webmidi}[WebMIDI]
+* {tone-js}[Tone.js]
+* {here-on-github}[here on Github]

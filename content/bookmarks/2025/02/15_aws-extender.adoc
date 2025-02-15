@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2025-02-15"
+slug: "aws-extender"
+title: "aws-extender - Identify S3 Misconfigurations"
+description: "Identify S3 Misconfigurations"
+tags: [ "github", "aws", "s3", "gcp", "azure", "bucket", "security" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/15_aws-extender.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/VirtueSecurity/aws-extender
+:boto-boto3-sdk-library: https://pypi.org/project/boto3/
+:hero-image: ../images/15_aws-extender.png
+
+
+
+
+
+{github}[aws-extender] - Identify S3 Misconfigurations
+
+image::{hero-image}[AWS Extender Screenshot]
+
+{github}[aws-extender] - This Burp Suite extension can identify and test S3 buckets as well as Google Storage buckets and Azure Storage containers for common misconfiguration issues using the {boto-boto3-sdk-library}[boto/boto3 SDK library].
+
+
+
+== Links
+
+* Repository - {github}[@VirtueSecurity/aws-extender]
+* {boto-boto3-sdk-library}[boto/boto3 SDK library]

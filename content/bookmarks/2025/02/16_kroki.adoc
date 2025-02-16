@@ -1,0 +1,80 @@
+---
+type: "page"
+date: "2025-02-16"
+slug: "kroki"
+title: "Kroki - Creates diagrams from textual descriptions!"
+description: "Creates diagrams from textual descriptions!"
+tags: [ "tools", "productivity", "diagrams", "images", "svg", "visualization" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/16_kroki.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://kroki.io/
+:blockdiag: http://blockdiag.com/en/
+:bpmn: https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation
+:bytefield: https://texdoc.org/serve/bytefield.pdf/0
+:c4: https://c4model.com/
+:plantuml: https://plantuml.com/guide
+:d2: https://d2lang.com/
+:dbml: https://dbml.dbdiagram.io/home
+:ditaa: https://ditaa.sourceforge.net/
+:erd: https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model
+:excalidraw: https://excalidraw.com/
+:graphviz: https://graphviz.org/
+:mermaid: https://mermaid.js.org/
+:nomnoml: https://nomnoml.com/
+:pikchr: https://pikchr.org/home/doc/trunk/homepage.md
+:structurizr: https://structurizr.com/
+:svgbob: https://ivanceras.github.io/svgbob/
+:symbolator: https://kevinpt.github.io/symbolator/
+:tikz: https://tikz.dev/
+:umlet: https://www.umlet.com/
+:vega: https://vega.github.io/vega/
+:vega-lite: https://vega.github.io/vega-lite/
+:wavedrom: https://wavedrom.com/
+:wireviz: https://github.com/wireviz/WireViz
+:hero-image: ../images/16_kroki.jpg
+
+
+
+
+
+{website}[Kroki] - Creates diagrams from textual descriptions!
+
+image::{hero-image}[Kroki Diagrams Showcase]
+
+{website}[Kroki] provides a unified API with support for {blockdiag}[BlockDiag] (BlockDiag, SeqDiag, ActDiag, NwDiag, PacketDiag, RackDiag), {bpmn}[BPMN], {bytefield}[Bytefield], {c4}[C4] (with {plantuml}[PlantUML]), {d2}[D2], {dbml}[DBML], {ditaa}[Ditaa], {erd}[Erd], {excalidraw}[Excalidraw], {graphviz}[GraphViz], {mermaid}[Mermaid], {nomnoml}[Nomnoml], {pikchr}[Pikchr], {plantuml}[PlantUML], {structurizr}[Structurizr], {svgbob}[SvgBob], {symbolator}[Symbolator], {tikz}[TikZ], {umlet}[UMLet], {vega}[Vega], {vega-lite}[Vega-Lite], {wavedrom}[WaveDrom], {wireviz}[WireViz]... and more to come!
+
+
+
+== Links
+
+* Website - {website}[kroki.io]
+* {blockdiag}[BlockDiag]
+* {bpmn}[BPMN]
+* {bytefield}[Bytefield]
+* {c4}[C4]
+* {plantuml}[PlantUML]
+* {d2}[D2]
+* {dbml}[DBML]
+* {ditaa}[Ditaa]
+* {erd}[Erd]
+* {excalidraw}[Excalidraw]
+* {graphviz}[GraphViz]
+* {mermaid}[Mermaid]
+* {nomnoml}[Nomnoml]
+* {pikchr}[Pikchr]
+* {structurizr}[Structurizr]
+* {svgbob}[SvgBob]
+* {symbolator}[Symbolator]
+* {tikz}[TikZ]
+* {umlet}[UMLet]
+* {vega}[Vega]
+* {vega-lite}[Vega-Lite]
+* {wavedrom}[WaveDrom]
+* {wireviz}[WireViz]

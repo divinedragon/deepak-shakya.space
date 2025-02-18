@@ -1,0 +1,49 @@
+---
+type: "page"
+date: "2025-02-18"
+slug: "open-router-ai"
+title: "OpenRouter.AI - A unified interface for LLMs"
+description: "A unified interface for LLMs"
+tags: [ "ai", "llm", "user-interface", "tools", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/18_open-router-ai.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://openrouter.ai/
+:prioritize-them: https://openrouter.ai/docs/features/provider-routing
+:choose-and-pay-for-their-own: https://openrouter.ai/docs/use-cases/oauth-pkce
+:how-often-models-are-used: https://openrouter.ai/rankings
+:hero-image: ../images/18_open-router-ai.png
+
+
+
+
+
+{website}[OpenRouter.AI] - A unified interface for LLMs
+
+image::{hero-image}[OpenRouter Screenshot]
+
+{website}[OpenRouter.AI] - A unified interface for LLMs. OpenRouter helps developers source and optimize AI usage. We believe the future is multi-model and multi-provider.
+
+== Why OpenRouter?
+
+* _Price and Performance_ - OpenRouter scouts for the best prices, the lowest latencies, and the highest throughput across dozens of providers, and lets you choose how to {prioritize-them}[prioritize them].
+* _Standardized API_ - No need to change code when switching between models or providers. You can even let your users {choose-and-pay-for-their-own}[choose and pay for their own].
+* _Real-World Insights_ - Be the first to take advantage of new models. See real-world data of {how-often-models-are-used}[how often models are used] for different purposes.
+* _Consolidated Billing_ - Simple and transparent billing, regardless of how many providers you use.
+* _Higher Availability_ - Fallback providers, and automatic, smart routing means your requests still work even when providers go down.
+* _Higher Rate Limits_ - OpenRouter works directly with providers to provide better rate limits and more throughput.
+
+
+
+== Links
+
+* Website - {website}[openrouter.ai]
+* {prioritize-them}[prioritize them]
+* {choose-and-pay-for-their-own}[choose and pay for their own]
+* {how-often-models-are-used}[how often models are used]

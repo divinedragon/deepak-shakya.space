@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2025-02-19"
+slug: "lazy-s3"
+title: "lazy-s3 - Brute-force AWS S3 buckets"
+description: "Brute-force AWS S3 buckets"
+tags: [ "github", "tools", "security", "aws", "s3", "bucket", "vulnerability" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/19_lazy-s3.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/nahamsec/lazys3
+:hero-image: ../images/19_lazy-s3.jpg
+
+
+
+
+
+{github}[lazy-s3] - Brute-force AWS S3 buckets
+
+image::{hero-image}[Lazy S3 cover image (AI Generated)]
+
+{github}[lazys3] - A Ruby script to brute-force for AWS s3 buckets using different permutations.
+
+
+
+== Links
+
+* Repository - {github}[@nahamsec/lazys3]

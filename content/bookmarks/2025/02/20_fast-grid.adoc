@@ -1,0 +1,52 @@
+---
+type: "page"
+date: "2025-02-20"
+slug: "fast-grid"
+title: "fast-grid - World's most performant DOM-base table"
+description: "World's most performant DOM-base table"
+tags: [ "github", "dom", "performance", "web", "inspiration" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/20_fast-grid.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://fast-grid.vercel.app/
+:hero-image: ../images/20_fast-grid.png
+
+
+
+
+
+{website}[fast-grid] - World's most performant DOM-base table
+
+image::{hero-image}[Fast Grid Screenshot]
+
+{website}[Fast Grid] - World's most performant DOM-base web table
+
+A multithreaded web table, capable of running 120fps while sorting/filtering/scrolling simultaneously.
+
+== Capabilities
+
+* Multithread sorting/filtering using a shared array buffer
+* Display millions rows at O(1), you are only limited by browser RAM
+* 120 fps while cruising the scrollbar
+* Never drop a frame while filtering or sorting
+
+== Technical details
+
+* Uses a shared array buffer to store order/filtering of rows, computed in a web worker off-thread
+* Re-uses all part of DOM-tree
+* Own event loop to prioritize tasks. Never drops a frame, even when filtering millions of rows
+* Non-passive scrolling. Rows will never be seen rows loading into the UI while scrolling
+* Custom virtualization and scrolling. Not limited by browsers 15 million pixel div height limit
+* Custom built scrolling for phones, and runs at 60fps even on older phones
+
+
+
+== Links
+
+* Website - {website}[fast-grid.vercel.app]

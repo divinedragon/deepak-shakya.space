@@ -1,0 +1,41 @@
+---
+type: "page"
+date: "2025-02-23"
+slug: "mind-trip"
+title: "mindtrip - Plan your travel using AI"
+description: "Plan your travel using AI"
+tags: [ "travel", "ai", "llm", "planning" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/23_mind-trip.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://mindtrip.ai/
+:hero-image: ../images/23_mind-trip.jpg
+
+
+
+
+
+{website}[mindtrip] - Plan your travel using AI
+
+image::{hero-image}[Mind Trip Screenshot]
+
+{website}[Mindtrip], the most personalized way using Artificial Intelligence to discover, plan and organize any adventure - around the world or in your own backyard.
+
+Mindtrip scours thousands of data sources and leverages conversational AI to provide you with:
+
+* Personalized travel suggestions
+* Customizable and shareable itineraries
+* Beautiful photos, interactive maps and reviews
+* And the ability to organize everything all in one place.
+
+
+
+== Links
+
+* Website - {website}[mindtrip.ai]

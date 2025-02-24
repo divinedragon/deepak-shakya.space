@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2025-02-24"
+slug: "course-high-performance-sqlite"
+title: "High Performance SQLite Video Course"
+description: "High Performance SQLite is a comprehensive video course by database educator @aarondfrancis . Learn everything you need to confidently use SQLite in production."
+tags: [ "learnings", "courses", "sqlite", "databases" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/24_course-high-performance-sqlite.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://highperformancesqlite.com/
+:aarondfrancis: https://x.com/aarondfrancis
+:hero-image: ../images/24_course-high-performance-sqlite.jpg
+
+
+
+
+
+{website}[High Performance SQLite Video Course] is a comprehensive video course by database educator {aarondfrancis}[@aarondfrancis] . Learn everything you need to confidently use SQLite in production.
+
+image::{hero-image}[SQLite Screenshot in High Performance SQLite Course]
+
+{website}[High Performance SQLite] is a comprehensive video course by database educator {aarondfrancis}[@aarondfrancis] . Learn everything you need to confidently use SQLite in production.
+
+== What to expect
+
+This course is designed to take you from beginner to expert in SQLite. You'll learn how to use SQLite in production, how to optimize it, and how to use advanced features like full text search and JSON support.
+
+
+
+== Links
+
+* Website - {website}[highperformancesqlite.com]
+* {aarondfrancis}[@aarondfrancis]

@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2025-02-25"
+slug: "seek-tune"
+title: "Seek Tune - An implementation of Shazam's song recognition algorithm"
+description: "An implementation of Shazam's song recognition algorithm"
+tags: [ "github", "scraping", "crawling", "tools", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/25_seek-tune.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/cgzirim/seek-tune
+:these-resources: https://github.com/cgzirim/seek-tune#resources--card_file_box
+:hero-image: ../images/25_seek-tune.jpg
+
+
+
+
+
+{github}[Seek Tune] - An implementation of Shazam's song recognition algorithm
+
+image::{hero-image}[Seek Tune Screenshot]
+
+{github}[SeekTune] is an implementation of Shazam's song recognition algorithm based on insights from {these-resources}[these resources]. It integrates Spotify and YouTube APIs to find and download songs.
+
+
+
+== Links
+
+* Repository - {github}[@cgzirim/seek-tune]
+* {these-resources}[these resources]

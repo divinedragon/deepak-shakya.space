@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2025-02-27"
+slug: "vscode-vercel"
+title: "VSCode Vercel - Monitor Vercel deployments while you code"
+description: "Monitor Vercel deployments while you code"
+tags: [ "vs-code", "vercel", "devops", "deployment", "extension", "plugin" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/27_vscode-vercel.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://vscode-extension.vercel.app/
+:hero-image: ../images/27_vscode-vercel.png
+
+
+
+
+
+{website}[VSCode Vercel] - Monitor Vercel deployments while you code
+
+image::{hero-image}[VSCode Vercel Showcase]
+
+{website}[VSCode Vercel] - Enhance your Vercel deployment experience within Visual Studio Code. Monitor deployments, manage projects, and inspect deployment artifacts, all within your code editor.
+
+== Features
+
+* Monitor Deployments - Stay on top of deployments in real-time through the deployments sidebar.
+* Manage Projects - Link new projects, pull environment variables, even in monorepos.
+* Inspect Deployments - Access deployment build logs and outputs, just like regular files.
+* Deployment Checks - Keep an eye on your integrated deployment checks.
+* Seamless Authentication - Multiple authentication options including OAuth, access tokens, or Vercel CLI.
+* And more... - At-a-glance deployment info on status bar, vercel.json file validations, and more.
+
+
+
+== Links
+
+* Website - {website}[vscode-extension.vercel.app]

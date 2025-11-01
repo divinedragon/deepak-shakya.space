@@ -1,0 +1,244 @@
+---
+type: "page"
+date: "2025-11-01"
+slug: "ai-fluency-4d-framework"
+title: "AI Fluency 4D Framework"
+description: "The 4D Framework for AI Fluency identifies four core competencies for making the most of AI interactions: Delegation, Description, Discernment, and Diligence."
+tags: [ "ai", "llm", "ai-fluency" ]
+series: []
+images:
+  - "/reads/2025/11/images/01_ai-fluency-4d-framework.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency
+:hero-image: ../images/01_ai-fluency-4d-framework.jpg
+:4d-framework-reference: https://ringling.libguides.com/ai/framework
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[AI Fluency 4D Framework]
+
+== Notes
+
+The {4d-framework-reference}[4D Framework for AI Fluency], developed through research collaboration between Professor Rick Dakan (Ringling College of Art and Design) and Professor Joseph Feller (University College Cork), identifies four core competencies that, when combined, can help you make the most of your AI interactions:
+
+=== Delegation
+
+Deciding on what work should be done by humans, what work should be done by AI, and how to distribute tasks between them. Includes understanding your goals, AI capabilities, and making strategic choices about collaboration.
+
+==== Problem Awareness
+
+* What does "success" look like?
+* What kind of thinking and work is needed to get there? Is the work just a chore or required critical thinking?
+
+==== Platform Awareness
+
+* Unique Strengths and Limitations of options available
+* Which model works best for which scenarios?
+* Which systems prioritize speed, creativity, depth or accuracy?
+
+==== Art of Task Delegation
+
+* What could be usefully automated?
+* Where would augmentation create more value than working separately?
+* What should be done by Human alone?
+* What could be done by an agent alone?
+
+=== Description
+
+Effectively communicating with AI systems. Includes clearly defining outputs, guiding AI processes, and specifying desired AI behaviors and interactions.
+
+==== Product Description
+
+* The ability to clearly define the characteristics of your desired output.
+** Clearly describe what you want
+** Context, format, style, audience, and other constraints
+** Give the AI the information it needs to deliver what you are actually looking for, not just assuming what you want.
+
+==== Process Description
+
+* The ability to guide the AI's thought process
+** "How" can be more important that "What". In other words, how AI to solve the problem is more important than the solution itself.
+** Providing training specific to your problem (Similar to what skills does in a more generic way)
+** Specific data, key tasks, preferred order and so on.
+
+==== Performance Description
+
+* The ability to define the behavioral aspects of an AI interaction
+** AI tools are interactive systems that can behave differently in different contexts
+** You need to explain how you want the AI to behave to get the best results
+
+=== Discernment
+
+Thoughtfully and critically evaluating AI outputs, processes, behaviors and interactions. Includes assessing quality, accuracy, appropriateness, and determining areas for improvement.
+
+[quote]
+____
+Your ability to judge AI responses and behaviours
+____
+
+==== What do you need to be able to discern
+
+* Domain Expertise - You need to have the understanding of the domain for which the response was generated to evaluate if the LLM's response is accurate or not.
+* An understanding of how AI systems work and their typical short-comings
+
+==== Product Discernment
+
+Your capacity to judge the quality of AI output
+
+Is the generated response:
+
+* Factually accurate?
+* Appropriate to the audience and purpose?
+* Coherent and well-structured?
+* Does it meet my requirements?
+* Does it add value?
+
+==== Process Discernment
+
+Your capacity to judge the quality of the problem solving approach
+
+Is the generated response:
+
+* Logically consistent?
+* Lapses in attention
+* Inappropriate steps
+* Getting stuck on one small detail
+* Getting trapped in circular reasoning
+
+==== Performance Discernment
+
+Your capacity to judge AI behaviours
+
+Is the generated response:
+
+* Has appropriate communication style?
+* Has the right level of information?
+* Has appropriate response to the feedback?
+* efficient?
+
+==== Feedback and Correction
+
+Effective feedback includes:
+
+* Specifying the problem
+* Clearly explaining why the response is problematic
+* Provide concrete suggestions for improvement
+* Revisiting your instructions or examples
+
+=== Diligence
+
+Using AI responsibly and ethically. Includes making thoughtful choices about AI systems and interactions, maintaining transparency, and taking accountability for AI-assisted work.
+
+* Taking responsibility
+* Rigorous, transparent, and accountable
+* Consider broader questions
+* Responsibility starts with awareness
+
+==== Creation Diligence
+
+Your ability to be critical and intentional about which AI systems you chose and how you use them
+
+Be critically aware of:
+
+* The AI systems that we use
+* How we work with them
+* The impacts that come from that interaction
+
+==== Transparency Diligence
+
+The ability to be open and accurate about AI interaction with relevant stakeholders
+
+* Who needs to know?
+* How should I communicate this?
+* What level of detail is needed?
+
+==== Deployment Diligence
+
+The ability to take informed responsibility for the outputs you use or share after they have been created with AI assistance.
+
+* Verify facts
+* Check for biases
+* Ensure accuracy
+* Check for usage rights
+* And so on...
+
+==== Ethical Frameworks
+
+* Personal guidelines
+* Organizational Principles
+* Professional Standards
+* Industry Code of Conduct
+* Legal and Regulatory Frameworks
+* Staying informed in an important part of diligence
+
+==== Diligence Statement
+
+[source, markdown]
+----
+# Creating a Diligence Statement
+
+Estimated time: 14 minutes
+
+In this exercise, you'll draft a diligence statement for the project you've been working on. Here is the diligence statement for this course itself.
+
+## Step 1: Understand Diligence Statements
+
+Estimated time: 3 minutes
+
+A diligence statement is a transparent acknowledgment of AI's role in your work, along with your commitment to responsibility for the final output. Here's an example:
+
+> "In creating this [document/project/content], I collaborated with [AI assistant name] to assist with [specific tasks: drafting, research, editing, etc.]. I affirm that all AI-generated and co-created content underwent thorough review and evaluation. The final output accurately reflects my understanding, expertise, and intended meaning. While AI assistance was instrumental in the process, I maintain full responsibility for the content, its accuracy, and its presentation. This disclosure is made in the spirit of transparency and to acknowledge the role of AI in the creation process."
+
+## Step 2: Reflect on Your AI Collaboration
+
+Estimated time: 5 minutes
+
+Think about your work on the course project and consider:
+
+* Creation Diligence:
+  * Which AI systems did you choose to work with and why?
+  * What data or information did you share with the AI?
+  * Were there any privacy, security, or ethical considerations in your choices?
+* Transparency Diligence:
+  * Who is the audience for your project output?
+  * What expectations might they have regarding AI disclosure?
+  * How specifically did AI contribute to different aspects of your work?
+* Deployment Diligence:
+  * What steps did you take to verify the accuracy and appropriateness of AI contributions?
+  * How did you ensure the final output meets your standards and requirements?
+  * What responsibility are you taking for the final product?
+
+## Step 3: Draft Your Diligence Statement
+
+Estimated time: 6 minutes
+
+Open a conversation with Claude and:
+
+1. Share your reflections from Step 2, as well as optionally your past conversations that you've had with Claude about this project
+2. Collaborate with Claude to draft a diligence statement specific to your project
+3. Ensure your statement addresses:
+   * Which AI systems you used
+   * How the AI contributed to your project
+   * The review process you employed
+   * Your assertion of responsibility for the final output
+   * Any context-specific considerations (academic, professional, etc.)
+
+## Step 4: Add Your Statement to Your Project
+
+When you finish your project, add your diligence statement in an appropriate location (e.g., footer, appendix, or metadata).
+----
+
+=== Three ways to interact with AI
+
+* Automation - AI does the work for you following explicitly instructions
+* Augmentation - You and AI collaboratively work together
+* Agency - AI works independently on your behalf

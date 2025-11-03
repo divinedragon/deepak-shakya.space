@@ -1,0 +1,86 @@
+---
+type: "page"
+date: "2025-11-03"
+slug: "effective-prompting-techniques"
+title: "Effective Prompting Techniques"
+description: "Prompting techniques covering context, examples, output constraints, task breakdown, space to think, roles, and iteration."
+tags: [ "ai", "llm", "prompting" ]
+series: []
+images:
+  - "/reads/2025/11/images/03_effective-prompting-techniques.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques
+:hero-image: ../images/03_effective-prompting-techniques.jpg
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[Effective Prompting Techniques]
+
+== Notes
+
+=== Provide Context
+
+* Vague
+* Specific
+* Most Specific
+
+=== Offer Examples
+
+* 1 shot prompting or N shot prompting
+* Show what good looks like
+
+=== Specify output constraints
+
+* Describe how your output should like. If you don't want lengthy answer, tell the AI Agent to do so. If you want the response in CSV format instead of JSON, then mention this explicitly.
+
+=== Break down complex tasks
+
+* Used for reasoning style scenarios. Instead of letting AI Agent discover things, clearly define what the AI agent should focus on.
+
+=== Give AI space to think
+
+* Provide instructions to let AI Agent explore different aspects of the tasks from different perspectives. You would be surprised to see different options and recommendations that it can come up.
+* Thinking allows to get better responses which are based on real facts and ground truths.
+
+=== Define roles
+
+* Roles help generate the response considering the person who is going to own the response or the audience who will consume the response. Specifying roles can help cater to these.
+
+=== The iterative process
+
+----
+                                    +------------------------------+
+                                    |  Create preliminary prompt   |
+                                    +------------------------------+
+                                                    |
+                                                    v
+            send refined prompt     +------------------------------+
+          +------------------------>|        AI's response         |
+          |                         +------------------------------+
+          |                                         |
+          |                                         v
+          |                         +------------------------------+
+          |                         |        Refine prompt         |
+          |                         +------------------------------+
+          |                                         |
+          |                                         v
+          |                         +------------------------------+
+          |                         |     Is the output ideal?     |
+          |                         +------------------------------+
+          |                                     No  | Yes
+          +-----------------------------------------+
+                                                    |
+                                                    v
+                                    +------------------------------+
+                                    |      Final ideal output      |
+                                    +------------------------------+
+----

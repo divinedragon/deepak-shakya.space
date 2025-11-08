@@ -1,0 +1,119 @@
+---
+type: "page"
+date: "2025-11-08"
+slug: "tools-in-claude"
+title: "Tools in Claude"
+description: "Directory of Anthropic-provided server tools, client tools, and client toolsets, plus reference for optional tool definition properties."
+tags: [ "ai", "llm", "claude", "api" ]
+series: []
+images:
+  - "/reads/2025/11/images/08_tools-in-claude.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference
+:hero-image: ../images/08_tools-in-claude.jpg
+:web-search-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool
+:web-fetch-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool
+:code-execution-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool
+:advisor-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool
+:tool-search-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool
+:mcp-connector: https://platform.claude.com/docs/en/agents-and-tools/mcp-connector
+:memory-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool
+:bash-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool
+:text-editor-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool
+:computer-use-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
+:browser-use-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool
+:wait-tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async#declare-the-wait-tool
+
+
+
+
+
+== Source - {source}[platform.claude.com]
+
+image::{hero-image}[Tools in Claude]
+
+== Notes
+
+=== Tool Types
+
+. Server Tools - Anthropic runs these tool on the server. No LLM is used for these
+. Client Tools - These are tools which the application need to provide the implementation details for. For instance, Claude Code will implement how the memory will be managed.
+
+=== Server Tools
+
+[cols="1,2,2", options="header"]
+|===
+| Tool | Description | When to use it
+
+a| {web-search-tool}[Web search tool]
+| Searches the web and returns results with source citations.
+a| * The answer needs current information - news, prices, or schedules - beyond the model's training
+* Verifying a fact against sources instead of relying on model memory
+
+a| {web-fetch-tool}[Web fetch tool]
+| Fetches the content of specified URLs so Claude can read and work with those pages.
+a| * Summarizing or analyzing a specific article or documentation page given by URL
+* Extracting content from a known page instead of searching the web
+
+a| {code-execution-tool}[Code execution tool]
+| Executes code in a sandbox on Anthropic's infrastructure - Python, plus Bash and file operations in newer versions.
+a| * Calculations, data analysis, or data transformation
+* Generating charts, files, or other artifacts from data
+
+a| {advisor-tool}[Advisor tool]
+| A faster executor model consults a higher-intelligence advisor model mid-generation for strategic guidance - a plan or course correction - while the advisor runs server-side.
+a| * Long-horizon agentic workloads (coding agents, computer use, multi-step research) where most turns are mechanical but a good plan matters
+* Pairing a Sonnet or Haiku executor with an Opus or Fable advisor for advisor-level quality at lower cost than running the top model throughout
+
+a| {tool-search-tool}[Tool search tool]
+| Searches the available tool definitions (regex or BM25 variants) and loads only the relevant ones into context on demand.
+a| * Your application exposes many tools, but only a few are relevant to a given request
+* Using deferred loading (`defer_loading`) to keep the initial prompt and context small
+
+a| {mcp-connector}[MCP connector]
+| Connects to external MCP servers so Claude can call their tools, with execution handled server-side.
+a| * Calling tools from an MCP server your application doesn't run itself
+* Giving a Messages API request access to a third-party MCP toolset by URL
+|===
+
+=== Client Tools
+
+[cols="1,2,2", options="header"]
+|===
+| Tool | Description | When to use it
+
+a| {memory-tool}[Memory tool]
+| Lets Claude store and retrieve information across conversations using a client-side memory directory that your application implements.
+a| * The agent should remember user preferences or facts across sessions
+* A long-running agent needs persistent notes it can read back and update later
+
+a| {bash-tool}[Bash tool]
+| Executes shell commands in your application's environment and returns the output.
+a| * A coding agent running commands or tests locally, like Claude Code
+* Inspecting files or repository state through the shell
+
+a| {text-editor-tool}[Text editor tool]
+| Views, creates, and edits text files through file operations your application implements.
+a| * A coding application reading and modifying source files
+* Creating or editing documents inside the workspace
+
+a| {computer-use-tool}[Computer use tool]
+| A client toolset that lets Claude control a desktop through screenshots, keyboard, and mouse actions your application executes.
+a| * Automating GUI tasks that need clicks, typing, and screen observation
+* Multi-step desktop workflows that have no API to call
+
+a| {browser-use-tool}[Browser use tool]
+| A client toolset that lets Claude navigate, read, and interact with webpages in a browser your application runs, through both the accessibility tree and screenshots.
+a| * The task stays inside webpages and means acting on them - clicking, filling forms, navigating
+* Pages that build their content with JavaScript, where fetch/search server tools are not enough
+
+a| {wait-tool}[Wait tool]
+| Lets Claude wait for a slow custom tool call: your application answers with a running result right away, holds the wait call, and sends the late result when the work finishes.
+a| * A custom tool that takes minutes (test suites, deployments) without the agent going silent meanwhile
+* Long-running jobs where Claude should report progress and deliver the result when it is ready
+|===

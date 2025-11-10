@@ -1,0 +1,79 @@
+---
+type: "page"
+date: "2025-11-10"
+slug: "managed-agents"
+title: "Managed Agents"
+description: "Claude Managed Agents hosts the agent loop on Anthropic's infrastructure: define agents, configure sandbox environments, and run sessions with tools, memory, MCP, and outcome rubrics."
+tags: [ "ai", "llm", "claude", "managed-agents" ]
+series: []
+images:
+  - "/reads/2025/11/images/10_managed-agents.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents
+:hero-image: ../images/10_managed-agents.jpg
+:managed-agents: ../images/managed-agents.png
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[Managed Agents]
+
+== Notes
+
+=== Managed Agents
+
+Under the hood, an agent loop is: LLM reasons, calls a tool, reads the result, and repeats until the job is done. Managed agents takes that same loop and hosts it on Personal or Cloud infrastructure, so you don't have to run it.
+
+Examples
+
+* On a Kanban board, dragging a ticket into the "In progress" column fires a session automatically in a configured environment - with your GitHub repo mounted and tools like Lighthouse and Puppeteer pre-installed. Claude does the work, e.g. auditing and optimizing website performance, streaming every tool call back to the board in real time. A separate grader then evaluates the output against a rubric defining what done looks like (e.g. Lighthouse score above 90), Claude iterates on the feedback, and multiple tickets can run in parallel in separate sessions.
+* On each run, the agent searches for current pricing and plan changes, runs a cost analysis in Python inside the sandbox, writes an executive summary, and posts to Slack and creates a review task in Asana through MCP servers. It reads its memory store before starting to see what it found last week, and writes what changed when it finishes. So next Monday's report can say "compute costs are 15% lower since last week" instead of listing the same static pricing data every time.
+* An alert payload from the monitoring stack starts a session where a coordinator delegates to three specialists, each running in its own context window on the same shared file system and calling custom tools back to your back end when needed. The specialists report back and the coordinator synthesizes their findings into a single incident summary, which waits for human approval under the permission policy before going to Slack. Memory ties it together: the coordinator checks past incidents and can flag a pattern like the DNS resolution issue from two weeks ago caused by a misconfigured TTL, so the next similar alert starts with that context instead of diagnosing from scratch.
+
+=== The building blocks
+
+Across these examples, managed agents gives developers the tools to deliver a fully managed, stateful agent experience built on:
+
+* Agents - definitions with specific tools, personas, and capabilities
+* Sessions - individual runs you fire off from your own application
+* Environments - sandboxes with the right packages and network controls
+* Tools - including custom tools on your back end
+* MCP - connections to services like Slack and Asana
+* Memory - a store the agent reads before starting and writes to when done
+* Outcomes - rubrics and graders that define and check what done looks like
+* Multi-agent coordination - coordinators delegating to specialists
+
+=== Creating a Managed Agent
+
+* Create the Agent
+  ** Define Role, System Prompt, Process Description, Guardrails, etc.
+  ** Setup Tools that are available for access
+  ** Configure MCP servers that are available
+
+* Create the Environment
+  ** Define the Sandbox environment which the Agent will use
+  ** Types
+     *** `limited` - The sandbox and the web tools only access the hosts configured in the `allowed_hosts`
+     *** `unlimited` - Any site can be accessed
+
+* Create the Session
+  ** Start a new session which attaches the Agent to the newly created environment
+  ** During the session, the Agent will use the provided environment
+
+* Open the stream and send kick-off
+  ** Trigger the start event which contains the message to the agent.
+  ** The agent will start the agent-loop to perform the desired task
+
+* Consume the stream
+  ** All activities of the Agent are streamed as events, allowing you to monitor what the Agent is doing
+  ** When the agent loop ends, the final response data is also available through the event.
+
+image::{managed-agents}[Terminal running a managed agent script: creates the agent, environment, and session, streams events, then writes a file and counts its lines]

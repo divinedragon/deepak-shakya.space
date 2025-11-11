@@ -1,0 +1,109 @@
+---
+type: "page"
+date: "2025-11-11"
+slug: "slash-commands-reference-in-claude"
+title: "Slash Commands Reference in Claude"
+description: "Reference for Claude Code slash commands - built-in commands and bundled skills for switching models, managing permissions, clearing context, and running workflows."
+tags: [ "ai", "llm", "claude", "slash-commands" ]
+series: []
+images:
+  - "/reads/2025/11/images/11_slash-commands-reference-in-claude.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://code.claude.com/docs/en/commands
+:hero-image: ../images/11_slash-commands-reference-in-claude.jpg
+:checkpointing: https://code.claude.com/docs/en/checkpointing
+:plugins: https://code.claude.com/docs/en/plugins/overview
+:cloud-scheduled-tasks: https://code.claude.com/docs/en/routines
+
+
+
+
+
+== Source - {source}[code.claude.com]
+
+image::{hero-image}[Slash Commands Reference in Claude]
+
+== Notes
+
+In Ascending Order of Command Names
+
+=== `/autocompact`
+
+Set the auto-compact window: how full the context window gets before Claude Code compacts automatically. Pass a size such as `500k`, or `auto` to return to the window tuned for your model. Without an argument, it opens a dialog that shows the current window. The value is saved to user settings and applies to the current session.
+
+.Usage
+[source, text]
+----
+/autocompact 500k
+----
+
+=== `/compact`
+
+Free up context by summarizing the conversation so far. Optionally pass focus instructions for the summary
+
+.Usage
+[source, text]
+----
+/compact Focus on the --version flag implementation
+----
+
+=== `/plugin`
+
+Manage Claude Code {plugins}[plugins]. Run with no argument to open the plugin menu, or pass a subcommand such as `list`, `install`, `enable`, or `disable` to act directly.
+
+.Usage
+[source, text]
+----
+/plugin list
+/plugin install commit-commands@claude-plugins-official
+/plugin enable commit-commands@claude-plugins-official
+/plugin disable commit-commands@claude-plugins-official
+/plugin marketplace add your-org/claude-plugins
+----
+
+=== `/reload-plugins`
+
+Reload all active {plugins}[plugins] to apply pending changes without restarting. Reports counts for each reloaded component and flags any load errors. When the reload would change which MCP tools are loaded and invalidate the prompt cache, the command warns and skips unless you pass `--force`.
+
+.Usage
+[source, text]
+----
+/reload-plugins
+----
+
+=== `/rename`
+
+Rename the current session and show the name on the prompt bar. Without a name, Claude Code auto-generates one from the conversation history. Also available in non-interactive mode (`-p`). The name is capped at 200 characters, with control characters and most invisible characters replaced by spaces.
+
+.Usage
+[source, text]
+----
+/rename fix-the-auth-bug
+----
+
+=== `/rewind`
+
+Rewind the conversation and/or code to a previous point, or summarize from a selected message. `/undo` and `/checkpoint` are also aliases to `/rewind`
+
+See {checkpointing}[checkpointing] for how checkpoints work.
+
+.Usage
+[source, text]
+----
+/rewind
+----
+
+=== `/schedule`
+
+Create, update, list, or run {cloud-scheduled-tasks}[cloud scheduled tasks], formerly routines. Claude walks you through the setup conversationally, and you can also ask about a scheduled task's recent runs. `/routines` is also an alias.
+
+.Usage
+[source, text]
+----
+/schedule run the weekly dependency audit every Monday morning
+----

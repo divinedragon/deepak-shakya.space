@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-01"
+slug: "codeheir"
+title: "Codeheir - All the programming knowledge, in one bloody brilliant site"
+description: "A friendly collection of programming knowledge, tutorials, and resources."
+tags: [ "open-source", "programming", "fun" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/01_codeheir.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://codeheir.com/
+:hero-image: ../images/01_codeheir.png
+
+
+
+
+
+{website}[Codeheir] - All the programming knowledge, in one bloody brilliant site
+
+image::{hero-image}[Codeheir Screenshot]
+
+A friendly collection of programming knowledge, tutorials, and resources.
+
+
+
+== Links
+* Website - {website}[codeheir.com]

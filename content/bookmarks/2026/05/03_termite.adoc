@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2026-05-03"
+slug: "termite"
+title: "termite - Generative UI in your terminal"
+description: "Generate terminal user interfaces from natural-language prompts with an LLM-powered Python tool."
+tags: [ "repository", "github", "open-source", "ai", "llm", "terminal" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/03_termite.gif"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/shobrook/termite
+:hero-image: ../images/03_termite.gif
+
+
+
+
+
+{github}[termite] - Generate terminal UIs (TUIs) with simple text prompts.
+
+image::{hero-image}[Termite Demo]
+
+Termite lets you quickly prototype a terminal app to solve a problem. It works well for tasks like:
+
+* "Show me which ports are active"
+* "Make me a throughput monitor for my Redis queue"
+* "Help me manage my Docker containers"
+* "Diff these two SQL tables"
+
+Under the hood, an LLM is generating and auto-executing a Python script that implements the UI. By default, UIs are built with the https://urwid.org/[urwid] library, but you can also use https://rich.readthedocs.io/en/latest/[rich], https://docs.python.org/3/library/curses.html[curses], or https://textual.textualize.io/[textual].
+
+
+
+== Links
+* Repository - {github}[shobrook/termite]

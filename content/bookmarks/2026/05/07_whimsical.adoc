@@ -1,0 +1,41 @@
+---
+type: "page"
+date: "2026-05-07"
+slug: "whimsical"
+title: "Whimsical - Collaborative workspace"
+description: "A collaborative workspace for documents, mind maps, flowcharts, wireframes, and sticky notes."
+tags: [ "collaboration", "ideas", "productivity", "teams" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/07_whimsical.gif"
+audio: []
+videos: []
+---
+
+
+
+:website: https://whimsical.com/
+:hero-image: ../images/07_whimsical.gif
+
+
+
+
+
+{website}[Whimsical] - A unified workspace for thinking and collaboration, where you can create docs and boards with mind maps, flowcharts, wireframes and sticky notes.
+
+image::{hero-image}[Whimsical Demo]
+
+The fast, intuitive interface is perfect for:
+
+* Ideation
+* Wikis
+* Brainstorming
+* Sitemaps
+* User flows
+* Architecture diagrams
+* And much more.
+
+
+
+== Links
+* Website - {website}[whimsical.com]

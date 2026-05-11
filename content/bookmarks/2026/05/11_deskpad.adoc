@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2026-05-11"
+slug: "deskpad"
+title: "DeskPad - A virtual monitor for screen sharing"
+description: "Create a virtual display and mirror it in a window for a dedicated screen-sharing workspace."
+tags: [ "tools", "repository", "github", "open-source" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/11_deskpad.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/Stengo/DeskPad
+:hero-image: ../images/11_deskpad.jpg
+
+
+
+
+
+{github}[DeskPad] - A virtual monitor for screen sharing
+
+image::{hero-image}[DeskPad Screenshot]
+
+Certain workflows require sharing the entire screen (usually due to switching through multiple applications), but if the presenter has a much larger display than the audience it can be hard to see what is happening.
+
+DeskPad creates a virtual display that is mirrored within its application window so that you can create a dedicated, easily shareable workspace.
+
+
+
+== Links
+* Repository - {github}[Stengo/DeskPad]

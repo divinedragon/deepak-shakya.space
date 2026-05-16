@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-16"
+slug: "playsnake"
+title: "playsnake - Play the retro Snake game online"
+description: "Play a classic Snake game in your browser: eat the food and avoid the walls and your tail."
+tags: [ "website", "fun", "games" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/16_snake.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://playsnake.org/
+:hero-image: ../images/16_snake.png
+
+
+
+
+
+{website}[playsnake] - Play the classic mobile Snake game for free online. Eat the food but don’t hit the walls or your own tail!
+
+image::{hero-image}[Play Snake Screenshot]
+
+Play a classic Snake game in your browser: eat the food and avoid the walls and your tail.
+
+
+
+== Links
+* Website - {website}[playsnake.org]

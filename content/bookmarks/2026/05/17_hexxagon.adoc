@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-17"
+slug: "hexxagon"
+title: "Hexxagon - Rubies versus pearls"
+description: "A hexagonal strategy game based on Ataxx, played with ruby and pearl pieces."
+tags: [ "website", "fun", "games" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/17_hexxagon.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://hexxagon.com/
+:hero-image: ../images/17_hexxagon.png
+
+
+
+
+
+{website}[Hexxagon] - A highly addictive, radioactive and hexagonal board game based on https://en.wikipedia.org/wiki/Ataxx[Ataxx].
+
+image::{hero-image}[Hexxagon Screenshot]
+
+A hexagonal strategy game based on Ataxx, played with ruby and pearl pieces.
+
+
+
+== Links
+* Website - {website}[hexxagon.com]

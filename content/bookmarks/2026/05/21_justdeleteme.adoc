@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2026-05-21"
+slug: "justdeleteme"
+title: "JustDeleteMe - A directory of direct links to delete your account"
+description: "A directory of direct links to delete your account from web services."
+tags: [ "website", "privacy", "tools", "accounts" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/21_justdeleteme.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://justdeleteme.xyz/
+:hero-image: ../images/21_justdeleteme.png
+
+
+
+
+
+{website}[JustDeleteMe] - A directory of direct links to delete your account from web services.
+
+image::{hero-image}[JustDeleteMe Screenshot]
+
+JustDeleteMe collects direct links for deleting accounts from a wide range of web services. The links are colour-coded to show how difficult each service makes account deletion, from easy to impossible.
+
+Many companies use dark-pattern techniques to make it hard to find how to delete an account. JustDeleteMe also offers browser extensions and accepts contributions through GitHub.
+
+
+
+== Links
+* Website - {website}[justdeleteme.xyz]

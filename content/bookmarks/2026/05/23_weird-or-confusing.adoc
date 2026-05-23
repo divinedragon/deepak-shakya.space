@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-23"
+slug: "weird-or-confusing"
+title: "Weird or Confusing - Oddities and strange finds"
+description: "Browse strange, funny, and confusing oddities collected from around the world."
+tags: [ "website", "fun" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/23_weird-or-confusing.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://weirdorconfusing.com/
+:hero-image: ../images/23_weird-or-confusing.png
+
+
+
+
+
+{website}[Weird or Confusing] - Strange, weird and confusing oddities from around the globe, what will you find?
+
+image::{hero-image}[Weird or Confusing Screenshot]
+
+Browse strange, funny, and confusing oddities collected from around the world.
+
+
+
+== Links
+* Website - {website}[weirdorconfusing.com]

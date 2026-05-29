@@ -1,0 +1,47 @@
+---
+type: "page"
+date: "2026-05-29"
+slug: "bagels"
+title: "Bagels - A terminal expense tracker"
+description: "A terminal-based expense tracker with accounts, transfers, recurring templates, insights, filters, and budgets."
+tags: [ "github", "terminal", "finance", "tools" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/29_bagels.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/EnhancedJax/Bagels
+:hero-image: ../images/29_bagels.png
+
+
+
+
+
+{github}[Bagels] - Powerful expense tracker that lives in your terminal.
+
+image::{hero-image}[Bagels Screenshot]
+
+Bagels is a terminal interface for tracking spending and understanding your cash flow, with a range of convenience-oriented features.
+
+Some notable features include:
+* Accounts, (Sub)Categories, Splits, Transfers, Records
+* Templates for Recurring Transactions
+* Add Templated Record with Number Keys
+* Clear table layout with toggleable splits
+* Transfer to and from Outside Tracked Accounts
+* "Jump Mode" Navigation
+* Fewer fields per transaction through templates and input modes
+* Insights
+* Customizable keybindings and defaults, including the first day of the week
+* Label, amount and category filtering
+* Spending charts with estimates
+* Budgeting tools to save money and limit unnecessary spending
+
+
+
+== Links
+* Repository - {github}[EnhancedJax/Bagels]

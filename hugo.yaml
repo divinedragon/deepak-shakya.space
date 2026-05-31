@@ -71,6 +71,9 @@ outputs:
     - "print"
 
 security:
+  allowContent:
+    allow:
+      - "text/html"
   exec:
     allow:
       - "^(dart-)?sass(-embedded)?$"

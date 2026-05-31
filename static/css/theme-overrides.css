@@ -52,3 +52,7 @@ search {
   color: var(--MENU-SECTIONS-LINK-color);
   font-size: 1.5rem;
 }
+
+.card-container .card {
+  height: 350px;
+}

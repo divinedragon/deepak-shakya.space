@@ -21,7 +21,7 @@ videos: []
 
 
 
-{github}[@spacer] is a simple CLI tool to insert spacers when command output stops.
+{github}[spacer] - Insert spaces when command output stops. It is a simple CLI tool to insert spacers when command output stops.
 
 image::{hero-image}[Spacer Demo]
 

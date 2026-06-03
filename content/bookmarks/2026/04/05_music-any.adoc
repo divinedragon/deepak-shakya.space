@@ -25,8 +25,6 @@ videos: []
 
 image::{hero-image}[MusicAny screenshot showing their dashboard]
 
-
-
 == Key Features
 
 MusicAny revolutionizes AI song creation, offering an accessible and enjoyable experience through our user-friendly AI Song Generator platform with extensive customization options.

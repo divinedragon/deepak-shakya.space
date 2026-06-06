@@ -2,7 +2,7 @@
 type: "page"
 date: "2026-04-09"
 slug: "kew"
-title: "kew is a terminal music player"
+title: "kew - A terminal music player"
 description: "kew is a terminal music player"
 tags: [ "command-line", "audio/music" ]
 series: []
@@ -14,18 +14,19 @@ videos: []
 
 
 
-:codeberg: https://codeberg.org/ravachol/kew
-:hero-image: ../images/09_kew.gif
+:website: https://codeberg.org/ravachol/kew
+:hero-image: ../images/09_kew.jpg
+:kew-demo: ../images/09_kew.gif
 
 
 
 
 
-{codeberg}[kew] (/kjuː/) is a terminal music player.
+{website}[kew] - A terminal music player (/kjuː/).
 
 image::{hero-image}[Kew Music Player Demo]
 
-
+image::{kew-demo}[Kew Music Player Demo]
 
 == Features
 
@@ -51,4 +52,4 @@ image::{hero-image}[Kew Music Player Demo]
 
 == Links
 
-* Repository - {codeberg}[ravachol/kew]
+* Repository - {website}[ravachol/kew]

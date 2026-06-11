@@ -22,9 +22,11 @@ videos: []
 
 
 
-{website}[SVG Gobbler] - SVG management made easy for designers & developers It is a browser extension for finding, optimizing, organizing, editing, and exporting SVGs like never before.
+{website}[SVG Gobbler] - SVG management made easy for designers & developers
 
 image::{hero-image}[SVG Gobbler Screenshot]
+
+It is a browser extension for finding, optimizing, organizing, editing, and exporting SVGs like never before.
 
 
 

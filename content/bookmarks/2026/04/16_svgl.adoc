@@ -22,7 +22,7 @@ videos: []
 
 
 
-{website}[svgl.app] - A beautiful library with SVG logos. Built with Sveltekit & Tailwind CSS.
+{website}[SVG Logos] - A beautiful library with SVG logos. Built with Sveltekit & Tailwind CSS.
 
 image::{hero-image}[svgl app screenshot]
 

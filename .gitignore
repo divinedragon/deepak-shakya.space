@@ -3,6 +3,7 @@
 
 # Hugo specific
 public/
+test-build/
 .hugo_build.lock
 
 

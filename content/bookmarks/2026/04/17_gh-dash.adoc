@@ -15,7 +15,8 @@ videos: []
 
 
 :website: https://www.gh-dash.dev/
-:hero-image: ../images/17_gh-dash-demo.gif
+:hero-image: ../images/17_gh-dash.jpg
+:gh-dash-demo: ../images/17_gh-dash-demo.gif
 :github: https://github.com/dlvhdr/gh-dash
 :gh-cli: https://cli.github.com/
 
@@ -23,9 +24,11 @@ videos: []
 
 
 
-{website}[dlvhdr/gh-dash] - A beautiful CLI dashboard for GitHub.
+{website}[gh-dash] - A beautiful CLI dashboard for GitHub.
 
 image::{hero-image}[gh-dash demo]
+
+image::{gh-dash-demo}[gh-dash demo]
 
 A {gh-cli}[GitHub (gh) CLI] extension to display a dashboard with pull requests and issues by filters you care about. It provides a rich terminal user interface for managing pull requests and issues across multiple repositories without leaving the command line.
 

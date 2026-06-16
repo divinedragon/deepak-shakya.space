@@ -15,6 +15,7 @@ videos: []
 
 
 :website: https://www.samila.site/
+:hero-image: ../images/20_samila-demo-1.jpg
 :github: https://github.com/sepandhaghighi/samila
 :demo-1: ../images/20_samila-demo-1.jpg
 :demo-2: ../images/20_samila-demo-2.jpg
@@ -24,7 +25,9 @@ videos: []
 
 
 
-{website}[Generative Art Generator - Samila] - Samila is a generative art generator written in Python.
+{website}[Samila] - Samila is a generative art generator written in Python.
+
+image::{hero-image}[Samila Demo Graph 1]
 
 Samila lets you create images based on many thousand points. The position of every single point is calculated by a formula, which has random parameters. Because of the random numbers, every image looks different.
 

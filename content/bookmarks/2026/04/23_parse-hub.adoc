@@ -21,7 +21,7 @@ videos: []
 
 
 
-{website}[ParseHub] is a free and powerful web scraping tool. A free web scraper that is easy to use. With our advanced web scraper, extracting data is as easy as clicking on the data you need.
+{website}[ParseHub] - A free web scraper that is easy to use. It is a free and powerful web scraping tool. With our advanced web scraper, extracting data is as easy as clicking on the data you need.
 
 image::{hero-image}[ParseHub Screenshot]
 

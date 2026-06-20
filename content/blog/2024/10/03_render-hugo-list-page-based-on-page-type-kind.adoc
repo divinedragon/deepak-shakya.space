@@ -25,6 +25,9 @@ videos: []
 :page-type: https://gohugo.io/methods/page/type/
 :title-function: https://gohugo.io/functions/strings/title/
 :hero-image: ../images/03_render-hugo-list-page-based-on-page-type-kind.png
+:tags-blogs: ../images/03_tags-blogs.png
+:tags-developer: ../images/03_tags-developer.png
+:tags-title-with-page-kind: ../images/03_tags-title-with-page-kind.png
 
 
 
@@ -82,13 +85,13 @@ While this works, it poses 2 challenges as described below.
 
 While the current theme allows for a pretty big list of tags, over the period, I have kind of grown very uncomfortable with this extra tag for each post type. I already have dedicated menu for each of those posts (blogs, saves, reads, notes), so a list page for those tags is just unnecessary. See below:
 
-image::../images/03_tags-blogs.png[Hugo Notes post highlighting the blogs tag,width=80%,role=image-center]
+image::{tags-blogs}[Hugo Notes post highlighting the blogs tag,width=80%,role=image-center]
 
 === Problem 2 - Not easy to detect different posts on the tag list page
 
 For other tags (except `blogs, saves, reads, notes`), the only way to know what kind of post it is, we need to look at the tags. For example:
 
-image::../images/03_tags-developer.png[Tag List page highlighting the blogs and reads tag,width=80%,role=image-center]
+image::{tags-developer}[Tag List page highlighting the blogs and reads tag,width=80%,role=image-center]
 
 While it is not that difficult, it does bring hindrance since scanning the tags takes a little bit of time, and it does starts to annoy after a while.
 
@@ -98,7 +101,7 @@ One way, I could solve the visibility problem (Problem 2), is by having specific
 
 I felt a more visual way to indicate the kind of post in the *Title*. Something like this:
 
-image::../images/03_tags-title-with-page-kind.png[Tag List page highlighting the post kind in Title,width=80%,role=image-center]
+image::{tags-title-with-page-kind}[Tag List page highlighting the post kind in Title,width=80%,role=image-center]
 
 == Considerations
 
@@ -186,4 +189,4 @@ Within `info-with-kind-prefix.html`, we just need to add the prefix to the `Titl
 
 And there we have it, all working beautifully
 
-image::../images/03_tags-title-with-page-kind.png[Tag List page highlighting the post kind in Title,width=80%,role=image-center]
+image::{tags-title-with-page-kind}[Tag List page highlighting the post kind in Title,width=80%,role=image-center]

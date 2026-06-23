@@ -50,8 +50,6 @@ Below are some examples:
 | Ask question from URL a| image::{demo-4}[Ask question from URL demo using GPT-me]
 |===
 
-
-
 == Use Cases
 
 * 🖥 Development: Write and run code faster with AI assistance.
@@ -61,11 +59,9 @@ Below are some examples:
 * 🤖 Agents & Tools: Build long-running autonomous agents for real work.
 * 🔬 Research: Automate literature review, data collection, and analysis pipelines.
 
-
-
 == Ecosystem
 
-gptme is more than a CLI — it's a platform with a growing ecosystem:
+gptme is more than a CLI - it's a platform with a growing ecosystem:
 
 [cols="^1,3"]
 |===

@@ -15,18 +15,19 @@ videos: []
 
 
 :github: https://github.com/zlwaterfield/scramble
-:hero-image: ../images/29_scramble-demo.png
+:hero-image: ../images/29_scramble.jpg
+:scramble-demo: ../images/29_scramble-demo.png
 :chrome-extension: https://chromewebstore.google.com/detail/scramble/mkaljgnigabhmjfookbokejhfghmkffo
 
 
 
 
 
-{chrome-extension}[Scramble] is an open-source Chrome extension that leverages AI to enhance your writing directly in your browser. It's designed to be a more customizable alternative to Grammarly by using specific prompts and allowing you to configure the LLM provider, model, and endpoint.
+{github}[Scramble] - Open-Source Grammarly Alternative. It is an open-source Chrome extension that leverages AI to enhance your writing directly in your browser. It's designed to be a more customizable alternative to Grammarly by using specific prompts and allowing you to configure the LLM provider, model, and endpoint.
 
 image::{hero-image}[Scramble Screenshot Demo]
 
-
+image::{scramble-demo}[Scramble Screenshot Demo]
 
 == Usage
 

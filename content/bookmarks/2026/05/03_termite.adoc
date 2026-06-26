@@ -16,6 +16,10 @@ videos: []
 
 :github: https://github.com/shobrook/termite
 :hero-image: ../images/03_termite.gif
+:urwid: https://urwid.org/
+:rich-readthedocs-en-latest: https://rich.readthedocs.io/en/latest/
+:python-3-library-curses: https://docs.python.org/3/library/curses.html
+:textual-textualize: https://textual.textualize.io/
 
 
 
@@ -32,7 +36,7 @@ Termite lets you quickly prototype a terminal app to solve a problem. It works w
 * "Help me manage my Docker containers"
 * "Diff these two SQL tables"
 
-Under the hood, an LLM is generating and auto-executing a Python script that implements the UI. By default, UIs are built with the https://urwid.org/[urwid] library, but you can also use https://rich.readthedocs.io/en/latest/[rich], https://docs.python.org/3/library/curses.html[curses], or https://textual.textualize.io/[textual].
+Under the hood, an LLM is generating and auto-executing a Python script that implements the UI. By default, UIs are built with the {urwid}[urwid] library, but you can also use {rich-readthedocs-en-latest}[rich], {python-3-library-curses}[curses], or {textual-textualize}[textual].
 
 
 

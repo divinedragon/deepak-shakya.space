@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2026-05-06"
+slug: "questdb"
+title: "QuestDB - High-performance, open-source time-series database"
+description: "An open-source time-series database built for high-throughput ingestion and low-latency SQL queries."
+tags: [ "repository", "github", "open-source", "databases", "time-series" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/06_questdb.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/questdb/questdb
+:hero-image: ../images/06_questdb.png
+
+
+
+
+
+{github}[QuestDB] - The fastest growing open-source time-series database offering *blazingly fast, high throughput ingestion* and *dynamic, low-latency SQL queries*. The entire high-performance codebase is built from the ground up in Java, C++ and Rust with no dependencies and zero garbage collection.
+
+image::{hero-image}[QuestDB Screenshot]
+
+We achieve high performance via a column-oriented storage model, parallelized vector execution, SIMD instructions, and low-latency techniques. In addition, QuestDB is hardware efficient, with quick setup and operational efficiency.
+
+QuestDB implements ANSI SQL with native time-series SQL extensions. These SQL extensions make it simple to analyze, filter and down-sample data, or to correlate data from multiple sources using relational and time-series joins.
+
+
+
+== Links
+* Repository - {github}[questdb/questdb]

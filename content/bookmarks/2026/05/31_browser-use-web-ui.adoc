@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2026-05-31"
+slug: "browser-use-web-ui"
+title: "Web UI - Run an AI agent in your browser"
+description: "A Gradio interface for browser agents, with multiple LLM providers and persistent browser sessions."
+tags: [ "github", "web", "browsers", "ai", "automation" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/31_browser-use-web-ui.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/browser-use/web-ui
+:video: https://github.com/user-attachments/assets/56bc7080-f2e3-4367-af22-6bf2245ff6cb
+:hero-image: ../images/31_browser-use-web-ui.jpg
+
+
+
+
+
+{github}[Web UI] - Run an AI agent in your browser.
+
+image::{hero-image}[Browser Use Web UI Screenshot]
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+*WebUI:* is built on https://www.gradio.app/[Gradio] and supports most https://github.com/browser-use/browser-use[browser-use] features. This UI is designed to be user-friendly and enables easy interaction with the browser agent.
+
+*Expanded LLM Support:* We've integrated support for various Large Language Models (LLMs), including: Gemini, OpenAI, Azure OpenAI, Anthropic, DeepSeek, Ollama etc. And we plan to add support for even more models in the future.
+
+*Custom Browser Support:* You can use your own browser with our tool, eliminating the need to re-login to sites or deal with other authentication challenges. This feature also supports high-definition screen recording.
+
+*Persistent Browser Sessions:* You can choose to keep the browser window open between AI tasks, allowing you to see the complete history and state of AI interactions.
+
+
+
+== Links
+* Repository - {github}[browser-use/web-ui]

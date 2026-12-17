@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2026-05-28"
+slug: "vertex-earth"
+title: "Vertex Earth - Interactive Three.js globe"
+description: "An interactive 3D globe built with Three.js, custom shaders, textures, and orbit controls."
+tags: [ "website", "animation", "earth", "three.js", "interactive" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/28_vertex-earth.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://bobbyroe.github.io/vertex-earth/
+:hero-image: ../images/28_vertex-earth.png
+
+
+
+
+
+{website}[Vertex Earth] - Demonstration of an interactive globe rendered using Three.js, complete with a starfield background and orbit controls. The globe uses custom shaders to apply textures, elevation, and alpha transparency.
+
+image::{hero-image}[Vertex Earth Screenshot]
+
+== Features
+* *Interactive Globe:* A rotating 3D globe built with an `IcosahedronGeometry`, wireframe, and point geometry using custom shaders.
+* *Custom Shaders:* Vertex and fragment shaders are used for applying color, elevation, and alpha textures.
+* *Starfield Background:* A dynamic starfield for added depth and visual appeal.
+* *Orbit Controls:* Allows users to rotate and zoom the globe interactively using the mouse.
+* *Responsive Design:* Automatically adjusts the canvas size when the window is resized.
+
+
+
+== Links
+* Website - {website}[bobbyroe.github.io/vertex-earth]

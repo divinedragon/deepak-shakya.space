@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-10"
+slug: "wifi-solver"
+title: "WiFi Solver - Simulate wireless signal strength"
+description: "A web-based simulator for exploring WiFi signal strength and placement around a home."
+tags: [ "tools", "wifi", "networks" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/10_wifi-solver.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://wifi-solver.com/
+:hero-image: ../images/10_wifi-solver.png
+
+
+
+
+
+{website}[WiFi Solver] - A web-based simulator for exploring WiFi signal strength and placement around a home.
+
+image::{hero-image}[Wifi Solver Screenshot]
+
+WiFi Solver is a web-based simulation tool that lets you simulate the WiFi signal strength in your house.
+
+
+
+== Links
+* Website - {website}[wifi-solver.com]

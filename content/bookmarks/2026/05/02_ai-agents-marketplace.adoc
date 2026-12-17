@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2026-05-02"
+slug: "ai-agents-marketplace"
+title: "AI Agents Marketplace"
+description: "A directory for discovering and sharing AI agents, with descriptions, features, and access links."
+tags: [ "website", "ai", "agents" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/02_ai-agents-marketplace.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://metaschool.so/ai-agents
+:github: https://github.com/0xmetaschool/AI-Agents-Directory
+:hero-image: ../images/02_ai-agents-marketplace.jpg
+
+
+
+
+
+{website}[AI Agents Marketplace] is the ultimate collection of AI agents from developers around the globe. Share your own AI agent or discover new ones, complete with descriptions, features, and access links.
+
+image::{hero-image}[AI Agents Marketplace]
+
+Submit your own AI Agent in {github}[this repository].
+
+
+
+== Links
+* Website - {website}[metaschool.so/ai-agents]
+* Repository - {github}[0xmetaschool/AI-Agents-Directory]

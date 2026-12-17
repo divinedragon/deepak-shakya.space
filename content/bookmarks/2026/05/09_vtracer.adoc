@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-09"
+slug: "vtracer"
+title: "VTracer - Raster to vector graphics converter"
+description: "An open-source tool that converts raster images into compact vector graphics."
+tags: [ "repository", "github", "open-source", "images", "vector", "tools", "svg" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/09_vtracer.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/visioncortex/vtracer
+:hero-image: ../images/09_vtracer.png
+
+
+
+
+
+{github}[VTracer] - An open-source tool that converts raster images into compact vector graphics.
+
+image::{hero-image}[VTracer Screenshot]
+
+VTracer is an open source software to convert raster images (like jpg & png) into vector graphics (svg). It can vectorize graphics and photographs and trace the curves to output compact vector files.
+
+
+
+== Links
+* Repository - {github}[visioncortex/vtracer]

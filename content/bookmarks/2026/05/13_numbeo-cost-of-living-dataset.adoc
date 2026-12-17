@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-13"
+slug: "numbeo-cost-of-living-dataset"
+title: "Numbeo - Cost of Living Dataset"
+description: "Explore crowd-sourced cost-of-living and quality-of-life data from around the world."
+tags: [ "life", "website", "dataset" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/13_numbeo-cost-of-living-dataset.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.numbeo.com/cost-of-living/
+:hero-image: ../images/13_numbeo-cost-of-living-dataset.png
+
+
+
+
+
+{website}[Numbeo] - Explore crowd-sourced cost-of-living and quality-of-life data from around the world.
+
+image::{hero-image}[Numbeo Cost of Living Graph]
+
+Numbeo - Cost of Living is the world's largest cost of living database. Numbeo is also a crowd-sourced global database of quality of life data: housing indicators, perceived crime rates, healthcare quality, transport quality, and other statistics.
+
+
+
+== Links
+* Website - {website}[www.numbeo.com/cost-of-living]

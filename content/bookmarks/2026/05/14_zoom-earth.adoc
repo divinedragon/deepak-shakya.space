@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-14"
+slug: "zoom-earth"
+title: "Zoom Earth - Interactive weather map"
+description: "An interactive map for tracking weather, storms, wildfires, and near-real-time satellite imagery."
+tags: [ "weather", "website", "fun" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/14_zoom-earth.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://zoom.earth/
+:hero-image: ../images/14_zoom-earth.jpg
+
+
+
+
+
+{website}[Zoom Earth] - An interactive weather map of the world. Explore the current weather and see forecasts for your location through interactive maps of rain, wind, temperature, pressure, and more.
+
+image::{hero-image}[Zoom Earth Logo]
+
+With Zoom Earth you can track the development of hurricanes and storms, monitor wildfires and smoke, and stay aware of the latest conditions by viewing satellite imagery and rain radar updated in near real-time.
+
+
+
+== Links
+* Website - {website}[zoom.earth]

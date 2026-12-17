@@ -1,0 +1,45 @@
+---
+type: "page"
+date: "2026-05-12"
+slug: "beehive"
+title: "Beehive - Create powerful, collaborative AI applications"
+description: "An open-source framework for building AI agents that cooperate to solve tasks."
+tags: [ "tools", "repository", "github", "open-source", "ai", "llm", "agents" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/12_beehive.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/BeehiveHQ/beehive-ai
+:hero-image: ../images/12_beehive.png
+
+
+
+
+
+{github}[Beehive] - An open-source framework for building AI agents and enabling these agents to cooperate with one another to solve tasks. This project was heavily inspired by the awesome work at Langgraph, CrewAI, and PyAutogen.
+
+image::{hero-image}[Beehive Screenshot]
+
+Beehive, in particular, is great for rapidly creating complex chat patterns between agents (or invokables, in Beehive nomenclature). This includes:
+
+* Sequential chats
+* Hierarchical chats
+* Multi-agent collaboration / debates
+* Nested patterns
+
+In addition, Beehive shares many features with other popular agentic frameworks:
+
+* Loops and conditionals between agents
+* State management
+* Streaming support
+* Memory / feedback
+
+
+
+== Links
+* Repository - {github}[BeehiveHQ/beehive-ai]

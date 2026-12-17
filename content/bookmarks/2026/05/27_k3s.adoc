@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2026-05-27"
+slug: "k3s"
+title: "K3s - Lightweight Kubernetes"
+description: "A lightweight, certified Kubernetes distribution designed for resource-constrained environments and production workloads."
+tags: [ "website", "cloud", "kubernetes", "dev-ops" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/27_k3s.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://k3s.io/
+:hero-image: ../images/27_k3s.png
+
+
+
+
+
+{website}[K3s] - A highly available, certified Kubernetes distribution designed for production workloads in unattended, resource-constrained, remote locations or inside IoT appliances.
+
+image::{hero-image}[K3s Architecture Diagram]
+
+K3s is packaged as a single <70MB binary that reduces the dependencies and steps needed to install, run and auto-update a production Kubernetes cluster.
+
+Both ARM64 and ARMv7 are supported with binaries and multiarch images available for both. K3s works great on something as small as a Raspberry Pi to an AWS a1.4xlarge 32GiB server.
+
+
+
+== Links
+* Website - {website}[k3s.io]

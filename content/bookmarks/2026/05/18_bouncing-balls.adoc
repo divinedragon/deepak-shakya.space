@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-18"
+slug: "bouncing-balls"
+title: "Bouncy Balls - A classroom noise meter"
+description: "A classroom noise-level tool where bouncing balls react to sound captured by the microphone."
+tags: [ "website", "fun", "games" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/18_bouncing-balls.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://bouncyballs.org/
+:hero-image: ../images/18_bouncing-balls.png
+
+
+
+
+
+{website}[Bouncy Balls] - A free classroom noise level meter, monitor and management tool. Perfect if your school kids are too noisy! Bouncing balls react to sounds from the microphone.
+
+image::{hero-image}[Bouncing Balls Screenshot]
+
+A classroom noise-level tool where bouncing balls react to sound captured by the microphone.
+
+
+
+== Links
+* Website - {website}[bouncyballs.org]

@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-20"
+slug: "file-pizza"
+title: "File.Pizza - Peer-to-peer file transfers in your browser"
+description: "Send files directly between browsers with a peer-to-peer transfer tool."
+tags: [ "tools", "website", "file-share", "p2p" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/20_file-pizza.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://file.pizza/
+:hero-image: ../images/20_file-pizza.png
+
+
+
+
+
+{website}[File.Pizza] - Peer-to-peer file transfers in your web browser, similar to Firefox Send.
+
+image::{hero-image}[File.Pizza Screenshot]
+
+Send files directly between browsers with a peer-to-peer transfer tool.
+
+
+
+== Links
+* Website - {website}[file.pizza]

@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-30"
+slug: "unreal-git-hook"
+title: "Unreal Git Hook - Quake sounds when you commit"
+description: "Add classic arena-announcer sounds to Git commits and merges, triggered by project activity."
+tags: [ "github", "terminal", "git", "audio", "games", "fun" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/30_unreal-git-hook.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/dmayboroda/unreal-git-hook
+:hero-image: ../images/30_unreal-git-hook.jpeg
+
+
+
+
+
+{github}[Unreal Git Hook] - When you commit, you can hear your favorite exclamations like “Godlike” and “Unstoppable,” and when you merge, you might hear “Impressive.”
+
+image::{hero-image}[Unreal Git Hook Screenshot]
+
+There are a total of 15 sounds in the library, triggered by different commit counts in a specific project. This repository was created to spice up your daily coding routine and evoke nostalgia for those carefree times spent playing Quake 3 Arena or Unreal Tournament. Now our arena is the IDE!
+
+
+
+== Links
+* Repository - {github}[dmayboroda/unreal-git-hook]

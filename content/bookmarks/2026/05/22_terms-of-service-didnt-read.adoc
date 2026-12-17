@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2026-05-22"
+slug: "terms-of-service-didnt-read"
+title: "Terms of Service; Didn't Read"
+description: "A community project that helps people understand the privacy implications of online terms and policies."
+tags: [ "website", "privacy" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/22_terms-of-service-didnt-read.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://tosdr.org/en
+:hero-image: ../images/22_terms-of-service-didnt-read.png
+
+
+
+
+
+{website}[Terms of Service; Didn't Read] - `I have read and agree to the Terms` is the biggest lie on the web. Together, we can fix that. The rough idea behind {website}[ToS;DR] is to create web apps that give users control over their valuable user data and privacy.
+
+image::{hero-image}[Terms of Service Didn't Read Screenshot]
+
+A community project that helps people understand the privacy implications of online terms and policies.
+
+
+
+== Links
+* Website - {website}[tosdr.org/en]

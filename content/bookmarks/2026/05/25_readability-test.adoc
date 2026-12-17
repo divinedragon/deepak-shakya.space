@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2026-05-25"
+slug: "readability-test"
+title: "Readability Test - Assess the readability of your writing"
+description: "Analyze web-page text with common readability formulas and grade-level indicators."
+tags: [ "tools", "writing" ]
+series: []
+images:
+  - "/bookmarks/2026/05/images/25_readability-test.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.webfx.com/tools/read-able/
+:hero-image: ../images/25_readability-test.png
+
+
+
+
+
+{website}[Readability Test] - The Readability Test Tool provides a quick and easy way to test the readability of your work. It is the most flexible readability software for assessing readability formulas.
+
+image::{hero-image}[Readability Test Screenshot]
+
+The Readability Test Tool takes the text on your web page and gives a score for the most used readability indicators.
+
+* https://www.webfx.com/tools/read-able/flesch-kincaid/[Flesch Kincaid Reading Ease]
+* https://www.webfx.com/tools/read-able/flesch-kincaid/[Flesch Kincaid Grade Level]
+* https://www.webfx.com/tools/read-able/gunning-fog/[Gunning Fog Score]
+* https://www.webfx.com/tools/read-able/coleman-liau-index/[Coleman Liau Index]
+* https://www.webfx.com/tools/read-able/automated-readability-index/[Automated Readability Index (ARI)]
+* https://www.webfx.com/tools/read-able/smog-index/[SMOG Index]
+
+
+
+== Links
+* Website - {website}[www.webfx.com/tools/read-able]

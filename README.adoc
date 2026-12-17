@@ -86,11 +86,12 @@ Press Ctrl+C to stop
 [source, bash]
 ----
 -> tree -d content/
+
 content/
 │
 ├── blog        # All blog articles go here
 │
-└── bookmarks   # Bookmarks that I have collected over the years
+├── bookmarks   # Bookmarks that I have collected over the years
 │
 ├── projects    # All projects/showcase related things go here
 │

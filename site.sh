@@ -9,13 +9,18 @@ if [[ "$*" == *--verbose* ]]; then
     set -x
 fi
 
-run() {
+clean() {
     rm public -fr
+}
+
+run() {
+    clean
     hugo server --baseURL="http://localhost:1313" --buildDrafts --buildFuture | spacer
 }
 
 build() {
-    echo "Building the site..."
+    clean
+    hugo build --baseURL="https://deepak-shakya.space"
 }
 
 ci() {

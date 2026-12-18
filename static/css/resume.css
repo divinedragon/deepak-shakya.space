@@ -28,6 +28,32 @@
 .skills-title {
   margin: 0;
 }
+.work-experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+.work-experience-duration {
+  margin: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+.work-experience-subheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: -10px;
+  font-size: 1rem;
+}
+.work-experience-location-text,
+.work-experience-total-duration {
+  margin: 0;
+}
+.work-experience-total-duration {
+  text-align: right;
+  white-space: nowrap;
+}
 
 .work-experience-location {
   display: flex;
@@ -39,6 +65,31 @@
 .work-experience-column-right {
   flex-basis: 35%;
   text-align: right;
+}
+
+.work-experience-positions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+  padding-left: 0px;
+  margin-bottom: 20px;
+}
+.work-experience-position {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+.work-experience-position-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.work-experience-position-dates {
+  margin: 0;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 1.2rem;
 }
 
 .skills {

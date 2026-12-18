@@ -1,9 +1,9 @@
 :root {
   --LOGO-IMAGE-width: 80%;
   --MENU-HEADER-BG-color: var(--MENU-SECTIONS-BG-color);
-  --MENU-S-width: 14.375rem;
-  --MENU-M-width: 18.75rem;
-  --MENU-L-width: 18.75rem;
+  --MENU-S-width: 12.375rem;
+  --MENU-M-width: 14.75rem;
+  --MENU-L-width: 16.75rem;
   --MAIN-WIDTH-MAX: 1000rem;
   --MENU-SEARCH-BG-color: var(--BOX-BG-color);
   --INTERNAL-MENU-SECTIONS-ACTIVE-BG-color: var(--MENU-SECTIONS-BG-color);
@@ -12,6 +12,7 @@
 
 #R-logo img {
   clip-path: circle(50%);
+  margin-left: 1rem;
 }
 
 search {
@@ -30,12 +31,30 @@ search {
   margin-top: 0;
 }
 
+#R-sidebar .R-sidebarmenu li,
+#R-sidebar .R-sidebarmenu .padding,
+#R-sidebar ul.morespace.collapsible-menu li.active > a {
+  font-size: 0.75rem;
+  padding-bottom: 0px;
+  padding-top: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+#R-sidebar li.alwaysopen > a {
+  font-size: 1rem;
+}
+
+#R-sidebar ul.enlarge > li > ul > li:last-child {
+  padding-bottom: 0px;
+}
+
 #deepak-shakyas-space {
   display: none;
 }
 
 #site-title {
-  font-size: 2rem;
+  font-size: 1.5rem;
   line-height: 2.5rem;
   padding: 0;
   margin: -5px;
@@ -50,7 +69,7 @@ search {
 
 #socials a {
   color: var(--MENU-SECTIONS-LINK-color);
-  font-size: 1.5rem;
+  font-size: 1rem;
 }
 
 .card-container .card {

@@ -72,8 +72,9 @@ outputs:
 
 security:
   allowContent:
-    allow:
-      - "text/html"
+    - "text/html"
+    - "text/markdown"
+    - "text/asciidoc"
   exec:
     allow:
       - "^(dart-)?sass(-embedded)?$"

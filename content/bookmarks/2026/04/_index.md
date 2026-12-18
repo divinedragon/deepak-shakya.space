@@ -12,4 +12,4 @@ audio: []
 videos: []
 ---
 
-{{% children type="list" description=true type="card" %}}
+{{% pages display="cards" depth="1" headinglevel="1" description="true" %}}

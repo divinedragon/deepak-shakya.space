@@ -24,7 +24,9 @@ build() {
 }
 
 ci() {
-    echo "Executing CI build..."
+    git pull
+    hugo --gc --minify --baseURL="https://deepak-shakya.space"
+    ./node_modules/cf/bin/cf deploy ./public/
 }
 
 THEME_REPO="github.com/McShelby/hugo-theme-relearn"

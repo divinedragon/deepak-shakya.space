@@ -1,0 +1,56 @@
+---
+type: "page"
+date: "2010-08-25"
+slug: "javascript-parseint-bug"
+title: "JavaScript - parseInt bug"
+description: "Why parseInt returns 0 for strings with leading zeros such as 08 and 09, and how the radix and parseFloat workarounds fix it."
+tags: [ "javascript", "tips-and-tricks" ]
+series: []
+images:
+  - "/blog/2010/08/images/02_parseInt-bug.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:javascript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+:parseint: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt
+:w3schools: http://www.w3schools.com/jsref/jsref_parseInt.asp
+:hero-image: ../images/02_parseInt-bug.jpeg
+
+
+
+
+
+image::{hero-image}[JavaScript parseInt bug illustration]
+
+Working in {javascript}[`JavaScript`] on the my project, I found an interesting thing which I would like to share with you all.
+
+{parseint}[`parseInt()`] method in {javascript}[`JavaScript`] is used to parse a string text into integer. For example, to convert `String "8"` as `Integer 8` for processing, you will use it as follows:
+
+[source,javascript]
+----
+var parsedValue = parseInt("8");
+----
+
+You can find more details about the {parseint}[`parseInt()`] method on {w3schools}[W3C Schools]
+
+However, there is an interesting thing with {parseint}[`parseInt()`]. When you try to `parseInt("08")` or `parseInt("09")`, the operation returns `0`.
+
+This is because the leading zero tells the {parseint}[`parseInt()`] method that it is an octal number and `08` is not a valid octal value. Hence the parsing returns `0` as output.
+
+You might get this scenario when you trying to parse date values or month values containing leading zeros.
+
+== Workaround
+
+* Use the alternate form of `parseInt(value, radix)`. This form forces the parsing of the string value as per your radix value. `10` indicate for decimal, `2` indicate for binary, `8` indicate. So, `parseInt("08", 10)` will force it to interpret the string value `"08"` as a decimal value and not an octal. Thus, this will return `8` correctly after parsing.
+
+* First convert the value to a `float` and then use `parseInt()`. For example:
++
+[source,javascript]
+----
+var parsedValue = parseInt(parseFloat("08"))
+----
++
+This will give you `8` as result.

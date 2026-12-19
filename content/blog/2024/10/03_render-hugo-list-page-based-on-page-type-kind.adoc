@@ -1,0 +1,189 @@
+---
+type: "page"
+date: "2024-10-24"
+slug: "render-hugo-list-page-based-on-page-type-kind"
+title: "Render Hugo List page based on Page Type/Kind"
+description: "Here is how Hugo's Page.Kind will help you with variation of list page content generation for different kind of pages."
+tags: [ "hugo", "tips-and-tricks" ]
+series: []
+images:
+  - "/blog/2024/10/images/03_render-hugo-list-page-based-on-page-type-kind.png"
+audio: []
+videos: []
+---
+
+
+
+:blogs: /blog/
+:saves: /saves/
+:reads: /reads/
+:notes: /notes/
+:hugo: /tags/hugo/
+:list-page: https://gohugo.io/getting-started/glossary/#list-page
+:page-kind: https://gohugo.io/methods/page/kind/
+:if-function: https://gohugo.io/functions/go-template/if/
+:page-type: https://gohugo.io/methods/page/type/
+:title-function: https://gohugo.io/functions/strings/title/
+:hero-image: ../images/03_render-hugo-list-page-based-on-page-type-kind.png
+
+
+
+
+
+image::{hero-image}[Hugo Notes]
+
+I have different types of pages within this website - link:{blogs}[blogs], link:{saves}[saves], link:{reads}[reads] and link:{notes}[notes] (at least for now, unless I find more sections). I was earlier using `tag` based approach, where I was tagging all my posts under blog as tag `blog`, posts under reads as `reads`, and so on.
+
+== Why the tags?
+
+Why I am doing this is because `hugo` automatically builds the listing page for all posts which are marked with the tags. That way, when we click on a specific tag, we can get a list of all posts which are marked with that specific tag.
+
+Here is the excerpt from my `public/tags` directory as rendered by hugo:
+
+[source,bash]
+----
+-> tree public/tags/
+public/tags/
+...
+├── blogs
+│   ├── index.html
+│   ├── index.xml
+│   └── page
+│       ├── 1
+│       │   └── index.html
+│       └── 2
+│           └── index.html
+...
+├── notes
+│   ├── index.html
+│   ├── index.xml
+│   └── page
+│       ├── 1
+│       │   └── index.html
+│       └── 2
+│           └── index.html
+...
+├── reads
+│   ├── index.html
+│   ├── index.xml
+│   └── page
+│       ├── 1
+│       │   └── index.html
+│       └── 2
+│           └── index.html
+...
+----
+
+== Why this is a Problem?
+
+While this works, it poses 2 challenges as described below.
+
+=== Problem 1 - Extra tag for each post
+
+While the current theme allows for a pretty big list of tags, over the period, I have kind of grown very uncomfortable with this extra tag for each post type. I already have dedicated menu for each of those posts (blogs, saves, reads, notes), so a list page for those tags is just unnecessary. See below:
+
+image::../images/03_tags-blogs.png[Hugo Notes post highlighting the blogs tag,width=80%,role=image-center]
+
+=== Problem 2 - Not easy to detect different posts on the tag list page
+
+For other tags (except `blogs, saves, reads, notes`), the only way to know what kind of post it is, we need to look at the tags. For example:
+
+image::../images/03_tags-developer.png[Tag List page highlighting the blogs and reads tag,width=80%,role=image-center]
+
+While it is not that difficult, it does bring hindrance since scanning the tags takes a little bit of time, and it does starts to annoy after a while.
+
+== What's the Solution?
+
+One way, I could solve the visibility problem (Problem 2), is by having specific colors for each type of tag. While this is effective, I am personally, not a fan of too many colors. But since, I want to get rid of the tag altogether, this approach is anyhow out of question.
+
+I felt a more visual way to indicate the kind of post in the *Title*. Something like this:
+
+image::../images/03_tags-title-with-page-kind.png[Tag List page highlighting the post kind in Title,width=80%,role=image-center]
+
+== Considerations
+
+link:{hugo}[`hugo`] generates the page lists using the {list-page}[`list.html`] located at `layouts/_default` (unless you or your theme changes this structure). So, all posts (`blogs, reads, saves, notes`) use the same {list-page}[`list.html`] to generate the list of posts under that section or tag.
+
+So, while it is good that we have a single place from where we can control the generation of the list pages, we need a way to identify what kind of listing page are we generating. So that, when we are looking at the list page for sections (e.g. blogs), we skip adding the title prefix, and when we are looking at the list page for tags, we add the title prefix.
+
+== How to achieve it
+
+Finally reaching the meat of the post.
+
+We need to identify the {page-kind}[Page Kind]. Page Kind tells us if the page getting rendered is a simple page, a section or a term. These page kinds are documents and {page-kind}[explained here].
+
+For tags, Page Kind value is `term`.
+
+=== Identifying the Page Kind for Tag List page
+
+So, within our {list-page}[`list.html`], we create a variable which tells us that if list rendering is done as part of tags.
+
+[source,hugo]
+----
+{{ $listPageTag := (eq .Kind "term") }}
+----
+
+Below is the excerpt from my `list.html` with the above change included.
+
+[source,hugo]
+----
+<div class="posts">
+  {{ $listPageTag := (eq .Kind "term") }} <!-- Setting the variable -->
+  {{ range (.Paginate (.Pages)).Pages }}
+  <article class="post">
+      {{ partial "post/info.html" . }}
+
+      <!-- More code here -->
+  </article>
+  {{- end }}
+</div>
+----
+
+=== Duplicate post/info.html
+
+From the above excerpt from `list.html`, post information is centralized in partial - `info.html` at location `layouts/partials/post/info.html`. While ideally, we could pass our `listPageTag` variable to the partial, I felt I might adjust my tags list page a bit more in future. Hence, I decided to duplicate my partial `info.html` to `info-with-kind-prefix.html`
+
+[source,bash]
+----
+-rw-rw-r-- 1 deepak deepak 1208 Oct 24 04:55 layouts/partials/post/info.html
+-rw-rw-r-- 1 deepak deepak 1227 Oct 24 14:27 layouts/partials/post/info-with-kind-prefix.html
+----
+
+=== Add conditional to render `info-with-kind-prefix.html`
+
+Now, we have a variable which indicates when the tag list page is rendered, and we have a partial which we can use to adjust the post title. All we need is to add the {if-function}[`if`] conditional like below:
+
+[source,hugo]
+----
+<div class="posts">
+  {{ $listPageTag := (eq .Kind "term") }}
+  {{ range (.Paginate (.Pages)).Pages }}
+  <article class="post">
+      {{ if $listPageTag }}                                 <!-- Conditional rendering for tag list page -->
+        {{ partial "post/info-with-kind-prefix.html" . }}
+      {{ else }}
+        {{ partial "post/info.html" . }}
+      {{ end }}
+
+      <!-- More code here -->
+  </article>
+  {{- end }}
+</div>
+----
+
+=== Add the Title prefix
+
+Within `info-with-kind-prefix.html`, we just need to add the prefix to the `Title`, whether the post is a `blog, saves, or reads`. Within a Page, we can use {page-type}[`Page.Type`] to tell us which section the post belongs to. So, the place where we are rendering the `.Title`, we adjust the code as `{{ .Type}} - {{ .Title }}`. `.Type` usually returns the section name in lowercase, so can convert it to Title case using the {title-function}[`title`] function.
+
+[source,hugo]
+----
+<h1 class="post-title">
+  <a href="{{ .Permalink }}">{{ title .Type}} - {{ .Title }}</a>
+</h1>
+----
+
+=== Finally
+
+And there we have it, all working beautifully
+
+image::../images/03_tags-title-with-page-kind.png[Tag List page highlighting the post kind in Title,width=80%,role=image-center]

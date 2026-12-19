@@ -1,0 +1,99 @@
+---
+type: "page"
+date: "2024-08-04"
+slug: "multi-agent-chatbot-part1"
+title: "Multi-Agent Chatbot - Part1"
+description: "An introduction to a multi-agent chatbot system, covering the high-level architecture and technology choices for the UI, agent router, and agents."
+tags: [ "machine-learning", "artificial-intelligence", "system-design", "chatbot" ]
+series: []
+images:
+  - "/blog/2024/08/images/01_multi-agent-chatbot-part1.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:part-1: /blog/2024/08/multi-agent-chatbot-part1
+:part-2: /blog/2024/08/multi-agent-chatbot-part2
+:part-3: /blog/2024/08/multi-agent-chatbot-part3
+:part-4: /blog/2024/08/multi-agent-chatbot-part4
+:part-5: /blog/2024/08/multi-agent-chatbot-part5
+:websocket: https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
+:webhook: https://en.wikipedia.org/wiki/Webhook
+:kafka: https://kafka.apache.org/
+:activemq: https://activemq.apache.org/
+:rabbitmq: https://www.rabbitmq.com/
+:aws-sqs: https://aws.amazon.com/sqs/
+:html: https://developer.mozilla.org/en-US/docs/Web/HTML
+:css: https://developer.mozilla.org/en-US/docs/Web/CSS
+:javascript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+:react: https://react.dev/
+:vue: https://vuejs.org/
+:bootstrap: https://getbootstrap.com/
+:nodejs: https://nodejs.org/
+:express: https://expressjs.com/
+:ws: https://github.com/websockets/ws
+:express-ws: https://github.com/HenningM/express-ws
+:uuid: https://www.npmjs.com/package/uuid
+:pino: https://getpino.io/
+:axios: https://axios-http.com/
+:hero-image: ../images/01_multi-agent-chatbot-part1.jpeg
+
+
+
+
+
+image::{hero-image}[Multi-Agent Chatbot setup illustration]
+
+With the explosion of Artificial Intelligence agents these days, we have a wide variety of intelligent agents which focus on solving a very focussed problem. However, to solve complex problems, we often need not one, but multiple agents. Often, this is the case in large organizations where different teams own different domains of the business processes, and their individual agents provide relevant expertise of their domain. Also, this reduces the burden on a single team to develop a large model/agent which solves all problems.
+
+Here is my version on how I tried to setup such a Multi-Agent Chatbot. Below are all the articles in case you want to skip over to any specific topic.
+
+. link:{part-1}[Multi-Agent Chatbot - Part1] - This article. Talks about general introduction and high level design
+. link:{part-2}[Multi-Agent Chatbot - Part2] - Discusses and code for the Agent Router component
+. link:{part-3}[Multi-Agent Chatbot - Part3] - Discusses and code for the Chatbot UI interface
+. link:{part-4}[Multi-Agent Chatbot - Part4] - Discusses and code for the Agents and integration with Agent Router
+. link:{part-5}[Multi-Agent Chatbot - Part5] - Making it all work and working demo
+
+== Architecture
+
+Below is a very high level architecture diagram for the different components in the system:
+
+image::../images/01_multi-agent-chatbot-architecture.png[Multi-Agent Chatbot - Architecture]
+
+* User interacts with the Chatbot using the Chatbot UI in the Browser
+* Chatbot UI interacts with Agent Router component via {websocket}[Websocket] to allow a full duplex connection between the two.
+* Agent Router uses Agent Selection component to locate the Agent to which the user messages should be sent to.
+* Agent Router integrates with Agents via API calls so that depending on the Agent selection available, the incoming message from the User is forwarded to the selected agent.
+* Agent Router provides a {webhook}[Webhook] to all integrated Agents to allow posting the response from the Agents asynchronously, which is then forwarded to the User via the previous connected Websocket.
+
+=== Notes from Architecture
+
+* This design is done to give an idea of how such a multi-agent system setup could look like.
+* It is not designed for scale. If you are looking for scalable version, tweak the design to make the components loosely coupled with each other. For instance, Agent Router doesn't need to integrate with Agents directly. It can publish events over a messaging queue ({kafka}[Kafka], {activemq}[ActiveMQ], {rabbitmq}[RabbitMQ], {aws-sqs}[AWS SQS] etc.), and the agents could listen to messages via the Queue.
+* In the actual code, I plan to skip the agent selection part, and the integration of Agent Router with Agents via API calls. This are fairly straight forward implementations, and something which I personally don't really feel the need to implement.
+
+== Technology Selections
+
+As far as the technology goes, again since the idea is to keep things simple, here is what I plan to use for different components.
+
+* Chatbot UI
+** Plain Old {html}[HTML], {css}[CSS], {javascript}[JavaScript] - While {react}[React] or {vue}[Vue] might a more appropriate choice, I purposefully avoided those to keep things simple
+** {bootstrap}[Bootstrap] - I like UI things to look good. Again, {bootstrap}[Bootstrap] does the job and has all the components that you might ever need to build uis.
+
+* Agent Router
+** {nodejs}[Node.js] - Again to avoid too much convolution with different Programming Languages, {nodejs}[Node.js] feels apt choice
+** {express}[Express] - Since, we need a WebServer to handle Websocket connections, we use Express
+** {ws}[Websocket, ws] - Websocket Library for {nodejs}[Node.js]
+** {express-ws}[express-ws] - Allows {express}[Express] to handle {websocket}[WebSockets] using {ws}[ws]
+** {uuid}[uuid] - Generating of UUIDs
+** {pino}[pino and pino-pretty] - Pino Logger
+
+* Agent
+** {nodejs}[Node.js] - Again to avoid too much convolution with different Programming Languages
+** {express}[Express] - Since, we need a WebServer to handle API calls from Chatbot, we use {express}[Express]
+** {axios}[axios] - Make HTTP Webhook calls back to Chatbot components from Agent
+** {pino}[pino and pino-pretty] - Pino Logger
+
+And that is it. This sets up the ground for us. In link:{part-2}[Part 2], we start to setup our Agent Router.

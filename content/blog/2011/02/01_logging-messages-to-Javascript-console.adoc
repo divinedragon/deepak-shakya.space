@@ -1,0 +1,55 @@
+---
+type: "page"
+date: "2011-02-17"
+slug: "logging-messages-to-Javascript-console"
+title: "Logging messages to JavaScript console"
+description: "How to log debug messages to the browser JavaScript console using the console object, with Firefox Firebug and Internet Explorer developer tools."
+tags: [ "javascript", "tips-and-tricks", "browsers" ]
+series: []
+images:
+  - "/blog/2011/02/images/01_logging-messages-to-Javascript-console.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:javascript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+:web-developer-addon: http://chrispederick.com/work/web-developer/
+:console: https://developer.mozilla.org/en-US/docs/Web/API/console
+:firefox: https://www.mozilla.org/en-US/firefox/new/
+:firebug: https://getfirebug.com/
+:internet-explorer: https://www.microsoft.com/en-us/download/internet-explorer
+:ie-developer-toolbar: https://en.wikibooks.org/wiki/Internet_Explorer/F12_Developer_Tools
+:hero-image: ../images/01_logging-messages-to-Javascript-console.jpeg
+
+
+
+
+
+image::{hero-image}[JavaScript console log]
+
+If you have had experience of web development and have hands on {javascript}[`JavaScript`] coding, you will know how difficult it becomes at times when you have to debug {javascript}[`JavaScript`] code. And it gets worse when you have multiple browsers rendering the {javascript}[`JavaScript`] in their own ways. I could remember debugging the {javascript}[`JavaScript`] code manually by putting those crappy and irritating `alert()` messages in the code to know how the code is being executed to root cause the issue. And if you know what I am talking about, you will know what I am talking about.
+
+But browsers have evolved a lot is the last five years and so as the tools for web development. When I first started using the {web-developer-addon}[Web Developer addon], it was like I had waited for it since ages for it. And I still feel there is no match for it. Even though the {javascript}[`JavaScript`] console was available in Firefox, with usage of {web-developer-addon}[Web Developer Addon], it was more accessible than ever.
+
+Okay. Too much theory. Lets get to point. You need to debug {javascript}[`JavaScript`] pages and get rid of those `alert()` statements. Here is what you need. Today, browsers come along with a {javascript}[`JavaScript`] console. And you can log messages to them by using the {console}[`console`] object.
+
+Here is what you will need to write to log messages to {console}[`console`].
+
+[source,html]
+----
+<script type="text/javascript" language="javascript">
+    for ( var i = 0; i < 5; i++ ) {
+        console.log("Log message - " + i);
+    }
+</script>
+----
+
+*However, you will need to use some addons for those.* If you are a {firefox}[Firefox] lover (my buddy), you might know about {firebug}[Firebug]. Install it. It's a web developer's true true mate. Here is a screenshot.
+
+image::../images/01_firefox-console.png[Firefox Firebug Console Log Screenshot]
+
+For that pathetic {internet-explorer}[Internet Explorer] (sorry if you love it), you need to have IE 7+ version and need to install {ie-developer-toolbar}[IE Developer Toolbar] to access that.
+
+image::../images/01_internet-explorer-console.png[Internet Explorer Console Log Screenshot]

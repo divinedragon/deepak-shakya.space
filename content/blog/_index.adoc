@@ -1,0 +1,32 @@
+---
+type: "section"
+title: "/blog"
+date: "2010-01-01"
+description: "My indie space for personal ideas, opinions, and world perspectives"
+tags: []
+series: []
+images: []
+audio: []
+videos: []
+weight: 1
+---
+
+
+
+:hero-image: hero-image-section-blog.jpg
+:indie-web-blog: https://indieweb.org/blog
+
+
+
+
+
+image::{hero-image}[The Developer Journal - Blog Section]
+
+This is my personal space to write my ideas, thoughts and perspective on different aspects of the world. These are my personal opinions. If you like them, great and if not, then let me know your thoughts. This section follows the concept of {indie-web-blog}[/blog]
+
+[source, md]
+----
+Image generated with Google Gemini using the following prompt.
+
+A futuristic, high-tech hero image for a developer blog. The scene is set in a dark (but not too black), a ethereal space with a teal, gold, and violet color palette. Extreme macro photography of a high-end black circuit board with gold-plated traces and a central processor. Instead of the central processor, have a parchment paper and a quill. Tiny glowing data pulses traveling through the pathways like a futuristic city at night. Shallow depth of field, sharp focus on the central hardware, industrial tech aesthetic, dark moody tones with gold accents. Translucent glass aesthetic.
+----

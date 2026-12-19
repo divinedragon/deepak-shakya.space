@@ -1,0 +1,50 @@
+---
+type: "page"
+date: "2012-12-31"
+slug: "re-sizing-multiple-images-on-linux"
+title: "Re-sizing multiple images on Linux"
+description: "A simple Bash script using ImageMagick's convert command to resize multiple images on Linux."
+tags: [ "linux", "command-line", "bash", "scripts", "images" ]
+series: []
+images:
+  - "/blog/2012/12/images/02_re-sizing-multiple-images-on-linux.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:nikon-l810: https://www.flipkart.com/nikon-coolpix-l810-point-shoot/p/itmd72tnzmfjkagz?pid=CAMD72TJQ3VHFDW3&ref=6d207aca-c5a6-4816-9031-43cc8f51f444&srno=t_1&otracker=from-search&query=Nikon%20L810
+:adobe-photoshop: https://www.adobe.com/products/photoshop.html
+:gimp: https://www.gimp.org/
+:dbp-plugin-gimp: https://members.ozemail.com.au/~hodsond/dbp.html
+:imagemagick: https://www.imagemagick.org/script/convert.php
+:convert: https://linux.die.net/man/1/convert
+:hero-image: ../images/02_re-sizing-multiple-images-on-linux.jpeg
+
+
+
+
+
+image::{hero-image}[Re-sizing multiple images on Linux]
+
+Every time when I have some task which is quite laboriousness and requires a lot of manual intervention, I think of some sort of automation. I think that because what I have understood during all my digital experience, that I am not the first one to be hit by these kind of boulders all along. At the same time, I am also not the only one who thinks that way when they are challenged with things like these. And finally, a lot of those people are way more smarter than I am for solving these problems. And what's even more better is, they share their learning and experiences. I just love the open source family ❤️
+
+Right, back to this post. Recently, my sister got married and as expected, a lot of pics were captured. I had specifically bought {nikon-l810}[Nikon L810] for it, and god, what images does it capture. But, you can't upload those high-resolution images for sharing with your friends. That's about 10G of images and in countries like mine, that size is a pretty high volume.
+
+So, what what the task at hand? You guessed it right, trim down the image sizes to be smaller. From 5MB image sizes, I need to clip it down to KBs. I have been using {adobe-photoshop}[Adobe Photoshop] for this, but lately my Windows doesn't work quite much. Crashes all the time. So, I was left with {gimp}[Gimp].
+
+So, I started with it. I got this {dbp-plugin-gimp}[DBP plugin for GIMP] which would have solved my problem right away. But the source files didn't work out. I didn't have much time for getting into the debugging make install problems. I kept on searching. Somewhere on one of the Linux forums, I got this url for {imagemagick}[ImageMagick].
+
+I got to know that, there is a command in linux - {convert}[`convert`], which directly does that without any utility. I wrote a sample shell script for it and Voila, just a piece of cake or walk in the park. 😎
+
+Here is the script.
+
+[source,bash]
+----
+for file in *.jpg; do
+    convert -resize 800x800 "$file" "../small/sm_$file"
+done
+----
+
+Doesn't get any simpler than this. 😎😎😎

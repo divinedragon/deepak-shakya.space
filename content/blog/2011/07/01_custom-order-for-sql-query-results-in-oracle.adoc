@@ -1,0 +1,58 @@
+---
+type: "page"
+date: "2011-07-26"
+slug: "custom-order-for-sql-query-results-in-oracle"
+title: "Custom order for SQL Query results in Oracle"
+description: "How to define a custom ordering for SQL query results in Oracle using the DECODE() function in the ORDER BY clause."
+tags: [ "tips-and-tricks", "sql", "oracle" ]
+series: []
+images:
+  - "/blog/2011/07/images/01_custom-order-for-sql-query-results-in-oracle.jpeg"
+audio: []
+videos: []
+---
+
+
+
+:necessities-drive-innovation: https://en.wikipedia.org/wiki/Necessity_is_the_mother_of_invention
+:jmatrix: http://jmatrix.net/dao/case/case.jsp?case=7F000001-1E1DADB-11CF7AA3002-C41
+:decode: https://oracle-base.com/articles/misc/null-related-functions#decode
+:hero-image: ../images/01_custom-order-for-sql-query-results-in-oracle.jpeg
+
+
+
+
+
+image::{hero-image}[Custom order for SQL Query results in Oracle]
+
+One thing that I surely believe is {necessities-drive-innovation}["Necessities drive Innovation"]. But, one has to think different at crucial times to be innovative. Well, that's not a subject of discussion for this. But it does originate from that idea.
+
+Just before our monthly release and when everything is all prepared, we found a bug in the code. 😤😱😩 GOD, how many times we test, they somehow find their way to get in code. Anyways, we needed something which required no code changes as the code is already delivered. We only had database with us to play.
+
+Basically our problem was, we needed the first record from the set of two records based on a values in `VARCHAR` field. That means, we needed to apply some ordering to the records based on the values. But, `ORDER BY` only supports Alphabetic ordering on the values.
+
+But, that's what we generally know. Because we wanted to order the records in the manner we specify, we had to look for some solution. And we did find an interesting stuff at {jmatrix}[jmatrix.net] that allows us to specify the ordering criteria in `ORDER BY` clause.
+
+What we can do is, based on the values, we can give an alternate value using {decode}[`DECODE()`] function in Oracle.
+
+So lets say you have a column for storing the status of the records for employees. The probable values are `'ACTIVE', 'INACTIVE', 'TRANSFERRED', 'BLOCKED'` and lets say you want to sort the records first fetched with these statuses based on your own criteria. Say, `INACTIVE` should come first, then `TRANSFERRED`, then `BLOCKED`, and finally `ACTIVE`.
+
+Now, normal `ORDER BY` won't allow that, but here is how you can do this with {decode}[`DECODE()`]
+
+[source,sql]
+----
+SELECT empno, ename, salary, status
+FROM emp
+ORDER BY
+DECODE (STATUS, 'INACTIVE',    'a',
+                'TRANSFERRED', 'b',
+                'BLOCKED',     'c',
+                'ACTIVE',      'd')
+----
+
+So, you have your custom order for the `ORDER BY` clause. Hope, it solves some of your requirements like mine. 😀
+
+[quote]
+____
+*Note:* The `emp` table does not contain a `status` column as such. Its hypothetical and used to illustrate the example.
+____

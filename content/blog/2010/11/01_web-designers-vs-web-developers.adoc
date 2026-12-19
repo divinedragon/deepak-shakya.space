@@ -1,0 +1,25 @@
+---
+type: "page"
+date: "2010-11-12"
+slug: "web-designers-vs-web-developers"
+title: "Web Designer vs Web Developers"
+description: "A lighthearted comparison between web designers and web developers, illustrated with an infographic."
+tags: [ "fun", "infographic" ]
+series: []
+images:
+  - "/blog/2010/11/images/01_web-designers-vs-web-developers.png"
+audio: []
+videos: []
+---
+
+
+
+:hero-image: ../images/01_web-designers-vs-web-developers.png
+
+
+
+
+
+image::{hero-image}[Web Designers vs Web Developers - Comparison via Infographic]
+
+Well, people seem to find themselves on one of the sides. However, I am more seriously infected. I show symptoms of both the scenarios. 😉

@@ -15,6 +15,7 @@ videos: []
 
 
 :website: https://adminforth.dev/
+:hero-image: ../images/19_admin-forth.jpg
 :custom-dashboard: ../images/19_admin-forth-custom-dashboard.gif
 :image-creation: ../images/19_admin-forth-image-generation.gif
 :github: https://github.com/devforth/adminforth
@@ -23,7 +24,9 @@ videos: []
 
 
 
-{website}[adminforth.dev] - Open-Source Admin Framework with a native Agent
+{website}[adminforth] - Open-Source Admin Framework with a native Agent
+
+image::{hero-image}[AdminForth]
 
 Create Admin Panels faster on Node.js and Vue.js with AdminForth Framework built using Vue.js and Tailwind. Setup main CRUD pages within minutes, extend as you need with Vue3.
 

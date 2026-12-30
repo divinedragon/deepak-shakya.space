@@ -23,11 +23,11 @@ videos: []
 
 
 
-{github}[@emoji-cheat-sheet] by {github-user}[ikatyan] is possibly the best Markdown Emoji Cheat-Sheet if you constantly scan the list of emoji's to find the one to use.
-
-Big thank you 💚💚💚
+{github}[ikatyang's] - Markdown Emoji Cheatsheet by {github-user}[ikatyan]. It is possibly the best Markdown Emoji Cheat-Sheet if you constantly scan the list of emoji's to find the one to use.
 
 image::{hero-image}[Github Social Image for ikatyang's emoji cheatsheet repository]
+
+Big thank you 💚💚💚
 
 Why this is better is due to a basic organization of emojis. This helps to reduce the scan of emojis
 

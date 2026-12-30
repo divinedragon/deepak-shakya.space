@@ -23,9 +23,9 @@ videos: []
 
 {website}[Gaydient] - CSS Gradients for Pride Flag
 
-this is a (non-exhaustive) list of pride flag gradients, which have been color-tweaked to prevent ugly CSS gradient interpolation.
-
 image::{hero-image}[Gaydient Home Page Screenshot showing color gradients for Agender, Aromatic, Asexual, Bisexual gender types]
+
+this is a (non-exhaustive) list of pride flag gradients, which have been color-tweaked to prevent ugly CSS gradient interpolation.
 
 
 

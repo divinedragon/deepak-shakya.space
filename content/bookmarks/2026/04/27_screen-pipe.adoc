@@ -15,6 +15,7 @@ videos: []
 
 
 :website: https://screenpi.pe/
+:hero-image: ../images/27_screen-pipe.jpg
 :rewind-ai: https://rewind.ai
 :github: https://github.com/mediar-ai/screenpipe
 
@@ -22,7 +23,9 @@ videos: []
 
 
 
-{website}[ScreenPipe] turns your computer into a personal AI that knows everything you've done. record. search. automate. all local, all private, all yours. Open source alternative for {rewind-ai}[Rewind.AI].
+{website}[ScreenPipe] - Local AI Screen and Mic Recording. It turns your computer into a personal AI that knows everything you've done. record. search. automate. all local, all private, all yours. Open source alternative for {rewind-ai}[Rewind.AI].
+
+image::{hero-image}[ScreenPipe]
 
 video::ucs1q3Wdvgs[youtube, start=0, options=controls, width=100%, height=550]
 

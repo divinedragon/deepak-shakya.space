@@ -22,6 +22,8 @@ videos: []
 :internet-explorer: https://www.microsoft.com/en-us/download/internet-explorer
 :ie-developer-toolbar: https://en.wikibooks.org/wiki/Internet_Explorer/F12_Developer_Tools
 :hero-image: ../images/01_logging-messages-to-Javascript-console.jpeg
+:firefox-console: ../images/01_firefox-console.png
+:internet-explorer-console: ../images/01_internet-explorer-console.png
 
 
 
@@ -48,8 +50,8 @@ Here is what you will need to write to log messages to {console}[`console`].
 
 *However, you will need to use some addons for those.* If you are a {firefox}[Firefox] lover (my buddy), you might know about {firebug}[Firebug]. Install it. It's a web developer's true true mate. Here is a screenshot.
 
-image::../images/01_firefox-console.png[Firefox Firebug Console Log Screenshot]
+image::{firefox-console}[Firefox Firebug Console Log Screenshot]
 
 For that pathetic {internet-explorer}[Internet Explorer] (sorry if you love it), you need to have IE 7+ version and need to install {ie-developer-toolbar}[IE Developer Toolbar] to access that.
 
-image::../images/01_internet-explorer-console.png[Internet Explorer Console Log Screenshot]
+image::{internet-explorer-console}[Internet Explorer Console Log Screenshot]

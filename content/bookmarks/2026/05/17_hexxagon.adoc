@@ -16,12 +16,13 @@ videos: []
 
 :website: https://hexxagon.com/
 :hero-image: ../images/17_hexxagon.png
+:wikipedia-wiki-ataxx: https://en.wikipedia.org/wiki/Ataxx
 
 
 
 
 
-{website}[Hexxagon] - A highly addictive, radioactive and hexagonal board game based on https://en.wikipedia.org/wiki/Ataxx[Ataxx].
+{website}[Hexxagon] - A highly addictive, radioactive and hexagonal board game based on {wikipedia-wiki-ataxx}[Ataxx].
 
 image::{hero-image}[Hexxagon Screenshot]
 

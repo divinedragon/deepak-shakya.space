@@ -16,7 +16,8 @@ videos: []
 
 :website: https://binsider.dev/
 :github: https://github.com/orhun/binsider
-:hero-image: ../images/25_binsider-demo.gif
+:hero-image: ../images/25_binsider.jpg
+:binsider-demo: ../images/25_binsider-demo.gif
 :demo-1: ../images/25_binsider-demo-general-analysis.gif
 :demo-2: ../images/25_binsider-demo-static-analysis.gif
 :demo-3: ../images/25_binsider-demo-dynamic-analysis.gif
@@ -27,11 +28,11 @@ videos: []
 
 
 
-{website}[**Binsider**] can perform static and dynamic analysis, inspect strings, examine linked libraries, and perform hexdumps, all within a user-friendly terminal user interface!
+{website}[Binsider] - Get inside of the ELF binaries. It can perform static and dynamic analysis, inspect strings, examine linked libraries, and perform hexdumps, all within a user-friendly terminal user interface!
 
 image::{hero-image}[Binsider Demo]
 
-
+image::{binsider-demo}[Binsider Demo]
 
 == Features
 

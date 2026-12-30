@@ -17,6 +17,8 @@ videos: []
 :github: https://github.com/browser-use/web-ui
 :video: https://github.com/user-attachments/assets/56bc7080-f2e3-4367-af22-6bf2245ff6cb
 :hero-image: ../images/31_browser-use-web-ui.jpg
+:gradio: https://www.gradio.app/
+:github-browser-use-browser-use: https://github.com/browser-use/browser-use
 
 
 
@@ -28,7 +30,7 @@ image::{hero-image}[Browser Use Web UI Screenshot]
 
 video::{video}[width=100%,options="controls,autoplay,loop"]
 
-*WebUI:* is built on https://www.gradio.app/[Gradio] and supports most https://github.com/browser-use/browser-use[browser-use] features. This UI is designed to be user-friendly and enables easy interaction with the browser agent.
+*WebUI:* is built on {gradio}[Gradio] and supports most {github-browser-use-browser-use}[browser-use] features. This UI is designed to be user-friendly and enables easy interaction with the browser agent.
 
 *Expanded LLM Support:* We've integrated support for various Large Language Models (LLMs), including: Gemini, OpenAI, Azure OpenAI, Anthropic, DeepSeek, Ollama etc. And we plan to add support for even more models in the future.
 

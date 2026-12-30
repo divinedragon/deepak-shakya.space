@@ -39,6 +39,7 @@ videos: []
 :pino: https://getpino.io/
 :axios: https://axios-http.com/
 :hero-image: ../images/01_multi-agent-chatbot-part1.jpeg
+:multi-agent-chatbot-architecture: ../images/01_multi-agent-chatbot-architecture.png
 
 
 
@@ -60,7 +61,7 @@ Here is my version on how I tried to setup such a Multi-Agent Chatbot. Below are
 
 Below is a very high level architecture diagram for the different components in the system:
 
-image::../images/01_multi-agent-chatbot-architecture.png[Multi-Agent Chatbot - Architecture]
+image::{multi-agent-chatbot-architecture}[Multi-Agent Chatbot - Architecture]
 
 * User interacts with the Chatbot using the Chatbot UI in the Browser
 * Chatbot UI interacts with Agent Router component via {websocket}[Websocket] to allow a full duplex connection between the two.

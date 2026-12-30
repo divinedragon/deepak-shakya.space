@@ -13,18 +13,22 @@ videos: []
 ---
 
 
+
 :website: https://pandas-ai.com/
 :github: https://github.com/Sinaptik-AI/pandas-ai
-:hero-image: ../images/22_pandas-ai-demo.gif
+:hero-image: ../images/22_pandas-ai.png
+:pandas-ai-demo: ../images/22_pandas-ai-demo.gif
 :demo: ../images/22_pandas-ai-histogram.png
 
 
 
 
 
-{website}[Pandas-AI] - PandasAI is a Python platform that makes it easy to ask questions to your data in natural language.
+{website}[PandasAI] - PandasAI is a Python platform that makes it easy to ask questions to your data in natural language.
 
 image::{hero-image}[Pandas-AI Demo]
+
+image::{pandas-ai-demo}[Pandas-AI Demo]
 
 It helps non-technical users to interact with their data in a more natural way, and it helps technical users to save time and effort when working with data.
 

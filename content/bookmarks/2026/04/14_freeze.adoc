@@ -20,16 +20,15 @@ videos: []
 
 
 
-{github}[@Freeze] - Generate images of code and terminal output. Freeze generates PNGs, SVGs, and WebPs of code and terminal output alike.
+
+{github}[Freeze] - Generate images of code and terminal output. Freeze generates PNGs, SVGs, and WebPs of code and terminal output alike.
+
+image::{hero-image}[Freeze Code Output]
 
 [source, bash]
 ----
 freeze artichoke.hs -o artichoke.png
 ----
-
-Below is a sample screenshot:
-
-image::{hero-image}[Freeze Code Output]
 
 
 

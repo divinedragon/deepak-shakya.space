@@ -1,7 +1,7 @@
 ---
 type: "page"
 date: "2026-04-06"
-slug: "reveal.js"
+slug: "reveal-js"
 title: "Reveal.js - Create Stunning Presentations on the Web"
 description: "reveal.js is an open source HTML presentation framework. It's a tool that enables anyone with a web browser to create fully-featured and beautiful presentations for free."
 tags: [ "javascript", "presentation" ]
@@ -31,7 +31,7 @@ videos: []
 
 
 
-{github}[@reveal.js] is an open source HTML presentation framework. It enables anyone with a web browser to create beautiful presentations for free. Check out the live demo at {website}[revealjs.com].
+{website}[Reveal.js] - Create Stunning Presentations on the Web. It is an open source HTML presentation framework. It enables anyone with a web browser to create beautiful presentations for free. Check out the live demo at {website}[revealjs.com].
 
 image::{hero-image}[Reveal JS Banner]
 

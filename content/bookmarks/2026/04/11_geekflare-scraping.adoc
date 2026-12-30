@@ -25,8 +25,6 @@ videos: []
 
 image::{hero-image}[Geekflare Home Page screenshot]
 
-
-
 == Supported APIS
 
 * **AI & Scraping**
@@ -47,3 +45,9 @@ image::{hero-image}[Geekflare Home Page screenshot]
 ** Load Time
 ** URL Redirection
 ** Site Uptime
+
+
+
+== Links
+
+* Website - {website}[geekflare.com]

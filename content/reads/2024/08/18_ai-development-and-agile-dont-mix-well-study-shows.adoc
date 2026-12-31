@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-08-18"
+slug: "ai-development-and-agile-dont-mix-well-study-shows"
+title: "AI development and agile don't mix well, study shows"
+description: "AI development and agile don't mix well, study shows"
+tags: [ "ai", "llm", "workplace", "teams", "agile" ]
+series: []
+images:
+  - "/reads/2024/08/images/18_ai-development-and-agile-dont-mix-well-study-shows.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.zdnet.com/article/ai-development-and-agile-dont-mix-very-well-study-shows/
+:hero-image: ../images/18_ai-development-and-agile-dont-mix-well-study-shows.jpg
+
+
+
+
+
+== Source - {source}[zdnet.com]
+
+image::{hero-image}[AI development and agile don't mix well, study shows]
+
+== Notes
+
+* _"work items repeatedly had to either be reopened in the following sprint or made ridiculously small and meaningless to fit into a one-week or two-week sprint"_. In particular, AI projects "require an initial phase of data exploration and experimentation with an unpredictable duration."
+* _"instead of adopting established software engineering processes -- which often amount to nothing more than fancy to-do lists -- the technical team should communicate frequently with their business partners about the state of the project."_
+* The RAND team identified the leading causes of AI project failure:
+** "Industry stakeholders often misunderstand -- or mis-communicate -- what problem needs to be solved using AI. Too often, organizations deploy trained AI models only to discover that the models have optimized the wrong metrics or do not fit into the overall workflow and context."
+** "Many AI projects fail because the organization lacks the necessary data to adequately train an effective AI model."
+** "The organization focuses more on using the latest and greatest technology than on solving real problems for their intended users."
+** "Organizations might not have adequate infrastructure to manage their data and deploy completed AI models, which increases the likelihood of project failure."
+** "The technology is applied to problems that are too difficult for AI to solve. AI is not a magic wand that can make any challenging problem disappear; in some cases, even the most advanced AI models cannot automate away a difficult task."

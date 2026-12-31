@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-10-03"
+slug: "how-even-quick-nodejs-async-functions-can-block-the-event-loop"
+title: "How even quick Node.js async functions can block the Event-Loop"
+description: "How even quick Node.js async functions can block the Event-Loop"
+tags: [ "programming", "performance", "node.js" ]
+series: []
+images:
+  - "/reads/2024/10/images/03_how-even-quick-nodejs-async-functions-can-block-the-event-loop.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://snyk.io/blog/nodejs-how-even-quick-async-functions-can-block-the-event-loop-starve-io/
+:hero-image: ../images/03_how-even-quick-nodejs-async-functions-can-block-the-event-loop.jpg
+:nodejs-en-docs: https://nodejs.org/en/docs
+:nodejs-en-docs-guides-dont-block-the-event-loop: https://nodejs.org/en/docs/guides/dont-block-the-event-loop/
+
+
+
+
+
+== Source - {source}[snyk.io]
+
+image::{hero-image}[How even quick Node.js async functions can block the Event-Loop]
+
+== Notes
+
+* Good to recap the internal working of the {nodejs-en-docs}[Node.js] {nodejs-en-docs-guides-dont-block-the-event-loop}[event-lop]

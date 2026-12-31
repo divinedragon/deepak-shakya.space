@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-10-01"
+slug: "whats-wrong-with-the-docker-latest-tag"
+title: "What's Wrong With The Docker :latest Tag?"
+description: "What's Wrong With The Docker :latest Tag?"
+tags: [ "docker", "dev-ops", "productivity", "programming" ]
+series: []
+images:
+  - "/reads/2024/10/images/01_whats-wrong-with-the-docker-latest-tag.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://vsupalov.com/docker-latest-tag/
+:hero-image: ../images/01_whats-wrong-with-the-docker-latest-tag.jpg
+
+
+
+
+
+== Source - {source}[vsupalov.com]
+
+image::{hero-image}[What's Wrong With The Docker :latest Tag?]
+
+== Notes
+
+* One interesting aspect that is highlighted and I also feel is - using `latest` tags is good for images that are non-critical, and you always want the latest version.
+* An example can be, if you have a mock-server or end-to-end test image. Again, this is only applicable if your mock-server or end-to-end test images are not absolutely critical.
+* Also, any other situations as long as it reduces your or team's overhead, without risking the application deployment (like local environments or test environments or loosely coupled dependencies).

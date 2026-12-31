@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-09"
+slug: "wordpress-dot-orgs-latest-move-involves-taking-control-of-a-wp-engine-plugin"
+title: "WordPress.org's latest move involves taking control of a WP Engine plugin"
+description: "WordPress.org's latest move involves taking control of a WP Engine plugin"
+tags: [ "open-source", "wordpress" ]
+series: []
+images:
+  - "/reads/2024/11/images/09_wordpress-dot-orgs-latest-move-involves-taking-control-of-a-wp-engine-plugin.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.theverge.com/2024/10/12/24268637/wordpress-org-matt-mullenweg-acf-fork-secure-custom-fields-wp-engine
+:hero-image: ../images/09_wordpress-dot-orgs-latest-move-involves-taking-control-of-a-wp-engine-plugin.jpg
+:xoxo-zone-lazerwalker-113297704893474421: https://xoxo.zone/@lazerwalker/113297704893474421
+
+
+
+
+
+== Source - {source}[theverge.com]
+
+image::{hero-image}[WordPress.org's latest move involves taking control of a WP Engine plugin]
+
+== Notes
+
+* This drama is getting very ugly
+* If you need to get a better understanding of the drama, check {xoxo-zone-lazerwalker-113297704893474421}[this post]

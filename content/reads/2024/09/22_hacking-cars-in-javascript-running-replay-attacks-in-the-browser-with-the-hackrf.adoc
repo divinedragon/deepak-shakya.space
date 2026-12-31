@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-09-22"
+slug: "hacking-cars-in-javascript-running-replay-attacks-in-the-browser-with-the-hackrf"
+title: "Hacking cars in JavaScript (Running replay attacks in the browser with the HackRF"
+description: "Hacking cars in JavaScript (Running replay attacks in the browser with the HackRF"
+tags: [ "programming", "developer", "code", "hacking", "javascript", "security" ]
+series: []
+images:
+  - "/reads/2024/09/images/22_hacking-cars-in-javascript-running-replay-attacks-in-the-browser-with-the-hackrf.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://charliegerard.dev/blog/replay-attacks-javascript-hackrf/
+:hero-image: ../images/22_hacking-cars-in-javascript-running-replay-attacks-in-the-browser-with-the-hackrf.jpg
+
+
+
+
+
+== Source - {source}[charliegerard.dev]
+
+image::{hero-image}[Hacking cars in JavaScript (Running replay attacks in the browser with the HackRF]
+
+== Notes
+
+* Showcases how vulnerable radio messages between electronic devices are.
+* And this is where it gets even more scarier
+
+> Even though this post is about cars specifically, this can be used to hack garage doors, remote lights, doorbells, some drones, theoretically anything that is remotely controlled by an RF receiver/transmitter.

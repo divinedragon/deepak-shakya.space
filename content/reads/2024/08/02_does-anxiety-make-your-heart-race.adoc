@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-08-02"
+slug: "does-anxiety-make-your-heart-race"
+title: "Does anxiety make your heart race?"
+description: "Does anxiety make your heart race?"
+tags: [ "science", "health", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/08/images/02_does-anxiety-make-your-heart-race.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://archive.ph/20240731094311/https://www.washingtonpost.com/wellness/2024/07/29/anxiety-high-heart-rate/
+:hero-image: ../images/02_does-anxiety-make-your-heart-race.jpg
+
+
+
+
+
+== Source - {source}[washingtonpost.com]
+
+image::{hero-image}[Does anxiety make your heart race?]
+
+== Notes
+
+* Option 1 - _The straw trick:_ Place a straw in your mouth and pinch the other end closed. Blow for about 15-20 seconds. If you don't have a straw, place your finger in your mouth and blow against it as if it were a straw. The technique is one example of a "Valsalva maneuver" - named after the Italian physician who discovered it.
+* Option 2 - _The diving reflex:_ Fill a bag with ice, hold your breath and place the bag on your face for 20-30 seconds - or as long as you can comfortably hold your breath. Make sure the coldest areas hit your eyes, sinuses and nose. If you don't have ice, use a bag of frozen vegetables, or fill a bowl with chilly water and immerse your face - it's just a little more messy that way.

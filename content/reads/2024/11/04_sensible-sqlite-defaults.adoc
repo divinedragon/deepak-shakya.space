@@ -1,0 +1,60 @@
+---
+type: "page"
+date: "2024-11-04"
+slug: "sensible-sqlite-defaults"
+title: "Sensible SQLite defaults"
+description: "Sensible SQLite defaults"
+tags: [ "sql", "sqlite", "databases", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/11/images/04_sensible-sqlite-defaults.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://briandouglas.ie/sqlite-defaults/
+:hero-image: ../images/04_sensible-sqlite-defaults.jpg
+
+
+
+
+
+== Source - {source}[briandouglas.ie]
+
+image::{hero-image}[Sensible SQLite defaults]
+
+== Notes
+
+* Pretty elaborate list
+
+[source,sql]
+----
+-- Set the journal mode to Write-Ahead Logging for concurrency
+PRAGMA journal_mode = WAL;
+
+-- Set synchronous mode to NORMAL for performance and data safety balance
+PRAGMA synchronous = NORMAL;
+
+-- Set busy timeout to 5 seconds to avoid "database is locked" errors
+PRAGMA busy_timeout = 5000;
+
+-- Set cache size to 20MB for faster data access
+PRAGMA cache_size = -20000;
+
+-- Enable foreign key constraint enforcement
+PRAGMA foreign_keys = ON;
+
+-- Enable auto vacuuming and set it to incremental mode for gradual space reclaiming
+PRAGMA auto_vacuum = INCREMENTAL;
+
+-- Store temporary tables and data in memory for better performance
+PRAGMA temp_store = MEMORY;
+
+-- Set the mmap_size to 2GB for faster read/write access using memory-mapped I/O
+PRAGMA mmap_size = 2147483648;
+
+-- Set the page size to 8KB for balanced memory usage and performance
+PRAGMA page_size = 8192;
+----

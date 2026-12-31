@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-09-26"
+slug: "the-38-coolest-neighborhoods-in-the-world"
+title: "The 38 coolest neighborhoods in the world"
+description: "The 38 coolest neighborhoods in the world"
+tags: [ "travel", "fun" ]
+series: []
+images:
+  - "/reads/2024/09/images/26_the-38-coolest-neighborhoods-in-the-world.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.timeout.com/travel/coolest-neighbourhoods-in-the-world
+:hero-image: ../images/26_the-38-coolest-neighborhoods-in-the-world.jpg
+
+
+
+
+
+== Source - {source}[timeout.com]
+
+image::{hero-image}[The 38 coolest neighborhoods in the world]
+
+== Notes
+
+* Top 5 in this list
+** Notre-Dame-du-Mont - Marseille, France
+** Mers Sultan - Casablanca, Morocco
+** Pererenan - Bali, Indonesia
+** Seongsu-dong - Seoul, South Korea
+** Kerns - Portland, USA
+* No Indian city in this list 😥

@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-09-03"
+slug: "detecting-ai-written-code-lessons-on-the-importance-of-data-quality"
+title: "Detecting AI-written code: lessons on the importance of data quality"
+description: "Detecting AI-written code: lessons on the importance of data quality"
+tags: [ "programming", "developer", "code", "ai", "llm" ]
+series: []
+images:
+  - "/reads/2024/09/images/03_detecting-ai-written-code-lessons-on-the-importance-of-data-quality.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://blog.scottlogic.com/2024/09/04/lessons-on-data-quality.html
+:hero-image: ../images/03_detecting-ai-written-code-lessons-on-the-importance-of-data-quality.jpg
+
+
+
+
+
+== Source - {source}[blog.scottlogic.com]
+
+image::{hero-image}[Detecting AI-written code: lessons on the importance of data quality]
+
+== Notes
+
+* Despite our promising earlier findings, our final results have lead us to the conclusion that Binoculars isn't a viable method for this task. Reliably detecting AI-written code has proven to be an intrinsically hard problem, and one which remains an open, but exciting research area.

@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2024-09-16"
+slug: "lesser-known-parts-of-python-standard-library"
+title: "Lesser known parts of Python standard library"
+description: "Lesser known parts of Python standard library"
+tags: [ "programming", "developer", "tips-and-tricks", "python" ]
+series: []
+images:
+  - "/reads/2024/09/images/16_lesser-known-parts-of-python-standard-library.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.trickster.dev/post/lesser-known-parts-of-python-standard-library/
+:hero-image: ../images/16_lesser-known-parts-of-python-standard-library.jpg
+:python-3-library-collections: https://docs.python.org/3/library/collections.html
+:python-3-library-contextlib: https://docs.python.org/3/library/contextlib.html
+:python-3-library-decimal: https://docs.python.org/3/library/decimal.html
+:python-3-library-fractions: https://docs.python.org/3/library/fractions.html
+:python-3-library-webbrowser: https://docs.python.org/3/library/webbrowser.html
+
+
+
+
+
+== Source - {source}[trickster.dev]
+
+image::{hero-image}[Lesser known parts of Python standard library]
+
+== Notes
+
+* {python-3-library-collections}[Collection and related classes] for more specific cases - Deque, Counter, ChainMap, OrderedDict, UserDict, UserList, UserString
+* `@contextmanager` from {python-3-library-contextlib}[`contextlib`] allows to use `with` keyword for your own functions
+* {python-3-library-decimal}[`decimal`] module for floating-point calculations in Python
+* {python-3-library-fractions}[`fractions`] module to work with fractions like you used in school
+* {python-3-library-webbrowser}[`webbrowser`] module to open Web Browser from inside your Python code

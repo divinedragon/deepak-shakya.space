@@ -1,0 +1,119 @@
+---
+type: "page"
+date: "2024-12-08"
+slug: "comparing-auth-providers"
+title: "Comparing Auth Providers"
+description: "Comparing Auth Providers"
+tags: [ "security", "auth" ]
+series: []
+images:
+  - "/reads/2024/12/images/08_comparing-auth-providers.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://blog.hyperknot.com/p/comparing-auth-providers
+:hero-image: ../images/08_comparing-auth-providers.jpg
+:clerk: https://clerk.dev/
+:ory-sh: https://www.ory.sh/
+:firebase-google: https://firebase.google.com/
+:supabase: https://supabase.com/
+:github-nextauthjs-next-auth: https://github.com/nextauthjs/next-auth
+:fusionauth: https://fusionauth.io/
+:zitadel: https://zitadel.com/
+:supertokens: https://supertokens.com/
+:auth0: https://auth0.com/
+:workos: https://workos.com/
+
+
+
+
+
+== Source - {source}[hyperknot.com]
+
+image::{hero-image}[Comparing Auth Providers]
+
+== Notes
+
+=== TL;DR
+
+After reviewing many options, I recommend the following:
+* If your project can afford the pricing of {clerk}[Clerk], go with them.
+* If not and you have backend / devops experience, choose {ory-sh}[Ory]. I'll write a guide for it in the next post.
+* Otherwise, choose {firebase-google}[Firebase]. Be aware though that the free version will probably be deprecated in the future.
+
+=== {supabase}[Supabase]
+[quote]
+____
+Red flag 1: No setting for session lifetime
+Red flag 2: Client-side unencrypted tokens
+Red flag 3: Inconsistent, undocumented behavior, no communication
+Red flag 4: Lack of care for Auth
+Red flag 100: No 2FA on their own platform
+____
+
+=== {github-nextauthjs-next-auth}[NextAuth.js / Auth.js]
+[quote]
+____
+I'm looking for a battle-tested auth solution developed and maintained by people who have a strong background in security. NextAuth.js didn't pass this test for me.
+____
+
+=== {clerk}[Clerk]
+[quote]
+____
+In my opinion, Clerk's Business plan is the nicest hosted auth solution if your business model fits their pricing. In my case it didn't, so I continued my journey.
+____
+
+=== {fusionauth}[FusionAuth]
+[quote]
+____
+All in all, FusionAuth is probably a workable solution, but it would require investing way more time compared to alternatives. In summary, I would be spending a lot of time on the wrong priorities just to be able to use a closed-source software. I prefer to look for alternatives.
+____
+
+=== {zitadel}[ZITADEL]
+[quote]
+____
+The architecture of ZITADEL is probably solid, and with enough time spent, I could probably figure out all the configuration issues. Their company was responsive, they always replied immediately on GitHub in a helpful and professional way.
+If they could add a native Next.js library as well as a detailed tutorial about how to get from zero to the clean login UI like they are advertising, it could even be a winner!
+____
+
+=== {firebase-google}[Firebase]
+[quote]
+____
+Even with all the limitations, Firebase is still one of the best choices today when it comes to Auth. The abandoned React library doesn't give a good feeling but the linked GitHub snippets work and you can get the first integration done super quickly.
+Later on, it might give you headaches if you want to sync user data to your own DB, but if you are happy to use their DB it can be a solid choice.
+____
+
+=== {supertokens}[SuperTokens]
+[quote]
+____
+I might be nitpicking here, as the setup is really simple and it works and the team was very quick to respond when I asked a question from them.
+It just doesn't give me a good feeling about how a codebase would look in the future if even the simplest possible example app looks like this. For example, in a classic, server-side rendered app (say Django or Rails), this would be 100% hidden from the developers (and also extremely well-tested by now). I understand that in a Next.js app, you have to see some of it, but this is just too much for my taste.
+All in all, I decided not to use SuperTokens even though I got it up and running in no time.
+____
+
+=== {ory-sh}[Ory]
+[quote]
+____
+I decided to stay with Ory because their team was very professional and I believe those issues will be addressed soon. In my opinion, the core service is very solid, just the integration parts are having some rough edges.
+____
+
+=== {auth0}[Auth0]
+[quote]
+____
+It's unreasonably expensive, yet is the standard solution for Enterprise companies.
+____
+
+=== /saves/website-keycloak[KeyCloak]
+[quote]
+____
+Open-source alternative, but even seasoned ops professionals are talking about configuring it like wartime stories.
+____
+
+=== {workos}[WorkOS]
+[quote]
+____
+if I understand correctly - is only providing Enterprise features, like SAML.
+____

@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-10-11"
+slug: "focus-on-decisions-not-tasks"
+title: "Focus on decisions, not tasks"
+description: "Focus on decisions, not tasks"
+tags: [ "productivity", "workplace", "culture", "communication" ]
+series: []
+images:
+  - "/reads/2024/10/images/11_focus-on-decisions-not-tasks.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://technicalwriting.dev/strategy/decisions.html
+:hero-image: ../images/11_focus-on-decisions-not-tasks.jpg
+
+
+
+
+
+== Source - {source}[technicalwriting.dev]
+
+image::{hero-image}[Focus on decisions, not tasks]
+
+== Notes
+
+[quote]
+____
+In technical communication, we don't talk much about decision support; we talk about task support... In many cases, the information people need to complete their tasks is not information on how to operate machines, but information to support their decision making... simply documenting the procedures is never enough... What I am talking about is documenting the context, letting users know what decisions they must make, making them aware of the consequences, and, as far as possible, leading them to resources and references that will assist them in deciding what to do.
+____
+
+* After reading this, I realize that at my level, I get approached so often for task support.

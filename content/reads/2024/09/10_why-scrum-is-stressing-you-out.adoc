@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-09-10"
+slug: "why-scrum-is-stressing-you-out"
+title: "Why Scrum is Stressing You Out"
+description: "Why Scrum is Stressing You Out"
+tags: [ "developer", "agile", "scrum" ]
+series: []
+images:
+  - "/reads/2024/09/images/10_why-scrum-is-stressing-you-out.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://rethinkingsoftware.substack.com/p/why-scrum-is-stressing-you-out
+:hero-image: ../images/10_why-scrum-is-stressing-you-out.jpg
+:substackcdn-image-fetch-w-1456-c-limit-f-webp-q-auto-good-fl: https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58c5a0eb-48e4-43b5-9f92-ca1350826a7f_1068x826.png
+
+
+
+
+
+== Source - {source}[rethinkingsoftware.substack.com]
+
+image::{hero-image}[Why Scrum is Stressing You Out]
+
+== Notes
+
+* With sprints, there are no breaks, little autonomy, and insufficient time to prepare. No wonder developers today seem more stressed!
+* The process is ill-suited to the nature of their work, and they are powerless to change it.
+* The only remedy is to restore autonomy and professionalism to software development. Let developers control both their craft and their process.
+* Treat them as respected peers, not replaceable cogs in a machine.
+* However, achieving these conditions will likely require grassroots efforts by engineers, either through building more ethical organizations or transitioning to freelance work.
+* Scrum-fall - Combination of Scrum and Waterfall (Worse of both worlds)
+
+image::{substackcdn-image-fetch-w-1456-c-limit-f-webp-q-auto-good-fl}[Scrum-fall]

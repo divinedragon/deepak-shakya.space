@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2025-11-05"
+slug: "which-claude-model-to-choose"
+title: "Which Claude Model to Choose"
+description: "How to choose which Claude model to use for a task, from fast and cheap Haiku to Opus for complex work and Fable for the most demanding tasks, plus tips on the Effort parameter."
+tags: [ "ai", "llm", "claude" ]
+series: []
+images:
+  - "/reads/2025/11/images/05_which-claude-model-to-choose.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model
+:effort-levels: https://platform.claude.com/docs/en/build-with-claude/effort#effort-levels
+:hero-image: ../images/05_which-claude-model-to-choose.jpg
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[Which Claude Model to Choose]
+
+== Notes
+
+How to choose which Claude Model to use:
+
+* Haiku (fast & cheap) - for simple tasks that your app does often or needs done quickly
+* Sonnet (fast) - for well-scoped tasks. A well-scoped task is small and clearly defined.
+* Opus (best for complex tasks) - It is slower, but if your tasks are a little abstract, Opus is best suited
+* Fable (slow and expensive) - for the most demanding tasks. These tasks need a lot of reasoning, and Claude might work on them for hours
+
+=== Tips
+
+* If you're not sure which model fits your task, start with Opus.
+* Sometimes, the response is good, but not perfect. In those cases, you might want to play around with the Effort parameter
+** Available options for {effort-levels}[Effort levels] - `low, medium, high, xhigh, max`
+** Start with `high` and adjust

@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-10-04"
+slug: "vs-code-stop-explorer-panel-jumping-with-file-in-editor"
+title: "VS Code - Stop Explorer panel jumping with File in Editor"
+description: "VS Code - Stop Explorer panel jumping with File in Editor"
+tags: [ "vs-code", "productivity", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/10/images/04_vs-code-stop-explorer-panel-jumping-with-file-in-editor.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://stackoverflow.com/a/41066250/979772
+:hero-image: ../images/04_vs-code-stop-explorer-panel-jumping-with-file-in-editor.jpg
+
+
+
+
+
+== Source - {source}[stackoverflow.com]
+
+image::{hero-image}[VS Code - Stop Explorer panel jumping with File in Editor]
+
+== Notes
+
+* I have been so annoyed with this, and I am glad I looked this up.
+* Also, edited the Accepted Answer to include `"explorer.autoReveal": "focusNoScroll"` which is a much better middle ground

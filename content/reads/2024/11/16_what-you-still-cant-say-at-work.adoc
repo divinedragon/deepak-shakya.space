@@ -1,0 +1,63 @@
+---
+type: "page"
+date: "2024-11-16"
+slug: "what-you-still-cant-say-at-work"
+title: "What You Still Can't Say at Work"
+description: "What You Still Can't Say at Work"
+tags: [ "workplace", "culture", "communication", "behavior", "leadership", "mentoring" ]
+series: []
+images:
+  - "/reads/2024/11/images/16_what-you-still-cant-say-at-work.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.sloanreview.mit.edu/article/what-you-still-cant-say-at-work/
+:hero-image: ../images/16_what-you-still-cant-say-at-work.jpg
+:dictionary-cambridge-dictionary-english-folly: https://dictionary.cambridge.org/dictionary/english/folly
+:wikipedia-wiki-original-position: https://en.wikipedia.org/wiki/Original_position
+
+
+
+
+
+== Source - {source}[sloanreview.mit.edu]
+
+image::{hero-image}[What You Still Can't Say at Work]
+
+== Notes
+
+=== Examples
+[quote]
+____
+"I'm not motivated to work harder or innovate when you and your bosses get most of the credit and all the bonus money."
+____
+
+[quote]
+____
+"Employee engagement is low because key leaders aren't trusted or respected and nothing serious gets done about that."
+____
+
+[quote]
+____
+"I can't make good decisions unless you and your bosses are more transparent with financial or strategic details."
+____
+
+[quote]
+____
+"I think we're growing and making enough money right now."
+____
+
+=== Why?
+
+[quote]
+____
+At most organizations - my own included - history and culture mean that certain statements draw negative knee-jerk reactions. And I fear that this is getting worse because we live in a world where language is weaponized to shut down serious discussion as soon as someone feels threatened. For example, in the U.S., all you have to do to shut down a serious discussion about some aspects of our capitalist system is to call the speaker a "socialist" or "communist." Conversation over. Deep rules kept intact.
+____
+
+=== To Drive Change
+* Discuss the undiscussables - There is no beating behind the bush
+* Fix the follies - Ask people to tell you about the organization's {dictionary-cambridge-dictionary-english-folly}[follies]
+* Explore the {wikipedia-wiki-original-position}["veil fails."] - You can tell whether something is fair by considering it from behind a "_veil of ignorance_" wherein you don't consider your status among the people affected

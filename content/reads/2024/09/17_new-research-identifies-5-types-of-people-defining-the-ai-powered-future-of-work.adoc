@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2024-09-17"
+slug: "new-research-identifies-5-types-of-people-defining-the-ai-powered-future-of-work"
+title: "New Research Identifies 5 Types of People Defining the AI-Powered Future of Work"
+description: "New Research Identifies 5 Types of People Defining the AI-Powered Future of Work"
+tags: [ "survey", "workplace", "ai" ]
+series: []
+images:
+  - "/reads/2024/09/images/17_new-research-identifies-5-types-of-people-defining-the-ai-powered-future-of-work.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.salesforce.com/news/stories/ai-personas-at-work/
+:hero-image: ../images/17_new-research-identifies-5-types-of-people-defining-the-ai-powered-future-of-work.jpg
+:salesforce-types-of-people-using-ai: /reads/2024/09/images/salesforce-types-of-people-using-ai.png
+
+
+
+
+
+== Source - {source}[salesforce.com]
+
+image::{hero-image}[New Research Identifies 5 Types of People Defining the AI-Powered Future of Work]
+
+== Notes
+
+image::{salesforce-types-of-people-using-ai}[Salesforce - Types of People using AI]
+
+* Personas
+** 🥰 The Maximalist (30%): Maximalists are using AI multiple times a week to improve their work and are shouting from the rooftops about it.
+** 🤫 The Underground (20%): Undergrounds are Maximalists in disguise, using AI often but hesitant to share with their colleagues that they are doing so.
+** 😎 The Rebel (19%): Rebels don't subscribe to the AI hype. They avoid using AI and consider it unfair when coworkers engage with these tools.
+** 🤩 The Superfan (16%): Superfans are excited and admire the advances made in AI, but aren't yet making the most use out of it at work.
+** 🧐 The Observer (16%): Observers have yet to integrate AI into their work. They are watching with interest and caution.
+* I am "The Underground". I use AI for very selective use cases where I know AI would help me be productive.

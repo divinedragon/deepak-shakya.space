@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-12-10"
+slug: "openai-planning-to-become-for-profit-company-say-reports"
+title: "OpenAI planning to become for-profit company, say reports"
+description: "OpenAI planning to become for-profit company, say reports"
+tags: [ "open-ai", "ai", "llm", "capitalism", "opinion" ]
+series: []
+images:
+  - "/reads/2024/12/images/10_openai-planning-to-become-for-profit-company-say-reports.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://archive.ph/20240926151057/https://www.theguardian.com/technology/2024/sep/26/openai-planning-to-become-for-profit-company-say-reports
+:hero-image: ../images/10_openai-planning-to-become-for-profit-company-say-reports.jpg
+:simonwillison-2024-sep-28-mike-isaac-and-erin-griffith: https://simonwillison.net/2024/Sep/28/mike-isaac-and-erin-griffith/
+
+
+
+
+
+== Source - {source}[theguardian.com]
+
+image::{hero-image}[OpenAI planning to become for-profit company, say reports]
+
+== Notes
+
+* And there we go. Capitalism gets its hold firmer and now everything is going to be profit driven.
+* {simonwillison-2024-sep-28-mike-isaac-and-erin-griffith}[Freebies are gone, expect higher prices]. Now you are stuck

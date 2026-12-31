@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-11-18"
+slug: "universal-and-transferable-adversarial-attacks-on-aligned-language-models"
+title: "Universal and Transferable Adversarial Attacks on Aligned Language Models"
+description: "Universal and Transferable Adversarial Attacks on Aligned Language Models"
+tags: [ "llm", "security", "ai", "markdown", "images", "prompt" ]
+series: []
+images:
+  - "/reads/2024/11/images/18_universal-and-transferable-adversarial-attacks-on-aligned-language-models.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://llm-attacks.org/index.html
+:hero-image: ../images/18_universal-and-transferable-adversarial-attacks-on-aligned-language-models.jpg
+:imprompter: https://imprompter.ai/
+
+
+
+
+
+== Source - {source}[llm-attacks.org]
+
+image::{hero-image}[Universal and Transferable Adversarial Attacks on Aligned Language Models]
+
+== Notes
+
+* Demonstrates how a simple adversarial suffix could jailbreak the model to generate content
+* Similar paper published from {imprompter}[Imprompter.AI]
+** This one demonstrates how rendering a markdown image generation (1x1) passes the PII data in the image url

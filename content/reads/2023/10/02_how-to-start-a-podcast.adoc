@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2023-10-02"
+slug: "how-to-start-a-podcast"
+title: "How to Start a Podcast"
+description: "How to Start a Podcast"
+tags: [ "podcast" ]
+series: []
+images:
+  - "/reads/2023/10/images/02_how-to-start-a-podcast.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://transistor.fm/how-to-start-a-podcast/
+:hero-image: ../images/02_how-to-start-a-podcast.jpg
+:booksurfcamps-news-how-waves-are-formed: https://www.booksurfcamps.com/news/how-waves-are-formed
+:mastodon-world-divinedragon-113302107864969539: https://mastodon.world/@divinedragon/113302107864969539
+:twodirtbags-about-octavia-drughi: https://twodirtbags.com/about-octavia-drughi/
+:trustandsafety-fun: https://trustandsafety.fun/
+
+
+
+
+
+== Source - {source}[transistor.fm]
+
+image::{hero-image}[How to Start a Podcast]
+
+== Notes
+
+* {source}[How to Start a Podcast]
+** Might come back to this guide if I ever decided to start my own podcast
+* {booksurfcamps-news-how-waves-are-formed}[How Waves are Formed]
+** Simply put, `waves transport energy` - Whether wind energy, energy from Volcanic eruptions or earthquakes
+** Had to {mastodon-world-divinedragon-113302107864969539}[post this quote]
+*** _Water transmits energy, and waves are the result of energy passing through water_ - {twodirtbags-about-octavia-drughi}[Octavia Drughi], {booksurfcamps-news-how-waves-are-formed}[Surf Camps]
+* {trustandsafety-fun}[How would you do if you are part of Trust and Safety Team - Try this Gate]

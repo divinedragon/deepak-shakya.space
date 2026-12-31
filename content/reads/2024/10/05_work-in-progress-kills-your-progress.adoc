@@ -1,0 +1,51 @@
+---
+type: "page"
+date: "2024-10-05"
+slug: "work-in-progress-kills-your-progress"
+title: "Work in progress kills your progress"
+description: "Work in progress kills your progress"
+tags: [ "productivity", "teams", "culture" ]
+series: []
+images:
+  - "/reads/2024/10/images/05_work-in-progress-kills-your-progress.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://swizec.com/blog/workinprogress-kills-your-progress/
+:hero-image: ../images/05_work-in-progress-kills-your-progress.jpg
+:wikipedia-wiki-prisoner-s-dilemma: https://en.wikipedia.org/wiki/Prisoner's_dilemma
+:youtu-be-mscphtii-km: https://youtu.be/mScpHTIi-kM?si=Imv6a9T7KCQEGZdd
+:veritasium: https://www.veritasium.com
+:swizec-assets-burndown-chart-when-you-work-in-parallel4fg3bi-mxdkmwyd: https://swizec.com/assets/Burndown-chart-when-you-work-in-parallel4fg3bi-MxdKmwYd.png
+:swizec-assets-burndown-chart-when-you-work-together3g3f25-dft6exsx-png: https://swizec.com/assets/Burndown-chart-when-you-work-together3g3f25-Dft6ExsX.png
+
+
+
+
+
+== Source - {source}[swizec.com]
+
+image::{hero-image}[Work in progress kills your progress]
+
+== Notes
+
+* Points out how things are better when people work together.
+* Pull Requests should take priority in the team, and often this is quite a neglected thing
+* This also links very closely to {wikipedia-wiki-prisoner-s-dilemma}[Prisoner's dilemma]
+** Co-operation and working together is much much better than trying.
+** A great {youtu-be-mscphtii-km}[video explanation] also comes from {veritasium}[Veritasium].
+
+=== Scenario 1: Team works as a group of soloists
+
+Burn-down chart looks similar to below:
+
+image::{swizec-assets-burndown-chart-when-you-work-in-parallel4fg3bi-mxdkmwyd}[When Team works as a group of soloists]
+
+=== Scenario 2: Team works as a team
+
+Burn-down chart looks similar to below:
+
+image::{swizec-assets-burndown-chart-when-you-work-together3g3f25-dft6exsx-png}[When Team works as a team]

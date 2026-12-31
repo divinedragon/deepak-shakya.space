@@ -1,0 +1,47 @@
+---
+type: "page"
+date: "2025-11-07"
+slug: "thinking-in-llms"
+title: "Thinking in LLMs"
+description: "Extended thinking lets LLM reason step by step before responding; when to use it, when to skip it, and controlling its depth with the effort parameter."
+tags: [ "ai", "llm" ]
+series: []
+images:
+  - "/reads/2025/11/images/07_thinking-in-llms.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/claude-platform-101/what-is-thinking
+:hero-image: ../images/07_thinking-in-llms.jpg
+:when-to-use-thinking: ../images/07_when-to-use-thinking.jpg
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[Thinking in LLMs]
+
+== Notes
+
+Extended thinking lets LLM reason step-by-step before producing a final response - it generates internal reasoning tokens (a *chain of thought*), then delivers the answer.
+
+=== When to use it
+
+Thinking helps with:
+
+* Math and multi-step logic
+* Code debugging
+* Regulatory analysis
+* Anything that involves trade-offs or comparing options
+
+image::{when-to-use-thinking}[When to use thinking]
+
+=== When to skip it
+
+* Skip it for simple classification, extraction, or boilerplate
+  ** for those tasks it just adds latency and cost without improving the results

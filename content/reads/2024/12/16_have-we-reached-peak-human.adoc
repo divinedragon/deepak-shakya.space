@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-12-16"
+slug: "have-we-reached-peak-human"
+title: "Have we reached Peak Human?"
+description: "Have we reached Peak Human?"
+tags: [ "developer", "ai", "llm" ]
+series: []
+images:
+  - "/reads/2024/12/images/16_have-we-reached-peak-human.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://medium.com/predict/have-we-reached-peak-human-d6b1c2d9c58a
+:hero-image: ../images/16_have-we-reached-peak-human.jpg
+:arxiv-abs-2311-00728: https://arxiv.org/abs/2311.00728
+:youtube-watch-v-j-yfsd8s9-e: https://www.youtube.com/watch?v=j_YfsD8s9-E
+
+
+
+
+
+== Source - {source}[medium.com]
+
+image::{hero-image}[Have we reached Peak Human?]
+
+== Notes
+
+* "I am passionate about pursuing {arxiv-abs-2311-00728}[Collective Super-intelligence] because it has the potential to greatly amplify humanity's cognitive abilities, and unlike a digital super-intelligence it is inherently instilled with human values, morals, sensibilities, and interests. Of course, this begs the question - _how long can we stay ahead of the purely digital AI systems?_ That depends on whether AI continues to advance at an accelerating pace or if we hit a plateau. Either way, amplifying our collective intelligence might help us maintain our edge long enough to figure out how to protect ourselves from being outmatched."
+* Detailed talk on {youtube-watch-v-j-yfsd8s9-e}[Collective Swarm Intelligence (CSI)]

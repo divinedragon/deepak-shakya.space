@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2025-01-11"
+slug: "the-anatomy-of-a-good-decision"
+title: "The Anatomy of a Good Decision"
+description: "The Anatomy of a Good Decision"
+tags: [ "philosophy", "decision-making", "life", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2025/01/images/11_the-anatomy-of-a-good-decision.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.markshrime.com/blog/anatomy
+:hero-image: ../images/11_the-anatomy-of-a-good-decision.jpg
+:images-squarespace-cdn-content-v1-62830249d4dc9077825d63b0: https://images.squarespace-cdn.com/content/v1/62830249d4dc9077825d63b0/1734363233584-UV6H6NRSJ5TC7NCTRXTG/Anatomy+Simple+WITH+NOTES+FINAL-2024-12-05-201126.png
+
+
+
+
+
+== Source - {source}[markshrime.com]
+
+image::{hero-image}[The Anatomy of a Good Decision]
+
+== Notes
+
+* This diagram provides the wonderful summary
+
+image::{images-squarespace-cdn-content-v1-62830249d4dc9077825d63b0}[Flowchart to help you making good decisions]

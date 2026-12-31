@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2024-10-23"
+slug: "googles-ai-thinks-i-left-a-gatorade-bottle-on-the-moon"
+title: "Google's AI thinks I left a Gatorade bottle on the moon"
+description: "Google's AI thinks I left a Gatorade bottle on the moon"
+tags: [ "google", "ai", "llm", "bots" ]
+series: []
+images:
+  - "/reads/2024/10/images/23_googles-ai-thinks-i-left-a-gatorade-bottle-on-the-moon.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://edwardbenson.com/2024/10/google-ai-thinks-i-left-gatorade-on-the-moon
+:hero-image: ../images/23_googles-ai-thinks-i-left-a-gatorade-bottle-on-the-moon.jpg
+:github-ai-robots-txt-ai-robots-txt: https://github.com/ai-robots-txt/ai.robots.txt
+:wikipedia-wiki-garbage-in-garbage-out: https://en.wikipedia.org/wiki/Garbage_in,_garbage_out
+
+
+
+
+
+== Source - {source}[edwardbenson.com]
+
+image::{hero-image}[Google's AI thinks I left a Gatorade bottle on the moon]
+
+== Notes
+
+* I recently put {github-ai-robots-txt-ai-robots-txt}[ai.robots.txt] on my blog so that AI Crawlers don't consider my articles for their data generation. Well, that does not stop them to crawling it anyway.
+* But, maybe purposefully generating content which is false for AI robots could be better way. {wikipedia-wiki-garbage-in-garbage-out}[Garbage In, Garbage Out] 😈
+* But, it is also disrespect to all developers who are working so hard to make this technology better. So, I hope AI crawlers respect content privacy.
+
+=== How to manipulate AI Bots 😈
+
+The attack vector is this:
+
+* First, acquire a web page that ranks highly for a particular term.
+* Next, plant an "AI Only" version of the content, hidden to humans, designed to bias how the AI thinks.
+
+Then, when the AI searches the web to assist with an answer, it won't just find lies, but weaponized lies: content designed specifically for LLM manipulation.

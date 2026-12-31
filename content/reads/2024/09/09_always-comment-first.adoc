@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-09-09"
+slug: "always-comment-first"
+title: "Always Comment First"
+description: "Always Comment First"
+tags: [ "programming", "developer", "code", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/09/images/09_always-comment-first.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://devhumor.com/media/alwayscommentfirst
+:hero-image: ../images/09_always-comment-first.jpg
+:devhumor-content-uploads-images-august2024-oldcode-jpeg: https://devhumor.com/content/uploads/images/August2024/oldCode.jpeg
+
+
+
+
+
+== Source - {source}[devhumor.com]
+
+image::{hero-image}[Always Comment First]
+
+== Notes
+
+image::{devhumor-content-uploads-images-august2024-oldcode-jpeg}[Always Comment First]
+
+Just today, I cleaned-up a code which I had commented out earlier despite knowing that the code is not referenced anywhere. I had left the code commented out just in case I needed to use it and do the clean-up at a later date (which was today).

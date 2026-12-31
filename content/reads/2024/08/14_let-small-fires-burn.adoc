@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2024-08-14"
+slug: "let-small-fires-burn"
+title: "Let small fires burn"
+description: "Let small fires burn"
+tags: [ "developer", "code", "opinion", "workplace" ]
+series: []
+images:
+  - "/reads/2024/08/images/14_let-small-fires-burn.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://swizec.com/blog/let-small-fires-burn/
+:hero-image: ../images/14_let-small-fires-burn.jpg
+:wikipedia-wiki-kent-beck: https://en.wikipedia.org/wiki/Kent_Beck
+
+
+
+
+
+== Source - {source}[swizec.com]
+
+image::{hero-image}[Let small fires burn]
+
+== Notes
+
+* It's a good guiding article. I get involved in too many things because I care, and then have too many things going in parallel
+* TL;DR
+** Avoid the little bugs - I kind of disagree to this. If the bug is straight-forward and takes at most 1 hour to fix, then just fix it and be done with it. Otherwise, too many tiny bugs keep piling up and they could affect your features as well
+** Prioritize for impact
+** Triage
+** Focus
+*** _It's okay to drop bugs as "not worth the effort" after you've invested a bunch of time. Better that than wasting even more time._
+** The Algorithm - /reads/make-it-work-make-it-right-make-it-fast/[Make it Work, Make it Right, Make it Fast] - {wikipedia-wiki-kent-beck}[Kent Beck]
+** Measure your impact

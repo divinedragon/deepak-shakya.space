@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-12-18"
+slug: "why-is-everyone-lying-about-llms"
+title: "Why is everyone LYING about LLMs?"
+description: "Why is everyone LYING about LLMs?"
+tags: [ "developer", "ai", "llm", "social-media" ]
+series: []
+images:
+  - "/reads/2024/12/images/18_why-is-everyone-lying-about-llms.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.youtube.com/watch?v=U_cSLPv34xk
+:hero-image: ../images/18_why-is-everyone-lying-about-llms.jpg
+
+
+
+
+
+== Source - {source}[youtube.com]
+
+image::{hero-image}[Why is everyone LYING about LLMs?]
+
+{{< yt video="U_cSLPv34xk" >}}
+
+== Notes
+
+* Exactly, my points all the way. People are just blatantly lying, because the other person in front either doesn't know the things, or is so much into the AI hype-train that they don't care checking the facts.

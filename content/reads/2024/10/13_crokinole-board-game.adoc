@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-10-13"
+slug: "crokinole-board-game"
+title: "crokinole - Board game"
+description: "crokinole - Board game"
+tags: [ "fun", "til", "games" ]
+series: []
+images:
+  - "/reads/2024/10/images/13_crokinole-board-game.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://pudding.cool/2024/10/crokinole/
+:hero-image: ../images/13_crokinole-board-game.jpg
+
+
+
+
+
+== Source - {source}[pudding.cool]
+
+image::{hero-image}[crokinole - Board game]
+
+== Notes
+
+* Very interesting board game. So many unique games which are so amazing to know.
+* The article is a very nice primer to the game
+
+++++
+<video src="https://pudding.cool/2024/10/crokinole/assets/videos/perfect.mp4" width="100%" controls autoplay loop>Your browser does not support playing this video!</video>
+++++

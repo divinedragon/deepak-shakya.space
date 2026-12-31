@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-22"
+slug: "the-disappearance-of-an-internet-domain"
+title: "The Disappearance of an Internet Domain"
+description: "The Disappearance of an Internet Domain"
+tags: [ "internet", "networks", "geo-politics" ]
+series: []
+images:
+  - "/reads/2024/10/images/22_the-disappearance-of-an-internet-domain.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://every.to/p/the-disappearance-of-an-internet-domain
+:hero-image: ../images/22_the-disappearance-of-an-internet-domain.jpg
+:wikipedia-wiki-top-level-domain: https://en.wikipedia.org/wiki/Top-level_domain
+
+
+
+
+
+== Source - {source}[every.to]
+
+image::{hero-image}[The Disappearance of an Internet Domain]
+
+== Notes
+
+* Never quite thought about 2 character Internet Domain (`.io, .me, .co` etc.), and I guess it might be worth to just avoid 2 or 3 character {wikipedia-wiki-top-level-domain}[Top Level Domains].
+* I personally don't think the existing `.io` domains will be cancelled right away.
+* Also, since `github.io` is quite a popular domain (probably the most popular one), Microsoft would have to worry, rather than me worrying about it.

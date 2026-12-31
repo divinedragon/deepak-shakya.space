@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-09-15"
+slug: "tax-the-rich"
+title: "Tax The Rich"
+description: "Tax The Rich"
+tags: [ "money", "capitalism" ]
+series: []
+images:
+  - "/reads/2024/09/images/15_tax-the-rich.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.tax-the-rich.eu/home#info
+:hero-image: ../images/15_tax-the-rich.jpg
+:youtube-watch-v-lhqctww3jb0: https://www.youtube.com/watch?v=LHqctWW3jB0
+:trevornoah-about: https://www.trevornoah.com/about/
+
+
+
+
+
+== Source - {source}[tax-the-rich.eu]
+
+image::{hero-image}[Tax The Rich]
+
+== Notes
+
+* Let's hope this initiative makes some in-roads in taxing the rich.
+* I always go back to {youtube-watch-v-lhqctww3jb0}[this video] from {trevornoah-about}[Trevor Noah] explaining how the rich people avoid paying taxing on stocks, but then can use them to buy pretty much everything.

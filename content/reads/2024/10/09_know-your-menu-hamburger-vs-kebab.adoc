@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2024-10-09"
+slug: "know-your-menu-hamburger-vs-kebab"
+title: "Know your menu: Hamburger vs. Kebab"
+description: "Know your menu: Hamburger vs. Kebab"
+tags: [ "design", "ui-ux", "programming" ]
+series: []
+images:
+  - "/reads/2024/10/images/09_know-your-menu-hamburger-vs-kebab.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://uxpickle.com/know-your-menu-hamburger-vs-kebab/
+:hero-image: ../images/09_know-your-menu-hamburger-vs-kebab.jpg
+:i-sstatic-osxno-png: https://i.sstatic.net/OsXnO.png
+
+
+
+
+
+== Source - {source}[uxpickle.com]
+
+image::{hero-image}[Know your menu: Hamburger vs. Kebab]
+
+== Notes
+
+=== TL;DR
+
+[quote]
+____
+When in doubt, always assume that the 3 dots, or kebab icon means menu. If you see the 3 lines or hamburger icon, it typically means a navigation drawer.
+____
+
+=== TIL
+
+There are a whole bunch more - Hot Dog, Fries, Cake. Below are all of them
+
+image::{i-sstatic-osxno-png}[Different Menu Types]

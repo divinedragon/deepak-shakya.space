@@ -1,0 +1,46 @@
+---
+type: "page"
+date: "2024-11-22"
+slug: "togs-paradox"
+title: "Tog's paradox"
+description: "Tog's paradox"
+tags: [ "software", "requirements", "features", "principles" ]
+series: []
+images:
+  - "/reads/2024/11/images/22_togs-paradox.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.votito.com/methods/togs-paradox/
+:hero-image: ../images/22_togs-paradox.jpg
+:asktog-columns-011complexity: https://www.asktog.com/columns/011complexity.html
+:votito-methods-togs-paradox-examples-of-togs-paradox: https://www.votito.com/methods/togs-paradox/#examples-of-togs-paradox
+
+
+
+
+
+== Source - {source}[votito.com]
+
+image::{hero-image}[Tog's paradox]
+
+== Notes
+
+=== Tog's Paradox
+* Tog's Paradox (also known as {asktog-columns-011complexity}[The Complexity Paradox] or Tog's Complexity Paradox) is an observation that products aiming to simplify a task for users tend to inspire new, more complex tasks.
+[quote]
+____
+[when] we reduce the complexity people experience in a given task, people will take on a more challenging task.
+- {asktog-columns-011complexity}[Bruce Tognazzini, The Complexity Paradox]
+____
+
+=== What does it signify
+* One of the key reasons for the symptom of requirements changing after delivery in enterprise software products, and for feature creep in consumer products.
+** Users demand new features
+** Users take additional responsibilities or shift focus areas as the time saved with delivered features, needs to be consumed somewhere
+* Explains why it's futile to try to completely nail down requirements for a software product, as the product itself will have an impact on the users, causing them to demand new functions.
+
+=== {votito-methods-togs-paradox-examples-of-togs-paradox}[Examples]

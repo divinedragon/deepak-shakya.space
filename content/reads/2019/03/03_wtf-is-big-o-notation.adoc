@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2019-03-03"
+slug: "wtf-is-big-o-notation"
+title: "WTF is Big O Notation?"
+description: "A practical explanation of Big O notation, with examples from Redis, loops, and database indexes."
+tags: [ "developer", "programming", "algorithms", "redis" ]
+series: []
+images:
+  - "/reads/2019/03/images/03_wtf-is-big-o-notation.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://bigmachine.io/2019/03/25/wtf-is-big-o-notation
+:hero-image: ../images/03_wtf-is-big-o-notation.jpg
+:wikipedia-wiki-big-o-notation: https://en.wikipedia.org/wiki/Big_O_notation
+
+
+
+
+
+== Source - {source}[bigmachine.io]
+
+image::{hero-image}[WTF is Big O Notation?]
+
+== Notes
+
+* A more practical based explanation for {wikipedia-wiki-big-o-notation}[Big O notation]
+* Querying a value using the Redis cache key is `O(1)`
+* Querying for a value in a List or a Set is `O(n)`
+* Rule of Thumb
+** if there's a loop, it's `O(n)`
+** if I have to use a loop within a loop, that's `O(n^2)`
+* Database indexes lookups are usually `O(log n)`
+** Iteratively split the dataset into smaller chunks and search the item until it is found

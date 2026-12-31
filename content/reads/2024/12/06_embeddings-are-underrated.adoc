@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-12-06"
+slug: "embeddings-are-underrated"
+title: "Embeddings are underrated"
+description: "Embeddings are underrated"
+tags: [ "ai", "llm", "embeddings", "programming", "python" ]
+series: []
+images:
+  - "/reads/2024/12/images/06_embeddings-are-underrated.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://technicalwriting.dev/data/embeddings.html
+:hero-image: ../images/06_embeddings-are-underrated.jpg
+:wikipedia-wiki-latent-space: https://en.wikipedia.org/wiki/Latent_space
+
+
+
+
+
+== Source - {source}[technicalwriting.dev]
+
+image::{hero-image}[Embeddings are underrated]
+
+== Notes
+
+* A detailed explainer for how embeddings work
+* The embeddings array represents the point in the n-dimensional space (also referred as a vector)
+* Since, each model generate the point in its own way (Gemini's text-embeddings-004 returns a array of 768 numbers, Voyage AI's voyage-3 model returns an array of 1024 numbers), you cannot use embeddings from different providers interchangeably.
+* Similar words are placed near to each other in the n-dimensional space
+* The concept of positioning items in a multi-dimensional space like this, where related items are clustered near each other, goes by the wonderful name of {wikipedia-wiki-latent-space}[latent space].
+* I kind of like the idea of providing content embeddings as part of well-known URIs. Allows sites (eg. documentation) to be used along with the LLM model of your choice.

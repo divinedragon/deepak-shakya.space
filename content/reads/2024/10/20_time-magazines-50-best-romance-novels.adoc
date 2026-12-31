@@ -1,0 +1,67 @@
+---
+type: "page"
+date: "2024-10-20"
+slug: "time-magazines-50-best-romance-novels"
+title: "Time Magazine's 50 Best Romance Novels"
+description: "Time Magazine's 50 Best Romance Novels"
+tags: [ "romance", "books" ]
+series: []
+images:
+  - "/reads/2024/10/images/20_time-magazines-50-best-romance-novels.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://time.com/collection/best-romance-books/
+:hero-image: ../images/20_time-magazines-50-best-romance-novels.jpg
+:wikipedia-wiki-the-twilight-saga-film-series: https://en.wikipedia.org/wiki/The_Twilight_Saga_(film_series)
+:wikipedia-wiki-kristen-stewart: https://en.wikipedia.org/wiki/Kristen_Stewart
+:wikipedia-wiki-robert-pattinson: https://en.wikipedia.org/wiki/Robert_Pattinson
+:amzn-to-3yppjde: https://amzn.to/3YpPjde
+:wikipedia-wiki-frances-burney: https://en.wikipedia.org/wiki/Frances_Burney
+:amzn-to-3unpvst: https://amzn.to/3UNPvST
+:wikipedia-wiki-jane-austen: https://en.wikipedia.org/wiki/Jane_Austen
+:amzn-to-3unvygb: https://amzn.to/3UnVygB
+:wikipedia-wiki-georgette-heyer: https://en.wikipedia.org/wiki/Georgette_Heyer
+:amzn-to-3aiwosr: https://amzn.to/3AiwosR
+:wikipedia-wiki-patricia-highsmith: https://en.wikipedia.org/wiki/Patricia_Highsmith
+:amzn-to-3uqlgcv: https://amzn.to/3UqLGCV
+:wikipedia-wiki-loretta-chase: https://en.wikipedia.org/wiki/Loretta_Chase
+:amzn-to-4f5p1up: https://amzn.to/4f5p1UP
+:wikipedia-wiki-beverly-jenkins: https://en.wikipedia.org/wiki/Beverly_Jenkins
+:amzn-to-3ne5v5t: https://amzn.to/3NE5v5T
+:wikipedia-wiki-marc-levy: https://en.wikipedia.org/wiki/Marc_Levy
+:amzn-to-3ymvvcn: https://amzn.to/3YmVVcn
+:wikipedia-wiki-nora-roberts: https://en.wikipedia.org/wiki/Nora_Roberts
+:amzn-to-4hxwqo2: https://amzn.to/4hxwQo2
+:wikipedia-wiki-julia-quinn: https://en.wikipedia.org/wiki/Julia_Quinn
+:amzn-to-4hxwxqu: https://amzn.to/4hxwXQu
+:wikipedia-wiki-stephenie-meyer: https://en.wikipedia.org/wiki/Stephenie_Meyer
+
+
+
+
+
+== Source - {source}[time.com]
+
+image::{hero-image}[Time Magazine's 50 Best Romance Novels]
+
+== Notes
+
+* Haven't read a single one of them 😅
+* Have watched {wikipedia-wiki-the-twilight-saga-film-series}[Twilight saga] thought because it was so popular in late 2000s and popularity of {wikipedia-wiki-kristen-stewart}[Kristen Stewart] and {wikipedia-wiki-robert-pattinson}[Robert Pattinson]
+
+=== Top 10
+
+* 1. {amzn-to-3yppjde}[Cecilia] by {wikipedia-wiki-frances-burney}[Frances Burney]
+* 2. {amzn-to-3unpvst}[Pride and Prejudice] by {wikipedia-wiki-jane-austen}[Jane Austen]
+* 3. {amzn-to-3unvygb}[Friday's Child] by {wikipedia-wiki-georgette-heyer}[Georgette Heyer]
+* 4. {amzn-to-3aiwosr}[The Price of Salt] by {wikipedia-wiki-patricia-highsmith}[Claire Morgan]
+* 5. {amzn-to-3uqlgcv}[Lord of Scoundrels] by {wikipedia-wiki-loretta-chase}[Loretta Chase]
+* 6. {amzn-to-4f5p1up}[Indigo] by {wikipedia-wiki-beverly-jenkins}[Beverly Jenkins]
+* 7. {amzn-to-3ne5v5t}[If Only It Were True] by {wikipedia-wiki-marc-levy}[Marc Levy]
+* 8. {amzn-to-3ymvvcn}[Jewels of the Sun] by {wikipedia-wiki-nora-roberts}[Nora Roberts]
+* 9. {amzn-to-4hxwqo2}[The Viscount Who Loved Me] by {wikipedia-wiki-julia-quinn}[Julia Quinn]
+* 10. {amzn-to-4hxwxqu}[Twilight] by {wikipedia-wiki-stephenie-meyer}[Stephenie Meyer]

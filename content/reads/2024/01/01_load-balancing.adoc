@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-01-01"
+slug: "load-balancing"
+title: "Load Balancing"
+description: "Load Balancing"
+tags: [ "computer-science" ]
+series: []
+images:
+  - "/reads/2024/01/images/01_load-balancing.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://samwho.dev/load-balancing/
+:hero-image: ../images/01_load-balancing.jpg
+:wikipedia-wiki-load-balancing-computing: https://en.wikipedia.org/wiki/Load_balancing_(computing)
+
+
+
+
+
+== Source - {source}[samwho.dev]
+
+image::{hero-image}[Load Balancing]
+
+== Notes
+
+* {source}[Load Balancing]
+** A visual explanation and everything related to {wikipedia-wiki-load-balancing-computing}[Load Balancers]

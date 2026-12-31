@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-11-17"
+slug: "standing-desks-do-not-reduce-risk-of-stroke-and-heart-failure-study-suggests"
+title: "Standing desks do not reduce risk of stroke and heart failure, study suggests"
+description: "Standing desks do not reduce risk of stroke and heart failure, study suggests"
+tags: [ "health", "productivity", "home-office", "workplace" ]
+series: []
+images:
+  - "/reads/2024/11/images/17_standing-desks-do-not-reduce-risk-of-stroke-and-heart-failure-study-suggests.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.theguardian.com/society/2024/oct/16/standing-desks-may-be-bad-for-your-health-study-suggests
+:hero-image: ../images/17_standing-desks-do-not-reduce-risk-of-stroke-and-heart-failure-study-suggests.jpg
+:christophtrappe-how-to-use-a-small-under-desk-treadmill: https://www.christophtrappe.com/how-to-use-a-small-under-desk-treadmill/
+
+
+
+
+
+== Source - {source}[theguardian.com]
+
+image::{hero-image}[Standing desks do not reduce risk of stroke and heart failure, study suggests]
+
+== Notes
+
+* I had my doubts about standing desks earlier, and now science backs it
+* You need to have a {christophtrappe-how-to-use-a-small-under-desk-treadmill}[treadmill under your desk] if you are not doing any other physical activity

@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2025-11-04"
+slug: "personal-ai-policy"
+title: "Build a Personal AI policy"
+description: "Guidance on what to include in your personal AI policy"
+tags: [ "ai", "llm", "prompting" ]
+series: []
+images:
+  - "/reads/2025/11/images/04_personal-ai-policy.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion
+:hero-image: ../images/04_personal-ai-policy.jpg
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[Build a Personal AI policy]
+
+== Notes
+
+With the help of any LLM, create your own guidelines for responsible and ethical AI collaboration in your personal and professional contexts:
+
+* Create clear standards for when and how you'll work with AI in different contexts
+* Establish boundaries for sensitive or confidential information
+* Define how you'll maintain quality control for AI-assisted work
+* Identify ethical issues most relevant to your field or activities
+* Develop decision-making criteria for addressing ethical dilemmas
+* Consider the perspectives of different people who might be affected by your AI interactions
+* Determine how you'll disclose AI collaboration in different contexts
+* Create templates for attribution and transparency statements
+* Establish criteria for when more detailed disclosure is appropriate

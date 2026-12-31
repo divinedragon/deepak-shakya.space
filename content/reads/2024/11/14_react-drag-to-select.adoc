@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-11-14"
+slug: "react-drag-to-select"
+title: "React - Drag to Select"
+description: "React - Drag to Select"
+tags: [ "programming", "node.js", "react" ]
+series: []
+images:
+  - "/reads/2024/11/images/14_react-drag-to-select.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.joshuawootonn.com/react-drag-to-select
+:hero-image: ../images/14_react-drag-to-select.jpg
+
+
+
+
+
+== Source - {source}[joshuawootonn.com]
+
+image::{hero-image}[React - Drag to Select]
+
+== Notes
+
+* Setting the code aside, the article shows how a simple problem/idea develops from the initial code, all the way to the final solution, and all various considerations on the way
+* How the thought process and considerations, gets incorporated into the code gradually

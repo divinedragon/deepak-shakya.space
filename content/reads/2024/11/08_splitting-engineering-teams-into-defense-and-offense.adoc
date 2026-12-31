@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-11-08"
+slug: "splitting-engineering-teams-into-defense-and-offense"
+title: "Splitting engineering teams into defense and offense"
+description: "Splitting engineering teams into defense and offense"
+tags: [ "workplace", "team", "culture" ]
+series: []
+images:
+  - "/reads/2024/11/images/08_splitting-engineering-teams-into-defense-and-offense.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.greptile.com/blog/how-we-engineer
+:hero-image: ../images/08_splitting-engineering-teams-into-defense-and-offense.jpg
+
+
+
+
+
+== Source - {source}[greptile.com]
+
+image::{hero-image}[Splitting engineering teams into defense and offense]
+
+== Notes
+
+* It isn't quite a new concept. Support teams and Feature teams are along the same lines
+* The one problem with Support teams is Companies don't quite spend enough on Support engineers. Also, engineers should rotate in support and feature teams. Engineers get a lot better understanding of the product is used, however, I see a lot of Engineers these days not quite open for such kind of support engagement.
+* This depiction of impact on developer productivity due to an interruption is quite accurate
+
+++++
+<img src="https://www.greptile.com/blog/how-we-engineer/5-min.webp" alt="Depiction of how productivity is impacted when a developer is interrupted" class="image-center" width="80%" />
+++++

@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-10-28"
+slug: "vs-code-allow-to-change-the-font-size-and-font-of-the-workbench"
+title: "VS Code - Allow to change the font size and font of the workbench"
+description: "VS Code - Allow to change the font size and font of the workbench"
+tags: [ "vs-code", "programming", "features" ]
+series: []
+images:
+  - "/reads/2024/10/images/28_vs-code-allow-to-change-the-font-size-and-font-of-the-workbench.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://github.com/microsoft/vscode/issues/519
+:hero-image: ../images/28_vs-code-allow-to-change-the-font-size-and-font-of-the-workbench.jpg
+:github-slifty: https://github.com/slifty
+:github-microsoft-vscode-issues-519-issuecomment-2419623842: https://github.com/microsoft/vscode/issues/519#issuecomment-2419623842
+
+
+
+
+
+== Source - {source}[github.com]
+
+image::{hero-image}[VS Code - Allow to change the font size and font of the workbench]
+
+== Notes
+
+* It's been almost a decade since this feature is requested and changing fonts for the entire workbench is still not supported 😒
+* It's also amazing to see so many like-minded developers
+* {github-slifty}[Daniel Shultz] summarizes this issue neatly in {github-microsoft-vscode-issues-519-issuecomment-2419623842}[this comment]
+
+++++
+<img src="/reads/2024/10/images/vscode-oldest-open-issue-comment.png" class="image-center" />
+++++

@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-08-16"
+slug: "micro-frontends-should-be-your-last-resort"
+title: "Micro-frontends should be your last resort"
+description: "Micro-frontends should be your last resort"
+tags: [ "developer", "code", "system-design" ]
+series: []
+images:
+  - "/reads/2024/08/images/16_micro-frontends-should-be-your-last-resort.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.breck-mckye.com/blog/2023/05/Microfrontends-should-be-your-last-resort/
+:hero-image: ../images/16_micro-frontends-should-be-your-last-resort.jpg
+
+
+
+
+
+== Source - {source}[breck-mckye.com]
+
+image::{hero-image}[Micro-frontends should be your last resort]
+
+== Notes
+
+* Overheads
+** Awkward versioning (Fragment A needs old version X, while Fragment B needs uses newer version Y)
+** Any refactoring which involves dependent teams makes it more complex than it would have been a monolith
+** Lack of visibility to End-to-End understanding - Not a very scalable developer experience

@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2025-11-02"
+slug: "humans-vs-llms"
+title: "Humans vs LLMs"
+description: "What humans provide (critical thinking, judgement, creativity, and ethical oversight) versus what AI provides (speed, scale, pattern recognition, and processing abilities)."
+tags: [ "ai", "llm" ]
+series: []
+images:
+  - "/reads/2025/11/images/02_humans-vs-llms.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/claude-101
+:hero-image: ../images/02_humans-vs-llms.jpg
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[Humans vs LLMs]
+
+== Notes
+
+=== Humans Provide
+
+* Critical Thinking
+* Judgement
+* Creativity
+* Ethical Oversight
+
+=== AI Provides
+
+* Speed
+* Scale
+* Pattern Recognition
+* Processing Abilities

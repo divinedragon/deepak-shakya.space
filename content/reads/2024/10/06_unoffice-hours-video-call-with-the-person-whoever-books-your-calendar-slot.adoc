@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-10-06"
+slug: "unoffice-hours-video-call-with-the-person-whoever-books-your-calendar-slot"
+title: "Unoffice hours - Video call with the person whoever books your calendar slot"
+description: "Unoffice hours - Video call with the person whoever books your calendar slot"
+tags: [ "idea" ]
+series: []
+images:
+  - "/reads/2024/10/images/06_unoffice-hours-video-call-with-the-person-whoever-books-your-calendar-slot.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://interconnected.org/home/2020/09/24/unoffice_hours
+:hero-image: ../images/06_unoffice-hours-video-call-with-the-person-whoever-books-your-calendar-slot.jpg
+
+
+
+
+
+== Source - {source}[interconnected.org]
+
+image::{hero-image}[Unoffice hours - Video call with the person whoever books your calendar slot]
+
+== Notes
+
+* A little bit concerned over Privacy, but in general, could be quite nice to talk to people with whom you just have text conversations on the internet

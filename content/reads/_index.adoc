@@ -1,0 +1,36 @@
+---
+type: "section"
+title: "/reads"
+date: "2020-01-01"
+description: "A curated blogroll of everything I felt worth reading and watching on the web"
+tags: []
+series: []
+images: []
+audio: []
+videos: []
+weight: 3
+---
+
+
+
+:hero-image: hero-image-section-reads.jpg
+:indie-web-blog: https://indieweb.org/blogroll
+
+
+
+
+
+image::{hero-image}[Deepak Shakya - Reads Section]
+
+Welcome to my digital bookshelf. This is a curated collection of articles, social media posts, youtube videos, or any other digital links, that I found inspirational, insightful, or just something interesting.
+
+This section follows the concept of {indie-web-blogroll}[/blogroll]. I found them useful, and hopefully, you too find them interesting.
+
+Image generated with Google Gemini using the following prompt.
+
+[source, md]
+----
+I have a section on my person website called reads. This follows the same concept as https://indieweb.org/blogroll. Create an image as an abstract concept which resembles the same concept. Use a modern and futuristic theme. There should not be any text in the image.
+
+A futuristic digital knowledge network visualization. A central wireframe dodecahedral globe holds a glowing multi-colored star-gem and labels like 'STRUCTURED KNOWLEDGE', 'SEMANTIC WEB', 'DATA STRUCTURES'. Intricate cyan-to-orange lines branch out to floating, illuminated digital books, some with smaller gems. Complex digital cityscape background. Cyan vs. orange lighting. Numerous small floating geometric shapes.
+----

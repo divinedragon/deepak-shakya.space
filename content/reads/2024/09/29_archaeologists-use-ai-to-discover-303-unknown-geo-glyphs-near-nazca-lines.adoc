@@ -1,0 +1,30 @@
+---
+type: "page"
+date: "2024-09-29"
+slug: "archaeologists-use-ai-to-discover-303-unknown-geo-glyphs-near-nazca-lines"
+title: "Archaeologists use AI to discover 303 unknown geo-glyphs near Nazca Lines"
+description: "Archaeologists use AI to discover 303 unknown geo-glyphs near Nazca Lines"
+tags: [ "science", "ai", "llm", "nature" ]
+series: []
+images:
+  - "/reads/2024/09/images/29_archaeologists-use-ai-to-discover-303-unknown-geo-glyphs-near-nazca-lines.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.theguardian.com/world/2024/sep/26/nazca-lines-peru-new-geoglyphs
+:hero-image: ../images/29_archaeologists-use-ai-to-discover-303-unknown-geo-glyphs-near-nazca-lines.jpg
+
+
+
+
+
+== Source - {source}[theguardian.com]
+
+image::{hero-image}[Archaeologists use AI to discover 303 unknown geo-glyphs near Nazca Lines]
+
+== Notes
+
+* I earlier read a /reads/african-elephants-address-one-another-with-name-like-calls/[similar article] back in Aug-2024, and every-time, I feel the same - That's the right uses for AI.

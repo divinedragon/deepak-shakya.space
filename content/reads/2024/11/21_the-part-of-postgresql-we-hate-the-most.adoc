@@ -1,0 +1,62 @@
+---
+type: "page"
+date: "2024-11-21"
+slug: "the-part-of-postgresql-we-hate-the-most"
+title: "The Part of PostgreSQL We Hate the Most via"
+description: "The Part of PostgreSQL We Hate the Most via"
+tags: [ "postgres", "performance", "databases", "sql", "indexing" ]
+series: []
+images:
+  - "/reads/2024/11/images/21_the-part-of-postgresql-we-hate-the-most.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.cs.cmu.edu/~pavlo/blog/2023/04/the-part-of-postgresql-we-hate-the-most.html
+:hero-image: ../images/21_the-part-of-postgresql-we-hate-the-most.jpg
+:postgresql-docs-current-storage-page-layout-storage-tuple-layout: https://www.postgresql.org/docs/current/storage-page-layout.html#STORAGE-TUPLE-LAYOUT
+:postgresql-docs-current-sql-vacuum-text-vacuum-full-rewrites-the: https://www.postgresql.org/docs/current/sql-vacuum.html#:~:text=VACUUM%20FULL%20rewrites%20the%20entire,while%20it%20is%20being%20processed.
+:postgresql-docs-15-runtime-config-autovacuum-guc-autovacuum-vacuum: https://www.postgresql.org/docs/15/runtime-config-autovacuum.html#GUC-AUTOVACUUM-VACUUM-SCALE-FACTOR
+
+
+
+
+
+== Source - {source}[cs.cmu.edu]
+
+image::{hero-image}[The Part of PostgreSQL We Hate the Most via]
+
+== Notes
+
+=== Multi-Versioned Storage
+* Usage of Old to New approach
+** While updating new rows, Postgres uses Old Row to New row (O2N) list as compared to New Row to Old (N2O).
+** Most databases (Oracle, MySQL, etc.) today use N2O
+** O2N - Avoids updating the indexes, but retrieving of the latest row has overhead (traversal to the new row via following the oldest point and all intermediate rows in between). Retrieval is done more often as compared to updating the indexes.
+
+=== Storing {postgresql-docs-current-storage-page-layout-storage-tuple-layout}[tuple id] along with index for each version
+* This provides direct access to the updated row, but adds overhead on index to maintain every new version.
+* To avoid multiple index entries,
+** Postgres tries to create a new copy of the row in the same page (block)
+
+=== Version Vacuum
+* Since, there are long chains of versions which are not "live", Postgres performs regular autovacuum to clean up the index entries and reclaim deleted rows.
+
+=== Why this approach is problematic (O2N)
+* Version Copying
+** Massive data duplication (since it creates a new row if you update a single column or all columns) - Resulting in slower queries and higher cloud costs
+* Table bloat
+** If you have high writes, then autovacuum could take time to catch-up. Since, the deleted rows still exists, they continue to take space and make your queries slow
+** The autovacuum only removes dead tuples and relocates live tuples within each page, but it does not reclaim empty pages from the disk.
+** To reclaim storage, you need {postgresql-docs-current-sql-vacuum-text-vacuum-full-rewrites-the}[`VACUUM FULL`] which will re-write the table pages
+*** This operation is very heavy and not recommended to be run on Production systems
+*** Large tables can take a long time for a full vacuum.
+* Secondary Index Maintenance
+** All indexes whose updated row gets allocated to a new page, will have additional entry pointing to this new row.
+*** Eg. if you have a column which is part of 5 indexes, and this column is updated and the corresponding new row gets allocated on a new page, Postgres will add 5 new record entries in the index tables.
+* Vacuum Management
+** Default {postgresql-docs-15-runtime-config-autovacuum-guc-autovacuum-vacuum}[`autovacuum_vacuum_scale_factor`] set to 20%. Means, if you have 100 Million rows, autovacuum does not kick-in unless 20 Million rows are updated
+** autovacuum may get blocked by long-running transactions, which could result in even more dead tuples
+** Recommendation - After long-running transactions (eg. bulk updates), perform autovacuum right away

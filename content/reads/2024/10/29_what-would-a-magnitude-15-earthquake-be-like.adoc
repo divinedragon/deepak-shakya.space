@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-10-29"
+slug: "what-would-a-magnitude-15-earthquake-be-like"
+title: "What would a magnitude 15 earthquake be like?"
+description: "What would a magnitude 15 earthquake be like?"
+tags: [ "science", "facts", "fun" ]
+series: []
+images:
+  - "/reads/2024/10/images/29_what-would-a-magnitude-15-earthquake-be-like.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://youtu.be/e3uk7jU3RHo?si=SbwHlBPcVPgF5Icu
+:hero-image: ../images/29_what-would-a-magnitude-15-earthquake-be-like.jpg
+:mastodon-world-deck-divinedragon-113302591171580363: https://mastodon.world/deck/@divinedragon/113302591171580363
+:wikipedia-wiki-moment-magnitude-scale: https://en.wikipedia.org/wiki/Moment_magnitude_scale
+
+
+
+
+
+== Source - {source}[xkcd's What If?]
+
+image::{hero-image}[What would a magnitude 15 earthquake be like?]
+
+{{< yt video="e3uk7jU3RHo" >}}
+
+== Notes
+
+* I {mastodon-world-deck-divinedragon-113302591171580363}[posted my thoughts] about this as well
+* It's amazing to know that a Magnitude 25 level earthquake might cause the Sun to explode. My guess without this knowledge would have been probably 100 or more.
+* Its also funny that this scale goes in negative direction. Me pressing keys on my mechanical keyboard is probably a Magnitude -2 on {wikipedia-wiki-moment-magnitude-scale}[Moment Magnitude Scale], which usually is Magnitude -5 on regular keyboards. I can really relate to pain of my coworkers 😁

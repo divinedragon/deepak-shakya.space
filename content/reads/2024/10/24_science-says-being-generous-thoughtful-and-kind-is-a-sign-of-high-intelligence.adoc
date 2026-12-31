@@ -1,0 +1,50 @@
+---
+type: "page"
+date: "2024-10-24"
+slug: "science-says-being-generous-thoughtful-and-kind-is-a-sign-of-high-intelligence"
+title: "Science Says Being Generous, Thoughtful, and Kind Is a Sign of High Intelligence"
+description: "Science Says Being Generous, Thoughtful, and Kind Is a Sign of High Intelligence"
+tags: [ "philosophy", "science", "society" ]
+series: []
+images:
+  - "/reads/2024/10/images/24_science-says-being-generous-thoughtful-and-kind-is-a-sign-of-high-intelligence.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.inc.com/jeff-haden/science-says-being-generous-thoughtful-and-kind-is-a-sign-of-high-intelligence-organizational-psychologist-adam-grant-agrees/90985740
+:hero-image: ../images/24_science-says-being-generous-thoughtful-and-kind-is-a-sign-of-high-intelligence.jpg
+
+
+
+
+
+== Source - {source}[inc.com]
+
+image::{hero-image}[Science Says Being Generous, Thoughtful, and Kind Is a Sign of High Intelligence]
+
+== Notes
+
+* If only, people at the top of the money hierarchies, can be generous enough to make things better. We can only hope.
+
+[quote]
+____
+Generosity isn't just a sign of virtue. It's also a mark of intelligence.
+____
+
+[quote]
+____
+Data: people with high IQs have more unselfish values, give more to charity, and negotiate better deals for others. They prioritize the long-term collective good over short-term self-interest.
+____
+
+[quote]
+____
+It's smarter to be a giver than a taker.
+____
+
+[quote]
+____
+when "success" is a sprint, givers will often finish last. But when success is a marathon, givers often finish first.
+____

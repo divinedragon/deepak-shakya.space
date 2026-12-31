@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2024-10-30"
+slug: "exploring-typst-a-new-typesetting-system-similar-to-latex"
+title: "Exploring Typst, a new typesetting system similar to LaTeX"
+description: "Exploring Typst, a new typesetting system similar to LaTeX"
+tags: [ "markdown", "latex" ]
+series: []
+images:
+  - "/reads/2024/10/images/30_exploring-typst-a-new-typesetting-system-similar-to-latex.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://blog.jreyesr.com/posts/typst/
+:hero-image: ../images/30_exploring-typst-a-new-typesetting-system-similar-to-latex.jpg
+:latex-project: https://www.latex-project.org/
+:github-typst-typst: https://github.com/typst/typst
+:user-images-githubusercontent-17899797-228031796-ced0e452-fcee-4ae9: https://user-images.githubusercontent.com/17899797/228031796-ced0e452-fcee-4ae9-92da-b9287764ff25.png
+
+
+
+
+
+== Source - {source}[blog.jreyesr.com]
+
+image::{hero-image}[Exploring Typst, a new typesetting system similar to LaTeX]
+
+== Notes
+
+* Whenever I have used {latex-project}[LaTeX] earlier, I always felt glad that I don't have it use it often
+* With {github-typst-typst}[Typst], I can totally see myself using it more often
+** I am tempted to use if for /Resume-DeepakShakya.pdf[my Resume] now 😁. I need to hold my excitement for now.
+* Also, a very detailed comparison with LaTeX which clearly shows why {github-typst-typst}[Typst] is better for beginners like me venturing into LaTeX world.
+* /saves/repository-typst/[Saved Typst]
+
+image::{user-images-githubusercontent-17899797-228031796-ced0e452-fcee-4ae9}[Typst Demo]

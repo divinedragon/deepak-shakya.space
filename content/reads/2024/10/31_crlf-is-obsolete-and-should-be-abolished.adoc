@@ -1,0 +1,35 @@
+---
+type: "page"
+date: "2024-10-31"
+slug: "crlf-is-obsolete-and-should-be-abolished"
+title: "CRLF Is Obsolete And Should Be Abolished"
+description: "CRLF Is Obsolete And Should Be Abolished"
+tags: [ "decisions", "xkcd" ]
+series: []
+images:
+  - "/reads/2024/10/images/31_crlf-is-obsolete-and-should-be-abolished.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://fossil-scm.org/home/ext/crlf-harmful.md
+:hero-image: ../images/31_crlf-is-obsolete-and-should-be-abolished.jpg
+:xkcd-2730: https://xkcd.com/2730/
+:imgs-xkcd-comics-code-lifespan-2x-png: https://imgs.xkcd.com/comics/code_lifespan_2x.png
+
+
+
+
+
+== Source - {source}[fossil-scm.org]
+
+image::{hero-image}[CRLF Is Obsolete And Should Be Abolished]
+
+== Notes
+
+* Re-iterates the point that people should chose things wisely, because sometimes they just stick around, far more than intended
+* Here is a {xkcd-2730}[relevant XKCD comic]
+
+image::{imgs-xkcd-comics-code-lifespan-2x-png}[XKCD Comic]

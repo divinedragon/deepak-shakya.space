@@ -1,0 +1,85 @@
+---
+type: "page"
+date: "2025-11-06"
+slug: "stop-response-codes-in-claude"
+title: "Stop Reasons in Claude"
+description: "Reference table of Claude API stop reasons: when each occurs and what to do about it."
+tags: [ "ai", "llm", "claude", "api" ]
+series: []
+images:
+  - "/reads/2025/11/images/06_stop-response-codes-in-claude.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#quick-reference
+:hero-image: ../images/06_stop-response-codes-in-claude.jpg
+:end-turn: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#end-turn
+:async-continue: https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async#continue-after-claude-ends-its-tur
+:max-tokens: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#max-token
+:ensuring-complete: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#ensuring-complete-response
+:stop-sequence: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#stop-sequenc
+:tool-use: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#tool-us
+:pause-turn: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#pause-tur
+:refusal: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#refusa
+:refusals-fallback: https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallbac
+:model-context-window-exceeded: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#model-context-window-exceede
+:server-timeout: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#server-timeou
+:server-timeout-doc: https://platform.claude.com/docs/en/build-with-claude/resumption-requests#server-timeou
+:resume-turn: https://platform.claude.com/docs/en/build-with-claude/resumption#resume-a-tur
+:schema-enforcement-failed: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#schema-enforcement-faile
+
+
+
+
+
+== Source - {source}[platform.claude.com]
+
+image::{hero-image}[Stop Reasons in Claude]
+
+== Notes
+
+=== Stop Reasons
+
+[cols="1,2,3", options="header"]
+|===
+| Value | When it occurs | What to do
+
+| {end-turn}[`end_turn`]
+| Claude completed its response naturally.
+| Use the response. With async tools, a tool call can still be running: {async-continue}[send the call's result when it's ready].
+
+| {max-tokens}[`max_tokens`]
+| The response reached your `max_tokens` limit.
+| Raise `max_tokens` or {ensuring-complete}[continue the response].
+
+| {stop-sequence}[`stop_sequence`]
+| Claude emitted one of your `stop_sequences`.
+| Read `stop_sequence` to see which one fired.
+
+| {tool-use}[`tool_use`]
+| Claude is calling a tool.
+| Run the tool and return the result. A server tool call still missing its result block completes in a later response.
+
+| {pause-turn}[`pause_turn`]
+| A server-tool loop reached its iteration limit.
+| Send the assistant content back to continue.
+
+| {refusal}[`refusal`]
+| Claude declined to respond.
+| Read `stop_details` and {refusals-fallback}[retry on a fallback model].
+
+| {model-context-window-exceeded}[`model_context_window_exceeded`]
+| The response filled the model's context window.
+| Treat the response as truncated.
+
+| {server-timeout}[`server_timeout`] (beta)
+| The API ended a request with Resumable Messages enabled at or before its {server-timeout-doc}[server timeout].
+| Treat the response as truncated. {resume-turn}[Resume the turn] if `stop_details.resumption` has the type `available`.
+
+| {schema-enforcement-failed}[`schema_enforcement_failed`]
+| In rare cases, the output doesn't match your schema.
+| Discard the response, and don't run its tool calls.
+|===

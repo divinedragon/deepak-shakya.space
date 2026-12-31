@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2024-12-12"
+slug: "file-naming-conventions"
+title: "File Naming Conventions"
+description: "File Naming Conventions"
+tags: [ "programming", "developer", "tips-and-tricks", "files" ]
+series: []
+images:
+  - "/reads/2024/12/images/12_file-naming-conventions.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions
+:hero-image: ../images/12_file-naming-conventions.jpg
+:xkcd-1459: https://xkcd.com/1459/
+
+
+
+
+
+== Source - {source}[datamanagement.hms.harvard.edu]
+
+image::{hero-image}[File Naming Conventions]
+
+== Notes
+
+* Tips
+** Think about your files - What related files are you working with?
+** Identify metadata (for example, date, sample, experiment) - What information is needed to easily locate a specific file?
+** Abbreviate or encode metadata - Don't forget to document any codes!
+** Use versioning - Are you maintaining different versions of the same file?
+** Think about how you will search for your files - What comes first?
+** Deliberately separate metadata elements - Avoid spaces or special characters in your file names
+** Write down your naming conventions - Include a top-level README file on how to navigate the structure
+* Relevant XKCD {xkcd-1459}[image:https://imgs.xkcd.com/comics/documents_2x.png[File Naming Conventions]]

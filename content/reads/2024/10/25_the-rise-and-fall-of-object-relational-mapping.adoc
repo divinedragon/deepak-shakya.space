@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2024-10-25"
+slug: "the-rise-and-fall-of-object-relational-mapping"
+title: "The Rise and Fall of Object Relational Mapping"
+description: "The Rise and Fall of Object Relational Mapping"
+tags: [ "programming", "orm", "technology" ]
+series: []
+images:
+  - "/reads/2024/10/images/25_the-rise-and-fall-of-object-relational-mapping.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://maetl.net/talks/rise-and-fall-of-orm
+:hero-image: ../images/25_the-rise-and-fall-of-object-relational-mapping.jpg
+
+
+
+
+
+== Source - {source}[maetl.net]
+
+image::{hero-image}[The Rise and Fall of Object Relational Mapping]
+
+== Notes
+
+=== My Opinion
+
+* Use ORMs for the simplest of things and 1-1 mappings.
+* The moment you start to deal with 1-n, n-1, n-n mappings, you need to re-think what you are trying to achieve with ORM mappings.
+* Sometimes, just writing the SQL is a lot more easier and intuitive as compared to letting ORM do the magic for you which gets very tricky to debug.
+
+=== Gartner's Hype Cycle graph
+
+++++
+<img src="https://maetl.net/img/talks/rise-and-fall-of-orm/hype-cycle-chart.png" alt="Gartner's Hype Cycle Graph which indicates a technology taking a popularity and then a huge dip, after which stabilizing" class="image-center" style="background-color: white; width: 80%" />
+++++

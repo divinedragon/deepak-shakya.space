@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-06"
+slug: "cant-trust-any-vpn-these-days"
+title: "Can't trust any VPN these days"
+description: "Can't trust any VPN these days"
+tags: [ "networks", "vpn", "command-line", "tools" ]
+series: []
+images:
+  - "/reads/2024/11/images/06_cant-trust-any-vpn-these-days.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://blog.orhun.dev/cant-trust-any-vpn/
+:hero-image: ../images/06_cant-trust-any-vpn-these-days.jpg
+:wikipedia-wiki-virtual-private-network: https://en.wikipedia.org/wiki/Virtual_private_network
+:github-macvk-dnsleaktest: https://github.com/macvk/dnsleaktest
+:bash-ws-dnsleak: https://bash.ws/dnsleak
+
+
+
+
+
+== Source - {source}[blog.orhun.dev]
+
+image::{hero-image}[Can't trust any VPN these days]
+
+== Notes
+
+* A very detailed explanation of how {wikipedia-wiki-virtual-private-network}[VPNs] work and how to debug VPN connections
+* Also, pretty {github-macvk-dnsleaktest}[neat cli tool] to detect {bash-ws-dnsleak}[DNS leaks] - /saves/repository-dnsleaktest/[Saved]

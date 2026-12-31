@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2025-01-05"
+slug: "sports-betting-apps-are-even-more-toxic-than-you-thought"
+title: "Sports Betting Apps Are Even More Toxic Than You Thought"
+description: "Sports Betting Apps Are Even More Toxic Than You Thought"
+tags: [ "addiction", "sports", "betting", "finance", "gambling", "mental-health" ]
+series: []
+images:
+  - "/reads/2025/01/images/05_sports-betting-apps-are-even-more-toxic-than-you-thought.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.bloomberg.com/news/articles/2024-09-27/sports-betting-apps-are-even-more-toxic-than-you-imagined
+:hero-image: ../images/05_sports-betting-apps-are-even-more-toxic-than-you-thought.jpg
+
+
+
+
+
+== Source - {source}[bloomberg.com]
+
+image::{hero-image}[Sports Betting Apps Are Even More Toxic Than You Thought]
+
+== Notes
+
+* Well, this is not surprising at all, and sports betting apps targeting the vulnerable ones
+* The pros get restricted, to avoid losing money and instead target the ones who are likely to spend and lost the most.

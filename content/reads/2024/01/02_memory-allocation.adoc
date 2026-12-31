@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-01-02"
+slug: "memory-allocation"
+title: "Memory Allocation"
+description: "Memory Allocation"
+tags: [ "computer-science" ]
+series: []
+images:
+  - "/reads/2024/01/images/02_memory-allocation.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://samwho.dev/memory-allocation
+:hero-image: ../images/02_memory-allocation.jpg
+
+
+
+
+
+== Source - {source}[samwho.dev]
+
+image::{hero-image}[Memory Allocation]
+
+== Notes
+
+* {source}[Memory Allocation]
+** A visual explanation and everything related to Memory allocation

@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-11-05"
+slug: "winamp-deletes-entire-github-source-code-repo-after-a-rocky-few-weeks"
+title: "Winamp deletes entire GitHub source code repo after a rocky few weeks"
+description: "Winamp deletes entire GitHub source code repo after a rocky few weeks"
+tags: [ "music", "audio" ]
+series: []
+images:
+  - "/reads/2024/11/images/05_winamp-deletes-entire-github-source-code-repo-after-a-rocky-few-weeks.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://arstechnica.com/gadgets/2024/10/winamp-really-whips-open-source-coders-into-frenzy-with-its-source-release/
+:hero-image: ../images/05_winamp-deletes-entire-github-source-code-repo-after-a-rocky-few-weeks.jpg
+
+
+
+
+
+== Source - {source}[arstechnica.com]
+
+image::{hero-image}[Winamp deletes entire GitHub source code repo after a rocky few weeks]
+
+== Notes
+
+* It's sad to see Winamp see this way 😔
+* This puts it very precisely
+
+[quote]
+____
+A player unstuck in time
+____

@@ -1,0 +1,57 @@
+---
+type: "page"
+date: "2025-11-09"
+slug: "llm-context-management"
+title: "LLM Context Management"
+description: "Staying inside the LLM context window without losing what matters: just-in-time context, compaction, prompt caching, and the memory tool."
+tags: [ "ai", "llm", "context-management" ]
+series: []
+images:
+  - "/reads/2025/11/images/09_llm-context-management.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://academy.claude.com/courses/claude-platform-101/context-management
+:hero-image: ../images/09_llm-context-management.jpg
+:context-management: ../images/09_context-management.png
+
+
+
+
+
+== Source - {source}[academy.claude.com]
+
+image::{hero-image}[LLM Context Management]
+
+== Notes
+
+Context is everything an LLM sees on a given turn:
+
+* The system prompt
+* The message history
+* Tool definitions and tool results
+* Attached files and skills
+* Thinking blocks
+
+image::{context-management}[Context management]
+
+=== Four Patterns of managing context
+
+==== Pattern 1 - Just-in-time context
+
+Don't load everything upfront. Load what the agent needs now, and let it pull more in via tools when it asks.
+
+==== Pattern 2 - Server-side compaction
+
+When a conversation runs long, most LLMs do a server-side compaction which summarizes old turns into a single block. Sometimes, this can be requested explicitly.
+
+==== Pattern 3 - Prompt-caching
+
+Prompt caching lets you mark the stable parts of a request - the system prompt, the tool definitions, a long document - and reuse them across calls at a fraction of the cost.
+
+==== Pattern 4 - The memory tool
+
+Some context needs to survive across sessions: user preferences, the agent's running notes, what was decided last week. The recommended primitive for this is the memory tool, which saves the conversation data in the memory, and gets reused again in a later session.

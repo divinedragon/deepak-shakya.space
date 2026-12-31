@@ -1,0 +1,31 @@
+---
+type: "page"
+date: "2024-09-01"
+slug: "the-boolean-trap"
+title: "The Boolean Trap"
+description: "The Boolean Trap"
+tags: [ "programming", "developer", "code", "tips-and-tricks" ]
+series: []
+images:
+  - "/reads/2024/09/images/01_the-boolean-trap.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://read.engineerscodex.com/p/the-boolean-trap
+:hero-image: ../images/01_the-boolean-trap.jpg
+:wikipedia-wiki-enumerated-type: https://en.wikipedia.org/wiki/Enumerated_type
+
+
+
+
+
+== Source - {source}[engineerscodex.com]
+
+image::{hero-image}[The Boolean Trap]
+
+== Notes
+
+* TL;DR - Use {wikipedia-wiki-enumerated-type}[ENUMs] instead

@@ -1,0 +1,56 @@
+---
+type: "page"
+date: "2024-12-02"
+slug: "linking-directly-to-web-page-content"
+title: "Smarter than 'Ctrl+F': Linking Directly to Web Page Content"
+description: "Smarter than 'Ctrl+F': Linking Directly to Web Page Content"
+tags: [ "internet", "productivity", "tips-and-tricks", "html", "css", "til" ]
+series: []
+images:
+  - "/reads/2024/12/images/02_linking-directly-to-web-page-content.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://alfy.blog/2024/10/19/linking-directly-to-web-page-content.html
+:hero-image: ../images/02_linking-directly-to-web-page-content.jpg
+:wicg-github-scroll-to-text-fragment: https://wicg.github.io/scroll-to-text-fragment/
+
+
+
+
+
+== Source - {source}[alfy.blog]
+
+image::{hero-image}[Smarter than 'Ctrl+F': Linking Directly to Web Page Content]
+
+== Notes
+
+* {wicg-github-scroll-to-text-fragment}[Text Fragments Specification]
+
+=== Basic Syntax
+
+[source,bash]
+----
+https://example.com/page.html#:~:text=[prefix-,]textStart[,textEnd][,-suffix]
+----
+
+Following the hash symbol, we add this special syntax `:~:` also known as fragment directive then `text=` followed by:
+
+* `prefix`-: A text string preceded by a hyphen specifying what text should immediately precede the linked text. This helps the browser to link to the correct text in case of multiple matches. This part is not highlighted.
+* `textStart`: The beginning of the text you're highlighting.
+* `textEnd`: The ending of the text you're highlighting.
+* `-suffix`: A hyphen followed by a text string that behaves similarly to the prefix but comes after the text. Also helpful when multiple matches exist and doesn't get highlighted with the linked text.
+
+=== Styling highlighted fragments
+
+Use the `::target-text` pseudo-element
+
+[source,css]
+----
+::target-text {
+    background-color: yellow;
+}
+----

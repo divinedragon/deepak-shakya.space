@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-08-15"
+slug: "entropy-explained-with-sheep"
+title: "Entropy - Explained with Sheep"
+description: "Entropy - Explained with Sheep"
+tags: [ "science", "fun" ]
+series: []
+images:
+  - "/reads/2024/08/images/15_entropy-explained-with-sheep.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.engineersedge.com/thermodynamics/entropy_explained_with_sheep_15961.htm
+:hero-image: ../images/15_entropy-explained-with-sheep.jpg
+:wikipedia-wiki-entropy: https://en.wikipedia.org/wiki/Entropy
+:veritasium: https://www.veritasium.com/
+:youtube-watch-v-dxl2hoqlbya-t-588s: https://www.youtube.com/watch?v=DxL2HoqLbyA&t=588s
+
+
+
+
+
+== Source - {source}[engineersedge.com]
+
+image::{hero-image}[Entropy - Explained with Sheep]
+
+== Notes
+
+* Very informative and structured explanation of {wikipedia-wiki-entropy}[Entropy]
+* {veritasium}[Veritasium] also a {youtube-watch-v-dxl2hoqlbya-t-588s}[very nice video about Entropy] with a lot more background context

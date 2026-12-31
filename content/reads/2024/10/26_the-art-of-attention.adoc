@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-26"
+slug: "the-art-of-attention"
+title: "The Art of Attention"
+description: "The Art of Attention"
+tags: [ "society" ]
+series: []
+images:
+  - "/reads/2024/10/images/26_the-art-of-attention.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://billwear.github.io/art-of-attention.html
+:hero-image: ../images/26_the-art-of-attention.jpg
+
+
+
+
+
+== Source - {source}[billwear.github.io]
+
+image::{hero-image}[The Art of Attention]
+
+== Notes
+
+[quote]
+____
+Simplification is not just a matter of de-cluttering our physical surroundings - it is a way of thinking, of living. As we quiet the noise within, we see more clearly what truly matters. We focus, not on everything, but on the essentials. We pare down, not by force, but by choice.
+____

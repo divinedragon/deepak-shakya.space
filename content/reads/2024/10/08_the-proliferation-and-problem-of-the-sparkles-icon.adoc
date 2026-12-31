@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-10-08"
+slug: "the-proliferation-and-problem-of-the-sparkles-icon"
+title: "The Proliferation and Problem of the ✨ Sparkles ✨ Icon"
+description: "The Proliferation and Problem of the ✨ Sparkles ✨ Icon"
+tags: [ "ai", "emoji" ]
+series: []
+images:
+  - "/reads/2024/10/images/08_the-proliferation-and-problem-of-the-sparkles-icon.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://css-tricks.com/the-proliferation-and-problem-of-the-sparkles-icon/
+:hero-image: ../images/08_the-proliferation-and-problem-of-the-sparkles-icon.jpg
+
+
+
+
+
+== Source - {source}[css-tricks.com]
+
+image::{hero-image}[The Proliferation and Problem of the ✨ Sparkles ✨ Icon]
+
+== Notes
+
+* Yes, sparkles everywhere ✨✨✨
+
+=== TL;DR
+
+[quote]
+____
+The challenge with this icon is _sparkle ambiguity_: Participants in our recent research study generally agreed that it represented something a little special. But, what was that something? And why was it special? That was less obvious. We encountered widely and wildly varied interpretations.
+____

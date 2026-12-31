@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-10-07"
+slug: "the-hardest-bug-investigation-of-my-career-and-the-insane-code-that-caused-it"
+title: "The hardest bug investigation of my career and the insane code that caused it"
+description: "The hardest bug investigation of my career and the insane code that caused it"
+tags: [ "programming", "date-time", "timezones" ]
+series: []
+images:
+  - "/reads/2024/10/images/07_the-hardest-bug-investigation-of-my-career-and-the-insane-code-that-caused-it.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.reddit.com/r/ExperiencedDevs/comments/1fu0e5q/the_hardest_bug_investigation_of_my_career_and/
+:hero-image: ../images/07_the-hardest-bug-investigation-of-my-career-and-the-insane-code-that-caused-it.jpg
+:youtube-watch-v-5wpm-gesoy: https://www.youtube.com/watch?v=-5wpm-gesOY
+:tomscott: https://www.tomscott.com/
+
+
+
+
+
+== Source - {source}[reddit.com]
+
+image::{hero-image}[The hardest bug investigation of my career and the insane code that caused it]
+
+== Notes
+
+* Every-time we should see a bug with periodic nature to it, we should automatically start looking for issues with Date-Time parsing/formatting/conversion.
+* And every-time, I see issues related to date-time and timezones, I can never help but to go and watch this {youtube-watch-v-5wpm-gesoy}[Youtube Video] from {tomscott}[Tom Scott] go absolute nuts over time and timezone problems. It starts slow, and then quickly escalates into madness.

@@ -1,0 +1,57 @@
+---
+type: "page"
+date: "2024-09-20"
+slug: "its-hard-to-write-code-for-computers-but-its-even-harder-to-write-code-for-humans"
+title: "It's hard to write code for computers, but it's even harder to write code for humans"
+description: "It's hard to write code for computers, but it's even harder to write code for humans"
+tags: [ "programming", "developer", "code" ]
+series: []
+images:
+  - "/reads/2024/09/images/20_its-hard-to-write-code-for-computers-but-its-even-harder-to-write-code-for-humans.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://erikbern.com/2024/09/27/its-hard-to-write-code-for-humans.html
+:hero-image: ../images/20_its-hard-to-write-code-for-computers-but-its-even-harder-to-write-code-for-humans.jpg
+
+
+
+
+
+== Source - {source}[erikbern.com]
+
+image::{hero-image}[It's hard to write code for computers, but it's even harder to write code for humans]
+
+== Notes
+
+* Wonderful article for anyone who cares about how code should be written
+* Coding is Art and any developer who appreciates this art, will definitely resolve will all the points
+* Here are a few of my favorite excepts
+
+[quote]
+____
+If you want your product to be used, remove all the friction. Make it possible for users to use your product on their laptop in a couple of minutes, tops.
+____
+
+[quote]
+____
+Think about every error as an opportunity to nudge a user towards the happy path (what caused the error and how can they fix it)
+____
+
+[quote]
+____
+Every new conceptual thing you have to understand before using the tool makes is a new friction point. If it's 2-3 things, that's fine. But no one is going to bother learning 8 new concepts.
+____
+
+[quote]
+____
+Conceptual duck principle - If it walks like a duck, and it quacks like a duck, it probably is a duck. Latch onto a users pre-existing mental model
+____
+
+[quote]
+____
+It's tempting to think that job as a tool provider is to minimize the amount of code a user has to write. But coding isn't golf! Perl tried very hard to optimize for shortest code. Python never tried to be shortest! It turned out Python code was super readable and thus much more understandable. And people read code 10x more times than they write it.
+____

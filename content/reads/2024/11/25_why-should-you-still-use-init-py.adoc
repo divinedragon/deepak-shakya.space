@@ -1,0 +1,33 @@
+---
+type: "page"
+date: "2024-11-25"
+slug: "why-should-you-still-use-init-py"
+title: "Why should you still use __init__.py"
+description: "Why should you still use __init__.py"
+tags: [ "python", "programming", "best-practices", "development" ]
+series: []
+images:
+  - "/reads/2024/11/images/25_why-should-you-still-use-init-py.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://dev.arie.bovenberg.net/blog/still-use-init-py/
+:hero-image: ../images/25_why-should-you-still-use-init-py.jpg
+:stackoverflow-questions-1924608-why-is-explicitness-considered-a-good: https://stackoverflow.com/questions/1924608/why-is-explicitness-considered-a-good-thing
+
+
+
+
+
+== Source - {source}[dev.arie.bovenberg.net]
+
+image::{hero-image}[Why should you still use __init__.py]
+
+== Notes
+
+* {stackoverflow-questions-1924608-why-is-explicitness-considered-a-good}[To be explicit] and reduce any guess work
+* Help the tooling
+* Use it to initialize the package

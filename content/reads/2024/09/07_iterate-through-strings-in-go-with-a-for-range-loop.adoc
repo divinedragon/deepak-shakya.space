@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2024-09-07"
+slug: "iterate-through-strings-in-go-with-a-for-range-loop"
+title: "Iterate Through Strings in Go with a for-range Loop"
+description: "Iterate Through Strings in Go with a for-range Loop"
+tags: [ "programming", "developer", "code", "go" ]
+series: []
+images:
+  - "/reads/2024/09/images/07_iterate-through-strings-in-go-with-a-for-range-loop.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://nelson.cloud/iterate-through-strings-in-go-with-a-for-range-loop/
+:hero-image: ../images/07_iterate-through-strings-in-go-with-a-for-range-loop.jpg
+
+
+
+
+
+== Source - {source}[nelson.cloud]
+
+image::{hero-image}[Iterate Through Strings in Go with a for-range Loop]
+
+== Notes
+
+Today I learned you can use `for...range` loops in Go to iterate over a string.
+
+[source,go]
+----
+package main
+
+import "fmt"
+
+func main() {
+	for i, v := range "testing" {
+		fmt.Printf("index: %d, char: %d\n", i, v)
+	}
+}
+----

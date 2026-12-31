@@ -1,0 +1,37 @@
+---
+type: "page"
+date: "2024-08-13"
+slug: "the-cdc-declared-watercress-to-be-the-healthiest"
+title: "The CDC Declared Watercress to Be the Healthiest"
+description: "The CDC Declared Watercress to Be the Healthiest"
+tags: [ "infographic", "fun", "food", "health" ]
+series: []
+images:
+  - "/reads/2024/08/images/13_the-cdc-declared-watercress-to-be-the-healthiest.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://www.foodandwine.com/watercress-health-benefits-8710408
+:hero-image: ../images/13_the-cdc-declared-watercress-to-be-the-healthiest.jpg
+:wikipedia-wiki-beetroot: https://en.wikipedia.org/wiki/Beetroot
+:wikipedia-wiki-spinach: https://en.wikipedia.org/wiki/Spinach
+
+
+
+
+
+== Source - {source}[foodandwine.com]
+
+image::{hero-image}[The CDC Declared Watercress to Be the Healthiest]
+
+== Notes
+
+* Top 5 veggies
+** {wikipedia-wiki-beetroot}[Watercress]
+** {wikipedia-wiki-spinach}[Chinese Cabbage]
+** Swiss Chard
+** Beetroot
+** Spinach

@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-08-17"
+slug: "doing-support-makes-you-a-better-engineer"
+title: "Doing support makes you a better engineer"
+description: "Doing support makes you a better engineer"
+tags: [ "developer", "code", "workplace", "programming" ]
+series: []
+images:
+  - "/reads/2024/08/images/17_doing-support-makes-you-a-better-engineer.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://newsletter.posthog.com/p/doing-support-makes-you-a-better
+:hero-image: ../images/17_doing-support-makes-you-a-better-engineer.jpg
+
+
+
+
+
+== Source - {source}[newsletter.posthog.com]
+
+image::{hero-image}[Doing support makes you a better engineer]
+
+== Notes
+
+* Faster feedback loops - Engineers don't need to wait for Users and Product to tell how the feature is working
+* Engineers feel accountable - Constant small improvements which Engineers take decision and ownership
+* Fosters innovation - Often, engineers doing support find innovative solutions to solve user problems

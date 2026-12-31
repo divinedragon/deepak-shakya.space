@@ -1,0 +1,32 @@
+---
+type: "page"
+date: "2024-09-12"
+slug: "how-to-succeed-in-mr-beast-production"
+title: "HOW TO SUCCEED IN MR.BEAST PRODUCTION"
+description: "HOW TO SUCCEED IN MR.BEAST PRODUCTION"
+tags: [ "youtube" ]
+series: []
+images:
+  - "/reads/2024/09/images/12_how-to-succeed-in-mr-beast-production.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://drive.google.com/file/d/1YaG9xpu-WQKBPUi8yQ4HaDYQLUSa7Y3J/view
+:pdf-file: ../images/How-To-Succeed-At-MrBeast-Production.pdf
+:hero-image: ../images/12_how-to-succeed-in-mr-beast-production.jpg
+
+
+
+
+
+== Source - {source}[Google Drive PDF]
+
+image::{hero-image}[HOW TO SUCCEED IN MR.BEAST PRODUCTION]
+
+== Notes
+
+* I read this and I just wonder, how much is enough in today's world of viral frenzy, eye-ball capturing society
+* Here is the {pdf-file}[offline copy]

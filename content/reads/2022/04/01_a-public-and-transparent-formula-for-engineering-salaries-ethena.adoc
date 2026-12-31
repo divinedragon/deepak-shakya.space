@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2022-04-01"
+slug: "a-public-and-transparent-formula-for-engineering-salaries-ethena"
+title: "A Public and Transparent Formula for Engineering Salaries @ Ethena"
+description: "A Public and Transparent Formula for Engineering Salaries @ Ethena"
+tags: [ "medium" ]
+series: []
+images:
+  - "/reads/2022/04/images/01_a-public-and-transparent-formula-for-engineering-salaries-ethena.jpg"
+audio: []
+videos: []
+---
+
+
+
+:source: https://medium.com/marker/a-public-and-transparent-formula-for-engineering-salaries-ethena-3786661fa1df
+:hero-image: ../images/01_a-public-and-transparent-formula-for-engineering-salaries-ethena.jpg
+:miro-medium-v2-resize-fit-1400-format-webp-0-cmw8o2op3tb0nqml: https://miro.medium.com/v2/resize:fit:1400/format:webp/0*cMw8o2Op3Tb0nqMl
+
+
+
+
+
+== Source - {source}[medium.com]
+
+image::{hero-image}[A Public and Transparent Formula for Engineering Salaries @ Ethena]
+
+== Notes
+
+* {source}[A Public and Transparent Formula for Engineering Salaries @ Ethena]
+** Looks interesting, but I have questions
+
+image::{miro-medium-v2-resize-fit-1400-format-webp-0-cmw8o2op3tb0nqml}[Engineering Salaries @Ethena]

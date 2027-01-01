@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2025-02-06"
+slug: "game-bubble-burst"
+title: "Bubble Burst - Fun Game"
+description: "Fun Game"
+tags: [ "fun", "games", "github", "inspiration" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/06_game-bubble-burst.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://js13kgames.com/games/bubble-burst
+:hero-image: ../images/06_game-bubble-burst.jpg
+
+
+
+
+
+{website}[Bubble Burst] - Fun Game
+
+image::{hero-image}[Bubble Burst Game Cover Image]
+
+{website}[Bubble Burst] - Reach the goal by tackling obstacles and avoiding enemy (XIII) bubbles in this sparkling adventure.
+
+
+
+== Links
+
+* Website - {website}[js13kgames.com/games/bubble-burst]

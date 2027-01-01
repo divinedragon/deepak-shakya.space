@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-11-16"
+slug: "mini-tokyo-3d"
+title: "minitokyo3d.com"
+description: "minitokyo3d - A real-time 3D digital map of Tokyo's public transport system."
+tags: [ "maps", "fun", "explore", "tokyo", "3d", "transportation", "ideas" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/16_mini-tokyo-3d.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://minitokyo3d.com/
+:documentation: https://minitokyo3d.com/docs/master/
+:hero-image: ../images/16_mini-tokyo-3d.jpg
+
+
+
+
+
+{website}[minitokyo3d.com] - A real-time 3D digital map of Tokyo's public transport system.
+
+image::{hero-image}[Mini Tokyo 3D screenshot]
+
+{website}[minitokyo3d] - A real-time 3D digital map of Tokyo's public transport system.
+
+They also have a {documentation}[documentation] for the same 🤯
+
+
+
+== Links
+
+* Website - {website}[minitokyo3d.com]
+* {documentation}[documentation]

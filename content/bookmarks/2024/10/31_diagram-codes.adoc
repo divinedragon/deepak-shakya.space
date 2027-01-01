@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-10-31"
+slug: "diagram-codes"
+title: "Diagram.Codes"
+description: "diagram.codes - Use simple text to quickly create and share diagrams with your team."
+tags: [ "website", "resources", "tools", "productivity", "diagrams" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/31_diagram-codes.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.diagram.codes/
+:hero-image: ../images/31_diagram-codes.jpg
+
+
+
+
+
+{website}[Diagram.Codes] - Use simple text to quickly create and share diagrams with your team. Improve your documentation, planning and everyday communication with powerful tools for automatic diagram generation.
+
+image::{hero-image}[Diagram.Codes Screenshot]
+
+{website}[diagram.codes] - Use simple text to quickly create and share diagrams with your team. Improve your documentation, planning and everyday communication with powerful tools for automatic diagram generation.
+
+video::TDyHHmysRdw[youtube, options=controls, width=100%, height=500]
+
+
+
+== Links
+
+* Website - {website}[www.diagram.codes]

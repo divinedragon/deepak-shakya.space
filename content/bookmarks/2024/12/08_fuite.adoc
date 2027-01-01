@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-12-08"
+slug: "fuite"
+title: "fuite - Tool to find memory leaks in web apps"
+description: "Tool to find memory leaks in web apps"
+tags: [ "repository", "tools", "memory-optimization", "web-development" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/08_fuite.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/nolanlawson/fuite
+:hero-image: ../images/08_fuite.jpg
+
+
+
+
+
+{github}[fuite] - Tool to find memory leaks in web apps
+
+image::{hero-image}[fuite Screenshot]
+
+{github}[fuite] - A tool for finding memory leaks in web apps
+
+video::H0BHL2lo89M[youtube, options=controls, width=100%, height=500]
+
+
+
+== Links
+
+* Repository - {github}[@nolanlawson/fuite]

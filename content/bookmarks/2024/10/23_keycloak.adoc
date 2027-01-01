@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-10-23"
+slug: "keycloak"
+title: "KeyCloak - Open-Source Identity and Access Management"
+description: "Open-Source Identity and Access Management"
+tags: [ "website", "open-source", "security", "iam" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/23_keycloak.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/keycloak/keycloak
+:hero-image: ../images/23_keycloak.png
+
+
+
+
+
+{github}[KeyCloak] - Open-Source Identity and Access Management
+
+image::{hero-image}[KeyCloak Admin UI Screenshot]
+
+{github}[KeyCloak] - Open Source Identity and Access Management
+
+Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users.
+
+{github}[KeyCloak] provides user federation, strong authentication, user management, fine-grained authorization, and more.
+
+
+
+== Links
+
+* Repository - {github}[@keycloak/keycloak]

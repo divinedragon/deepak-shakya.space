@@ -1,0 +1,45 @@
+---
+type: "page"
+date: "2025-02-05"
+slug: "taskwarrior-tui"
+title: "taskwarrior-tui - A terminal user interface for taskwarrior"
+description: "A terminal user interface for taskwarrior"
+tags: [ "github", "tasks", "terminal", "tools", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/05_taskwarrior-tui.gif"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/kdheepak/taskwarrior-tui
+:taskwarrior: https://taskwarrior.org/
+:hero-image: ../images/05_taskwarrior-tui.gif
+
+
+
+
+
+{github}[taskwarrior-tui] - A terminal user interface for taskwarrior
+
+image::{hero-image}[Task Warrior Terminal User Interface Demo]
+
+{github}[taskwarrior-tui] - A Terminal User Interface (TUI) for {taskwarrior}[Taskwarrior] that you didn't know you wanted.
+
+== Features
+
+* vim-like navigation
+* live filter updates
+* add, delete, complete, log tasks
+* multiple selection
+* tab completion
+* colors based on {taskwarrior}[taskwarrior]
+
+
+
+== Links
+
+* Repository - {github}[@kdheepak/taskwarrior-tui]
+* {taskwarrior}[Taskwarrior]

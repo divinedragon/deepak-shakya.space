@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2024-10-22"
+slug: "aws-data-center-latencies"
+title: "AWS data center latencies"
+description: "AWS data center latencies by benjdd.com - Interactive globe which marks AWS Data centers all across world."
+tags: [ "website", "aws", "networks", "fun", "cloud" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/22_aws-data-center-latencies.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://benjdd.com/aws/
+:benjdd-com: https://benjdd.com/
+:hero-image: ../images/22_aws-data-center-latencies.png
+
+
+
+
+
+{website}[AWS data center latencies] by {benjdd-com}[benjdd.com] - Interactive globe which marks AWS Data centers all across world. Selecting
+
+image::{hero-image}[AWS data center latencies Screenshot]
+
+{website}[AWS data center latencies] by {benjdd-com}[benjdd.com] - Interactive globe which marks AWS Data centers all across world. Selecting
+
+____
+Why did I create this? Over time, as I've worked on global AWS deployments, I have often been faced with the question of which inter-region transactions will be faced with the most latency. I have been able to find a lot of static examples of previous testing completed, or anecdotal thoughts based on a region's location. I haven't been able to find any kind of dynamic, consistently updated, latency monitoring. The goal here is to provide a single source of truth for inter-region AWS region latency.
+____
+
+The data used comes from CloudPing
+
+
+
+== Links
+
+* Website - {website}[benjdd.com/aws]
+* {benjdd-com}[benjdd.com]

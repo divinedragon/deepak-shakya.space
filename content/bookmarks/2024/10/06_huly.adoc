@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-06"
+slug: "huly"
+title: "Huly - All-in-One Project Management Platform"
+description: "All-in-One Project Management Platform"
+tags: [ "repository", "productivity", "open-source", "github", "project", "workplace" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/06_huly.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/hcengineering/platform
+:hero-image: ../images/06_huly.jpg
+
+
+
+
+
+{github}[Huly] - All-in-One Project Management Platform
+
+image::{hero-image}[Huly Demo Screenshot]
+
+The {github}[Huly Platform] is a robust framework designed to accelerate the development of business applications, such as CRM systems. This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.
+
+
+
+== Links
+
+* Repository - {github}[@hcengineering/platform]

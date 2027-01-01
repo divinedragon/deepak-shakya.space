@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-07"
+slug: "cs16-css"
+title: "cs16.css - CSS library based on Counter Strike 1.6 UI"
+description: "CSS library based on Counter Strike 1.6 UI"
+tags: [ "css", "ui", "games" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/07_cs16-css.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://cs16.samke.me/
+:hero-image: ../images/07_cs16-css.png
+
+
+
+
+
+{website}[cs16.css] - CSS library based on Counter Strike 1.6 UI
+
+image::{hero-image}[CSS library based on Counter Strike 1.6 UI]
+
+{website}[cs16.css] - CSS library based on Counter Strike 1.6 UI.
+
+
+
+== Links
+
+* Website - {website}[cs16.samke.me]

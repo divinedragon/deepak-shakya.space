@@ -1,0 +1,49 @@
+---
+type: "page"
+date: "2025-02-17"
+slug: "jailer"
+title: "Jailer - Database sub-setting, schema and data browsing tool"
+description: "Database sub-setting, schema and data browsing tool"
+tags: [ "tools", "productivity", "databases", "visualization" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/17_jailer.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/Wisser/Jailer
+:video: https://raw.githubusercontent.com/Wisser/Jailer/refs/heads/master/docs/animated/DataBrowser.mp4
+:dbunit: http://dbunit.sourceforge.net/dbunit
+:hero-image: ../images/17_jailer.jpg
+
+
+
+
+
+{github}[Jailer] - Database sub-setting, schema and data browsing tool
+
+image::{hero-image}[Jailer Screenshot]
+
+{github}[Jailer] is a tool for database sub-setting, schema and data browsing.
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+It creates small slices from your database and lets you navigate through your database following the relationships. Ideal for creating small samples of test data or for local problem analysis with relevant production data.
+
+== Features
+
+* The Data Browser lets you navigate through your database following the relationships (foreign key-based or user-defined) between tables.
+* The Sub-setter creates small slices from your productive database and imports the data into your development and test environment (consistent and referentially intact).
+* Improves database performance by removing and archiving obsolete data without violating integrity.
+* Generates SQL (topologically sorted), JSON, YAML, XML (hierarchically structured) and {dbunit}[DbUnit] datasets.
+* A demo database is included with which you can get a first impression without any configuration effort.
+
+
+
+== Links
+
+* Repository - {github}[@Wisser/Jailer]
+* {dbunit}[DbUnit]

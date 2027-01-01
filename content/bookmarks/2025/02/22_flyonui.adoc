@@ -1,0 +1,50 @@
+---
+type: "page"
+date: "2025-02-22"
+slug: "flyonui"
+title: "FlyonUI - The easiest, free and open-source Tailwind CSS component library"
+description: "The easiest, free and open-source Tailwind CSS component library"
+tags: [ "tools", "css", "tailwind", "library", "web", "react", "html5", "vue.js" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/22_flyonui.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://flyonui.com/
+:flyonui: https://github.com/themeselection/flyonui
+:tailwind-css: https://tailwindcss.com/
+:daisyui: https://daisyui.com/
+:preline: https://preline.co/plugins.html
+:hero-image: ../images/22_flyonui.png
+
+
+
+
+
+{website}[FlyonUI] - The easiest, free and open-source Tailwind CSS component library
+
+image::{hero-image}[FlyonUI Screenshot]
+
+{website}[FlyonUI] is the easiest, free and open-source Tailwind CSS component library with semantic classes.
+
+vue {flyonui}[FlyonUI] is designed to combine the best of both worlds: the aesthetic appeal of semantic classes and the powerful functionality of JS plugins.
+
+Under the hood, it uses the strengths of:
+
+* {tailwind-css}[Tailwind CSS] A utility-first CSS framework that helps you build beautiful websites with ease.
+* {daisyui}[daisyUI] adds component semantic class names to Tailwind CSS so you can make beautiful websites faster, easier and Maintainable.
+* {preline}[Preline] JavaScript headless & fully unstyled Tailwind plugins for accessible, responsive UI. Enhance experiences with animations, transitions, and more.
+
+
+
+== Links
+
+* Website - {website}[flyonui.com]
+* {flyonui}[FlyonUI]
+* {tailwind-css}[Tailwind CSS]
+* {daisyui}[daisyUI]
+* {preline}[Preline]

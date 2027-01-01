@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2024-12-16"
+slug: "kegomodoro"
+title: "KEGOMODORO - Customizable Pomodoro & Stopwatch Timer"
+description: "Customizable Pomodoro & Stopwatch Timer"
+tags: [ "productivity", "pomodoro", "time-management", "github" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/16_kegomodoro.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/Kagankakao/KEGOMODORO
+:hero-image: ../images/16_kegomodoro.jpg
+
+
+
+
+
+{github}[KEGOMODORO] - Customizable Pomodoro & Stopwatch Timer
+
+image::{hero-image}[Kegomodor Screenshot]
+
+{github}[KEGOMODORO] - A completely open-source Pomodoro and Stopwatch timer designed to improve your time management and make working more fun. Whether you're studying, working, or just need a reliable timer, KEGOMODORO is here to keep you on track. Best of all, it's highly customizable, so you can make it fit your exact needs!
+
+== Key Features
+
+* _Pomodoro & Stopwatch Mode_: Toggle between Pomodoro and Stopwatch timers easily.
+* _Always on Top_: Keep your timer visible with the "Always on Top" feature.
+* _Quick Notes & Session Logging_: Record your notes and working hours in a jiffy.
+* _Work Hours Graph_: Visualize your productivity with a graph of your work hours 📊.
+* _Behelit Mode (Berserk Theme)_: For fans of Berserk, a Behelit-inspired timer with a dark twist!
+* _Lightweight & Simple_: Developed in Python with no unnecessary dependencies.
+
+
+
+== Links
+
+* Repository - {github}[@Kagankakao/KEGOMODORO]

@@ -1,0 +1,43 @@
+---
+type: "page"
+date: "2025-02-09"
+slug: "frame0"
+title: "Frame0 - Make hand-drawn style wire-frames quickly and easily"
+description: "Make hand-drawn style wire-frames quickly and easily"
+tags: [ "tools", "productivity", "wire-frame", "design", "ui-ux", "user-interface" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/09_frame0.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://frame0.app
+:hero-image: ../images/09_frame0.png
+
+
+
+
+
+{website}[Frame0] - Make hand-drawn style wire-frames quickly and easily
+
+image::{hero-image}[Frame0 Demo Screenshot]
+
+{website}[Frame0] - Sketch your app ideas without hassle. Make hand-drawn style wire-frames quickly and easily.
+
+== Features
+
+* Cross-platform - Work with same UX in multiple platforms including MacOS, Windows and Linux.
+* Dark mode - Support dark mode not only for UI but also for the canvas.
+* Lock/Unlock shapes - Lock shapes to prevent accidental changes. Unlock them when you need to edit.
+* Mirroring a frame - You can create a mirror of a frame. It allows you to create a master frame and reuse it in multiple places.
+* Export image - Support to export your wireframe as an image file in PNG and SVG format.
+* Free-hand sketches - Draw free-hand sketches with a pencil and highlighter. It's useful for ideation and annotations.
+
+
+
+== Links
+
+* Website - {website}[frame0.app]

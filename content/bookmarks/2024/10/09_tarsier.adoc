@@ -1,0 +1,45 @@
+---
+type: "page"
+date: "2024-10-09"
+slug: "tarsier"
+title: "tarsier - Vision utilities for web interaction agents"
+description: "Vision utilities for web interaction agents"
+tags: [ "repository", "open-source", "github", "tools", "video", "ai", "llm", "agents" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/09_tarsier.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.reworkd.ai/
+:video: https://github.com/reworkd/tarsier/assets/50181239/af12beda-89b5-4add-b888-d780b353304b
+:tarsier: https://github.com/reworkd/tarsier
+:hero-image: ../images/09_tarsier.jpg
+
+
+
+
+
+{website}[tarsier] - Vision utilities for web interaction agents
+
+image::{hero-image}[tarsier Screenshot]
+
+If you've tried using an LLM to automate web interactions, you've probably run into questions like:
+
+* How should you feed the webpage to an LLM? (e.g. HTML, Accessibility Tree, Screenshot)
+* How do you map LLM responses back to web elements?
+* How can you inform a text-only LLM about the page's visual structure?
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+At {website}[Reworkd], we iterated on all these problems across tens of thousands of real web tasks to build a powerful perception system for web agents... {tarsier}[Tarsier]! In the video below, we use Tarsier to provide webpage perception for a minimalistic GPT-4 LangChain web agent.
+
+
+
+== Links
+
+* Website - {website}[www.reworkd.ai]
+* {tarsier}[Tarsier]

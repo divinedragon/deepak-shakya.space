@@ -1,0 +1,48 @@
+---
+type: "page"
+date: "2024-11-24"
+slug: "syncthing"
+title: "syncthing - Open Source Continuous File Synchronization"
+description: "Open Source Continuous File Synchronization"
+tags: [ "repository", "github", "open-source", "tools", "file-share" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/24_syncthing.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/syncthing/syncthing
+:gui-implementations: https://docs.syncthing.net/users/contrib.html#gui-wrappers
+:hero-image: ../images/24_syncthing.png
+
+
+
+
+
+{github}[syncthing] - Open Source Continuous File Synchronization
+
+image::{hero-image}[Syncthing GUI Screenshot]
+
+{github}[Syncthing] is a continuous file synchronization program. It synchronizes files between two or more computers. We strive to fulfill the goals below.
+
+Syncthing should be:
+
+* Safe From Data Loss
+* Secure Against Attackers
+* Easy to Use
+* Automatic
+* Universally Available
+* For Individuals
+* Everything Else
+
+There are a few examples for keeping Syncthing running in the background on your system in the etc directory. There are also several {gui-implementations}[GUI implementations] for Windows, Mac, and Linux.
+
+
+
+== Links
+
+* Repository - {github}[@syncthing/syncthing]
+* {gui-implementations}[GUI implementations]

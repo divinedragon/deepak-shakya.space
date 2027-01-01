@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-13"
+slug: "octosql"
+title: "octosql - Command Line query tool"
+description: "Command Line query tool"
+tags: [ "repository", "tools", "sql", "command-line", "github", "open-source" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/13_octosql.gif"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/cube2222/octosql
+:hero-image: ../images/13_octosql.gif
+
+
+
+
+
+{github}[octosql] - Command Line query tool
+
+image::{hero-image}[OctoSQL Demo]
+
+{github}[OctoSQL] is a query tool that allows you to join, analyse and transform data from multiple databases and file formats using SQL.
+
+
+
+== Links
+
+* Repository - {github}[@cube2222/octosql]

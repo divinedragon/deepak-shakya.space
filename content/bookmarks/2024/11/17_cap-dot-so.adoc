@@ -1,0 +1,42 @@
+---
+type: "page"
+date: "2024-11-17"
+slug: "cap-dot-so"
+title: "cap.so - Beautiful, shareable screen recordings"
+description: "Beautiful, shareable screen recordings"
+tags: [ "website", "tools", "open-source", "video", "recordings", "github", "repository" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/17_cap-dot-so.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://cap.so/
+:loom: https://www.loom.com/
+:github: https://github.com/CapSoftware/Cap
+:hero-image: ../images/17_cap-dot-so.png
+
+
+
+
+
+{website}[cap.so] - Beautiful, shareable screen recordings
+
+image::{hero-image}[cap.so screenshot]
+
+{website}[cap.so] - Cap is the open source alternative to {loom}[Loom]. Lightweight, powerful, and stunning. Record and share in seconds.
+
+Tired of spending ages setting up screen recordings and editing videos? We've made it super easy. Whether you're recording a tutorial, presentation, or just showing something off, you'll get it done faster without the stress.
+
+Source available at {github}[Github]
+
+
+
+== Links
+
+* Website - {website}[cap.so]
+* {loom}[Loom]
+* Repository - {github}[@CapSoftware/Cap]

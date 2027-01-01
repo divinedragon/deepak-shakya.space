@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-07"
+slug: "binoculars"
+title: "Binoculars - Detect LLM Generated Text"
+description: "Detect LLM Generated Text"
+tags: [ "github", "ai", "llm", "tools" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/07_binoculars.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/ahans30/Binoculars
+:hero-image: ../images/07_binoculars.jpg
+
+
+
+
+
+{github}[Binoculars] - Detect LLM Generated Text
+
+image::{hero-image}[Binoculars Logo]
+
+We introduce {github}[Binoculars], a state-of-the-art method for detecting AI-generated text. Binoculars is a zero-shot and domain-agnostic (requires no training data) method. It is based on a simple idea: most decoder-only, causal language models have a huge overlap in pre-training datasets, for e.g. Common Crawl, Pile, etc. More details about the method and results can be found in our paper Spotting LLMs with Binoculars: Zero-Shot Detection of Machine-Generated Text.
+
+
+
+== Links
+
+* Repository - {github}[@ahans30/Binoculars]

@@ -1,0 +1,49 @@
+---
+type: "page"
+date: "2024-12-14"
+slug: "wiki-tok"
+title: "wiki-tok - TikTOk for Wikipedia"
+description: "TikTOk for Wikipedia"
+tags: [ "wikipedia", "github", "social-media", "tik-tok" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/14_wiki-tok.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.wikitok.io/
+:github-com: https://github.com/IsaacGemal/wikitok
+:hero-image: ../images/14_wiki-tok.png
+
+
+
+
+
+{website}[wiki-tok] - TikTOk for Wikipedia
+
+image::{hero-image}[Wiki Tok Screenshot]
+
+{website}[wiki-tok] - A TikTok-style interface for exploring random Wikipedia articles in multiple languages.
+
+== Features
+
+* Vertical scrolling feed of random Wikipedia articles
+* Support for 14 languages including English, Spanish, French, German, Chinese, Japanese and more
+* Article previews with images, titles and excerpts
+* Share articles directly or copy links
+* Language selector with country flags
+* Preloading of images and content for smooth scrolling
+* Responsive design that works on mobile and desktop
+* Progressive Web App (PWA) support for installing as a standalone app
+
+GitHub Link - {github-com}[https://github.com/IsaacGemal/wikitok]
+
+
+
+== Links
+
+* Website - {website}[www.wikitok.io]
+* {github-com}[github.com/IsaacGemal/wikitok]

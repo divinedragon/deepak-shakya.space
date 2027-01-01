@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-11"
+slug: "sq"
+title: "sq data wrangler - jq for databases"
+description: "jq for databases"
+tags: [ "repository", "tools", "databases", "data", "linux", "command-line" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/11_sq.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/neilotoole/sq
+:hero-image: ../images/11_sq.jpg
+
+
+
+
+
+{github}[sq data wrangler] - jq for databases
+
+image::{hero-image}[sq screenshot]
+
+`sq` is a command line tool that provides `jq`-style access to structured data sources: SQL databases, or document formats like CSV or Excel. It is the lovechild of sql + jq.
+
+
+
+== Links
+
+* Repository - {github}[@neilotoole/sq]

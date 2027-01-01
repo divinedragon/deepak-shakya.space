@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2024-12-22"
+slug: "fav-farm"
+title: "fav.farm - Emoji as Favicon"
+description: "Emoji as Favicon"
+tags: [ "favicon", "images", "icons", "emoji", "fun" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/22_fav-farm.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://fav.farm/
+:github-com: https://github.com/wesbos/favicon
+:hero-image: ../images/22_fav-farm.png
+
+
+
+
+
+{website}[fav.farm] - Emoji as Favicon
+
+image::{hero-image}[Fav Farm Screenshot]
+
+{website}[fav.farm] - Emoji as Favicon. I bet you need a quick favicon!!
+
+This startup returns an emoji inside an SVG, so you can pop that sucker into a favicon.
+
+GitHub - {github-com}[https://github.com/wesbos/favicon]
+
+
+
+== Links
+
+* Website - {website}[fav.farm]
+* {github-com}[github.com/wesbos/favicon]

@@ -1,0 +1,40 @@
+---
+type: "page"
+date: "2024-11-23"
+slug: "citizen-dj"
+title: "citizen dj - Make music using the free-to-use audio and video materials"
+description: "Make music using the free-to-use audio and video materials"
+tags: [ "website", "audio", "stock", "resources", "video" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/23_citizen-dj.webp"
+audio: []
+videos: []
+---
+
+
+
+:website: https://citizen-dj.labs.loc.gov/
+:library-of-congress: https://www.loc.gov/
+:hero-image: ../images/23_citizen-dj.webp
+
+
+
+
+
+{website}[citizen dj] - Make music using the free-to-use audio and video materials
+
+image::{hero-image}[Citizen DJ Logo]
+
+{website}[citizen-dj] - Make music using the free-to-use audio and video materials from the {library-of-congress}[Library of Congress]
+
+* Explore free-to-use sounds from the Library of Congress
+* Remix and combine with beats right in your browser
+* Download and use sounds with your favorite software
+
+
+
+== Links
+
+* Website - {website}[citizen-dj.labs.loc.gov]
+* {library-of-congress}[Library of Congress]

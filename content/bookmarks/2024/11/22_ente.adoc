@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-11-22"
+slug: "ente"
+title: "ente - Privacy focussed Google Photos alternative"
+description: "Privacy focussed Google Photos alternative"
+tags: [ "website", "repository", "github", "open-source", "privacy", "images", "photos", "storage" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/22_ente.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://ente.io/
+:hero-image: ../images/22_ente.png
+
+
+
+
+
+{website}[ente] - Privacy focussed Google Photos alternative
+
+image::{hero-image}[Ente Screenshot]
+
+{website}[ente] - Safe Home for your photos
+
+{website}[Ente] is a service that provides a fully open source, end-to-end encrypted platform for you to store your data in the cloud without needing to trust the service provider.
+
+On top of this platform, we have built two apps so far: Ente Photos (an alternative to Apple and Google Photos) and Ente Auth (a 2FA alternative to the deprecated Authy).
+
+
+
+== Links
+
+* Website - {website}[ente.io]

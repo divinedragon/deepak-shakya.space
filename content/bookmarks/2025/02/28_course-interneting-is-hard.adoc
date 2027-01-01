@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2025-02-28"
+slug: "course-interneting-is-hard"
+title: "Interneting-is-Hard - Friendly web development tutorials for complete beginners"
+description: "Friendly web development tutorials for complete beginners"
+tags: [ "courses", "web", "html", "css", "learnings", "tutorial" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/28_course-interneting-is-hard.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://internetingishard.netlify.app/
+:hero-image: ../images/28_course-interneting-is-hard.png
+
+
+
+
+
+{website}[Interneting-is-Hard] - Friendly web development tutorials for complete beginners
+
+image::{hero-image}[Interneting is Hard Course Cover Image]
+
+{website}[Interneting Is Hard] - But it doesn’t have to be. Friendly web development tutorials for complete beginners.
+
+Learning to code shouldn’t be hard. We’re making it easier by putting together a comprehensive set of web development tutorials to help transform complete beginners into talented Internet-ing professionals. We’ve got the curriculum, all you need is the motivation to start reading it.
+
+
+
+== Links
+
+* Website - {website}[internetingishard.netlify.app]

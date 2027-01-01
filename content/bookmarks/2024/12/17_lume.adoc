@@ -1,0 +1,56 @@
+---
+type: "page"
+date: "2024-12-17"
+slug: "lume"
+title: "lume - Manage macOS and Linux VMs on Apple Silicon"
+description: "Manage macOS and Linux VMs on Apple Silicon"
+tags: [ "virtualization", "apple", "mac-os", "linux" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/17_lume.png"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/trycua/lume
+:hero-image: ../images/17_lume.png
+
+
+
+
+
+{github}[lume] - Manage macOS and Linux VMs on Apple Silicon
+
+image::{hero-image}[Lume command screenshot to spin-up macos sequoia]
+
+{github}[lume] - A lightweight CLI and local API server to create, run and manage macOS and Linux virtual machines (VMs) natively on Apple Silicon.
+
+== Usage
+
+[source, bash]
+----
+lume <command>
+
+Commands:
+  lume create <name>            Create a new macOS or Linux VM
+  lume run <name>               Run a VM
+  lume ls                       List all VMs
+  lume get <name>               Get detailed information about a VM
+  lume set <name>               Modify VM configuration
+  lume stop <name>              Stop a running VM
+  lume delete <name>            Delete a VM
+  lume pull <image>             Pull a macOS image from container registry
+  lume clone <name> <new-name>  Clone an existing VM
+  lume images                   List available macOS images in local cache
+  lume ipsw                     Get the latest macOS restore image URL
+  lume prune                    Remove cached images
+  lume serve                    Start the API server
+----
+
+
+
+== Links
+
+* Repository - {github}[@trycua/lume]

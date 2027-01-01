@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-30"
+slug: "buy-software-once"
+title: "Buy Software, Once"
+description: "Buy software, once - The place to find all the software you can buy one time, and own for a lifetime."
+tags: [ "software", "website", "resources", "tools", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/30_buy-software-once.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://buyoncesoftware.com/
+:hero-image: ../images/30_buy-software-once.png
+
+
+
+
+
+{website}[Buy Software, Once] - The place to find _all_ the software you can buy _one time_, and own for a _lifetime_.
+
+image::{hero-image}[Buy Software Once]
+
+{website}[Buy software, once] - The place to find _all_ the software you can buy _one time_, and own for a _lifetime_.
+
+
+
+== Links
+
+* Website - {website}[buyoncesoftware.com]

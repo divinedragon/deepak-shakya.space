@@ -1,0 +1,44 @@
+---
+type: "page"
+date: "2024-12-29"
+slug: "what-did-you-do"
+title: "what did you do - Summarizes your work from GitHub"
+description: "Summarizes your work from GitHub"
+tags: [ "repository", "analysis", "llm", "ai", "github", "tools" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/29_what-did-you-do.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.whatdidyoudo.dev/
+:t3-stack: https://create.t3.gg/
+:github-com: https://github.com/Divide-By-0/whatdidyoudo
+:hero-image: ../images/29_what-did-you-do.png
+
+
+
+
+
+{website}[what did you do] - Summarizes your work from GitHub
+
+image::{hero-image}[What Did you Do Screenshot for GitHub User - divinedragon]
+
+{website}[what-did-you-do] - Tells you what anyone did this week.
+
+Inspired by Elon Musk's "What did you get done this week?" question, this app allows you to track your GitHub activity over the last 24 hours, week, month, or custom timeframe.
+
+This is a {t3-stack}[T3 Stack] project bootstrapped with `create-t3-app`.
+
+GitHub - {github-com}[https://github.com/Divide-By-0/whatdidyoudo]
+
+
+
+== Links
+
+* Website - {website}[www.whatdidyoudo.dev]
+* {t3-stack}[T3 Stack]
+* {github-com}[github.com/Divide-By-0/whatdidyoudo]

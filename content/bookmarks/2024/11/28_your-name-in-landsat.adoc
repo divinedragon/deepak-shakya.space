@@ -1,0 +1,48 @@
+---
+type: "page"
+date: "2024-11-28"
+slug: "your-name-in-landsat"
+title: "Your name in Landsat"
+description: "Your name in Landsat - The satellite images used in this interactive are part of Landsat's extensive record, spanning more than 50 years."
+tags: [ "website", "fun", "astronomy", "science", "images" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/28_your-name-in-landsat.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://landsat.gsfc.nasa.gov/apps/YourNameInLandsat-main/
+:this-interactive: https://landsat.gsfc.nasa.gov/your-name-in-landsat-interactive/
+:landsat-next: https://landsat.gsfc.nasa.gov/satellites/landsat-next/
+:earth-observing-satellites: https://landsat.gsfc.nasa.gov/satellites/
+:nasa: https://www.nasa.gov/
+:u-s-geological-survey: https://www.usgs.gov/landsat-missions
+:hero-image: ../images/28_your-name-in-landsat.png
+
+
+
+
+
+{website}[Your name in Landsat] - The satellite images used in {this-interactive}[this interactive] are part of Landsat's extensive record, spanning more than 50 years.
+
+image::{hero-image}[Name - Deepak in Landsat images]
+
+{website}[Your name in Landsat] - The satellite images used in {this-interactive}[this interactive] are part of Landsat's extensive record, spanning more than 50 years.
+
+{landsat-next}[Landsat-Next], targeted to launch in 2030, will build upon the legacy of Landsat by providing even more detailed and frequent observations of Earth.
+
+The Landsat series of {earth-observing-satellites}[Earth-observing satellites] are jointly managed by {nasa}[NASA] and the {u-s-geological-survey}[U.S. Geological Survey].
+
+
+
+== Links
+
+* Website - {website}[landsat.gsfc.nasa.gov/apps/YourNameInLandsat-main]
+* {this-interactive}[this interactive]
+* {landsat-next}[Landsat-Next]
+* {earth-observing-satellites}[Earth-observing satellites]
+* {nasa}[NASA]
+* {u-s-geological-survey}[U.S. Geological Survey]

@@ -1,0 +1,62 @@
+---
+type: "page"
+date: "2024-12-15"
+slug: "ll-player"
+title: "LLPlayer - Media Player for Language Learning"
+description: "Media Player for Language Learning"
+tags: [ "tools", "ai", "llm", "video", "learnings" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/15_ll-player.jpg"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/umlx5h/LLPlayer
+:openai-whisper: https://github.com/openai/whisper
+:tesseract-ocr: https://github.com/tesseract-ocr/tesseract
+:yt-dlp: https://github.com/yt-dlp/yt-dlp
+:hero-image: ../images/15_ll-player.jpg
+
+
+
+
+
+{github}[LLPlayer] - Media Player for Language Learning
+
+image::{hero-image}[LLPlayer Screenshot]
+
+{github}[LLPlayer] - The media player for language learning, with dual subtitles, AI-generated subtitles, realtime-OCR, translation, word lookup, and more!
+
+== Features
+
+LLPlayer has many features for language learning that are not available in normal video players.
+
+* _Dual Subtitles_: Two subtitles can be displayed simultaneously. Both text subtitles and bitmap subtitles are supported.
+* _AI-generated subtitles (ASR)_: Real-time automatic subtitle generation from any video and audio, powered by {openai-whisper}[OpenAI Whisper]. 100 languages are suported!
+* _Real-time Translation_: Supports Google and DeepL API, 134 languages are currently supported!
+* _Real-time OCR subtitles_: Can convert bitmap subtitles to text subtitles in real time, powered by {tesseract-ocr}[Tesseract OCR] and Microsoft OCR.
+* _Subtitles Sidebar_: Both text and bitmap are supported. Seek and word lookup available. Has anti-spoiler functionality.
+* _Instant word lookup_: Word lookup and browser searches can be performed on subtitle text.
+* _Customizable Browser Search_: Browser searches can be performed from the context menu of a word, and the search site can be completely customized.
+* _Plays online videos_: With {yt-dlp}[yt-dlp] integration, any online video can be played back in real time, with AI subtitle generation, word lookups!
+* _Flexible Subtitles Size/Placement Settings_: The size and position of the dual subtitles can be adjusted very flexibly.
+* _Subtitles Seeking for any format_: Any subtitle format can be used for subtitle seek.
+* _Built-in Subtitles Downloader_: Supports opensubtitles.org
+* _Customizable Dark Theme_: The theme is based on black and can be customized.
+* _Fully Customizable Shortcuts_: All keyboard shortcuts are fully customizable. The same action can be assigned to multiple keys!
+* _Built-in Cheat Sheet_: You can find out how to use the application in the application itself.
+* _Free, Open Source, Written in C#_: Written in C#/WPF, not C, so customization is super easy!
+
+GitHub - {github}[https://github.com/umlx5h/LLPlayer]
+
+
+
+== Links
+
+* Repository - {github}[@umlx5h/LLPlayer]
+* {openai-whisper}[OpenAI Whisper]
+* {tesseract-ocr}[Tesseract OCR]
+* {yt-dlp}[yt-dlp]

@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-12-05"
+slug: "utm"
+title: "UTM - Securely run operating systems on your Mac"
+description: "Securely run operating systems on your Mac"
+tags: [ "tools", "virtualization", "mac-os", "apple" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/05_utm.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://mac.getutm.app/
+:hero-image: ../images/05_utm.jpg
+
+
+
+
+
+{website}[UTM] - Securely run operating systems on your Mac
+
+image::{hero-image}[UTM Virtual Machine on Mac with Windows XP running]
+
+{website}[ActivityWatch] - Securely run operating systems on your Mac
+
+UTM employs Apple's Hypervisor virtualization framework to run ARM64 operating systems on Apple Silicon at near native speeds. On Intel Macs, x86/x64 operating system can be virtualized. In addition, lower performance emulation is available to run x86/x64 on Apple Silicon as well as ARM64 on Intel. For developers and enthusiasts, there are dozens of other emulated processors as well including: ARM32, MIPS, PPC, and RISC-V. Your Mac can now truly run anything.
+
+
+
+== Links
+
+* Website - {website}[mac.getutm.app]

@@ -1,0 +1,59 @@
+---
+type: "page"
+date: "2024-11-15"
+slug: "discover-articles-to-read"
+title: "Sources to Discover new Articles to Read"
+description: "Here are a few places where you can start discovering new interesting articles and people to follow:"
+tags: [ "resources", "blogs", "knowledge", "explore" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/15_discover-articles-to-read.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://news.ycombinator.com/
+:lobste-rs: https://lobste.rs/
+:yakread: https://yakread.com/home
+:pinboard-in: https://pinboard.in/popular/
+:sumi-news: https://sumi.news/
+:blogs-hn: https://blogs.hn/
+:tildes: https://tildes.net/
+:lemmy: https://lemmy.world/
+:reddit: https://www.reddit.com/
+:hero-image: ../images/15_discover-articles-to-read.png
+
+
+
+
+
+{website}[Sources to Discover new Articles to Read] - Here are a few places where you can start discovering new interesting articles and people to follow:
+
+image::{hero-image}[Tech News Sources]
+
+Here are a few places where you can start discovering new interesting articles and people to follow:
+
+* {website}[Hacker News (HN)] - Social news website focusing on computer science and entrepreneurship. In general, content that can be submitted is defined as "anything that gratifies one's intellectual curiosity."
+* {lobste-rs}[lobste.rs] - Lobsters is a computing-focused community centered around link aggregation and discussion
+* {yakread}[Yakread] - Get a selection of trending articles in your inbox daily and unlock the full reading experience. But, you can just visit the website and see the articles that interest you.
+* {pinboard-in}[Pinboard.in] - Pinboard is a fast bookmarking website for privacy-minded people. It helps you keep track of things you find online and manage your tab clutter. {pinboard-in}[Popular section] is what I look for on daily basis. Also, since I do quite a lot of saves, I can also copy the tags 😁
+* {sumi-news}[sumi.news] - Read the entire Internet at once - all the news, RSS, and newsletters on one page. A very big collection, without any clutter and distractions. Covers articles from different regions of the world.
+* {blogs-hn}[blogs.hn] - Directory of tech sites, primarily sourced from {website}[HackerNews].
+* {tildes}[tildes] - An open-source, ad-free online community platform focusing on high-quality content and discussions.
+* {lemmy}[Lemmy] - An open-source, federated platform with a focus on being part of the Fediverse. It's similar to {reddit}[Reddit], {lobste-rs}[Lobsters], and {website}[HackerNews] but with a unique emphasis on open-source and federation​.
+
+
+
+== Links
+
+* Website - {website}[news.ycombinator.com]
+* {lobste-rs}[lobste.rs]
+* {yakread}[Yakread]
+* {pinboard-in}[Pinboard.in]
+* {sumi-news}[sumi.news]
+* {blogs-hn}[blogs.hn]
+* {tildes}[tildes]
+* {lemmy}[Lemmy]
+* {reddit}[Reddit]

@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2025-02-01"
+slug: "w3m-browser"
+title: "w3m - Terminal text browser"
+description: "Terminal text browser"
+tags: [ "open-source", "browsers", "terminal", "tools" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/01_w3m-browser.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://sourceforge.net/projects/w3m/
+:hero-image: ../images/01_w3m-browser.png
+
+
+
+
+
+{website}[w3m] - Terminal text browser
+
+image::{hero-image}[w3m Screenshot]
+
+{website}[w3m] is a pager and/or text-based browser. It can handle table, cookies, authentication, and almost everything except JavaScript.
+
+
+
+== Links
+
+* Website - {website}[sourceforge.net/projects/w3m]

@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-11-19"
+slug: "float-exposed"
+title: "float.exposed - Play with Floating Point Numbers"
+description: "Play with Floating Point Numbers"
+tags: [ "website", "fun", "mathematics", "learnings" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/19_float-exposed.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://float.exposed/
+:hero-image: ../images/19_float-exposed.png
+
+
+
+
+
+{website}[float.exposed] - Play with Floating Point Numbers
+
+image::{hero-image}[float.exposed screenshot]
+
+{website}[float.exposed] - Play with Floating Point Numbers
+
+
+
+== Links
+
+* Website - {website}[float.exposed]

@@ -1,0 +1,39 @@
+---
+type: "page"
+date: "2024-10-07"
+slug: "windmill"
+title: "windmill - Open-source developer platform and workflow engine"
+description: "Open-source developer platform and workflow engine"
+tags: [ "repository", "open-source", "github", "tools", "process", "automation", "workflows" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/07_windmill.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.windmill.dev/
+:video: https://www.windmill.dev/videos/python_quickstart.mp4
+:hero-image: ../images/07_windmill.jpg
+
+
+
+
+
+{website}[windmill] - Open-source developer platform and workflow engine
+
+image::{hero-image}[windmill Screenshot]
+
+{website}[windmill] - Open-source developer platform and workflow engine. Turn scripts into auto-generated UIs, APIs and cron jobs. Compose them as workflows or data pipelines. Build complex, data-intensive apps with ease.
+
+Write and deploy software 10x faster, and run it with the highest reliability and observability on the fastest self-hostable job orchestrator.
+
+video::{video}[width=100%,options="controls,autoplay,loop"]
+
+
+
+== Links
+
+* Website - {website}[www.windmill.dev]

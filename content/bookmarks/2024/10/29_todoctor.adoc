@@ -1,0 +1,50 @@
+---
+type: "page"
+date: "2024-10-29"
+slug: "todoctor"
+title: "todoctor - Track and visualize TODO comments in Git repositories"
+description: "Track and visualize TODO comments in Git repositories"
+tags: [ "github", "open-source", "command-line", "git", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/29_todoctor.webp"
+audio: []
+videos: []
+---
+
+
+
+:github: https://github.com/azat-io/todoctor
+:todo-s-summary: ../images/29_todoctor-info-dark.webp
+:list-of-todo-s: ../images/29_todoctor-list-dark.webp
+:hero-image: ../images/29_todoctor.webp
+
+
+
+
+
+{github}[todoctor] - Track and visualize TODO comments in Git repositories
+
+image::{hero-image}[Todo's graph over time]
+
+{github}[todoctor] - CLI tool to track and visualize TODO comments in Git repositories and make report. It collects and monitors `TODO/FIXME` comments in your code, allowing you to observe changes over time.
+
+== Features
+
+* Automatically extracts `TODO, FIXME`, and other tags from your codebase.
+* Supports JavaScript and TypeScript programming languages that Git tracks.
+* Analyzes each commit to gather and update comment history.
+* Integrates with `git blame` to track the authorship and timing of changes.
+* Visualizes the history of changes to analyze the growth or reduction of technical debt.
+
+== Reports
+
+image::{todo-s-summary}[Todo's summary]
+
+image::{list-of-todo-s}[List of Todo's]
+
+
+
+== Links
+
+* Repository - {github}[@azat-io/todoctor]

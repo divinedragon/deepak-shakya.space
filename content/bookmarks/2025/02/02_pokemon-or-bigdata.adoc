@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2025-02-02"
+slug: "pokemon-or-bigdata"
+title: "Pokemon or BigData - Test your knowledge"
+description: "Test your knowledge"
+tags: [ "fun", "technology", "pokemon", "big-data", "game" ]
+series: []
+images:
+  - "/bookmarks/2025/02/images/02_pokemon-or-bigdata.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://pixelastic.github.io/pokemonorbigdata/
+:hero-image: ../images/02_pokemon-or-bigdata.png
+
+
+
+
+
+{website}[Pokemon or BigData] - Test your knowledge
+
+image::{hero-image}[Pokemon or BigData Screenshot]
+
+{website}[Pokemon or BigData] - is this a Pokémon or some kind of Big Data technology ?
+
+
+
+== Links
+
+* Website - {website}[pixelastic.github.io/pokemonorbigdata]

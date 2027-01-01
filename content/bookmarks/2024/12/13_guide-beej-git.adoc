@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-12-13"
+slug: "guide-beej-git"
+title: "Beej's Guide to Git"
+description: "Beej's Guide to Git - An detailed and example based guide for git"
+tags: [ "git", "guide", "cheat-sheet" ]
+series: []
+images:
+  - "/bookmarks/2024/12/images/13_guide-beej-git.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://beej.us/guide/bggit/html/split/
+:hero-image: ../images/13_guide-beej-git.png
+
+
+
+
+
+{website}[Beej's Guide to Git] - An detailed and example based guide for git
+
+image::{hero-image}[Beej's Guide to Git Screenshot]
+
+{website}[Beej's Guide to Git] - An detailed and example based guide for git
+
+
+
+== Links
+
+* Website - {website}[beej.us/guide/bggit/html/split]

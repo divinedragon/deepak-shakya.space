@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-10-17"
+slug: "browserless"
+title: "browerless - Deploy headless browsers in Docker"
+description: "Deploy headless browsers in Docker"
+tags: [ "repository", "open-source", "github", "tools", "browsers", "automation", "workflows" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/17_browserless.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://www.browserless.io/
+:puppeteer: https://pptr.dev/
+:playwright: https://playwright.dev/
+:hero-image: ../images/17_browserless.png
+
+
+
+
+
+{website}[browerless] - Deploy headless browsers in Docker
+
+image::{hero-image}[Browserless Demo]
+
+{website}[Browserless] allows remote clients to connect and execute headless work, all inside of docker. It supports the standard, unforked {puppeteer}[Puppeteer] and {playwright}[Playwright] libraries, as well offering REST-based APIs for common actions like data collection, PDF generation and more.
+
+
+
+== Links
+
+* Website - {website}[www.browserless.io]
+* {puppeteer}[Puppeteer]
+* {playwright}[Playwright]

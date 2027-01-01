@@ -1,0 +1,36 @@
+---
+type: "page"
+date: "2024-10-20"
+slug: "play-mini"
+title: "Play 3.0 mini - Lightweight Text-to-Speech model"
+description: "Lightweight Text-to-Speech model"
+tags: [ "website", "ai", "llm", "audio", "text" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/20_play-mini.jpg"
+audio: []
+videos: []
+---
+
+
+
+:website: https://play.ht/news/introducing-play-3-0-mini/
+:hero-image: ../images/20_play-mini.jpg
+
+
+
+
+
+{website}[Play 3.0 mini] - Lightweight Text-to-Speech model
+
+image::{hero-image}[Play 3.0 mini comparison with other similar models]
+
+{website}[Play 3.0 mini] - A lightweight, reliable and cost-efficient Multilingual Text-to-Speech model
+
+3.0 mini achieves a mean latency of 143 milliseconds for TTFB, making it our fastest AI Text to Speech model. It supports text-in streaming from LLMs and audio-out streaming, and can be used via our HTTP REST API, websockets API or SDKs. 3.0 mini is also more efficient than Play 2.0, and runs inference 28% faster.
+
+
+
+== Links
+
+* Website - {website}[play.ht/news/introducing-play-3-0-mini]

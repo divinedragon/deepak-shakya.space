@@ -1,0 +1,34 @@
+---
+type: "page"
+date: "2024-10-19"
+slug: "pacer"
+title: "Pacer - Do Focused Speed Reading"
+description: "Do Focused Speed Reading"
+tags: [ "website", "reading", "tools", "productivity" ]
+series: []
+images:
+  - "/bookmarks/2024/10/images/19_pacer.gif"
+audio: []
+videos: []
+---
+
+
+
+:website: https://readwithpacer.weebly.com/
+:hero-image: ../images/19_pacer.gif
+
+
+
+
+
+{website}[Pacer] - Do Focused Speed Reading
+
+image::{hero-image}[Pacer demo]
+
+{website}[Pacer] is a chrome extension that helps become the guide for your eyes, enabling you to do focused speed reading on the web!
+
+
+
+== Links
+
+* Website - {website}[readwithpacer.weebly.com]

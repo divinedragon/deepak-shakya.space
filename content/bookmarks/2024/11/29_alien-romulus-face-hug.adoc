@@ -1,0 +1,38 @@
+---
+type: "page"
+date: "2024-11-29"
+slug: "alien-romulus-face-hug"
+title: "Alien Romulus Face Hug"
+description: "Experience Alien Romulus Face Hug."
+tags: [ "website", "fun", "animation", "web-gl" ]
+series: []
+images:
+  - "/bookmarks/2024/11/images/29_alien-romulus-face-hug.png"
+audio: []
+videos: []
+---
+
+
+
+:website: https://alien-facehugger.vercel.app/
+:alien-romulus: https://en.wikipedia.org/wiki/Alien:_Romulus
+:hero-image: ../images/29_alien-romulus-face-hug.png
+
+
+
+
+
+{website}[Alien Romulus Face Hug] - Experience {website}[Alien Romulus Face Hug]. Just enable camera 😁
+
+image::{hero-image}[Alien Romulus Face Hug Simulation]
+
+Experience {website}[Alien Romulus Face Hug]. Just enable camera 😁
+
+In case you are wondering, {alien-romulus}[Alien: Romulus] is 2024 American science fiction, horror film.
+
+
+
+== Links
+
+* Website - {website}[alien-facehugger.vercel.app]
+* {alien-romulus}[Alien: Romulus]
